@@ -73,12 +73,4 @@ the deployed model with spatial memory and residual probing removed.
 
 ## Acknowledgements
 
-MonoCASP builds on MonoDGP, MonoDETR, and Deformable DETR, and uses DINOv3
-pretrained weights. [MonoDGP](https://github.com/PuFanqi23/MonoDGP) ·
-[MonoDETR](https://github.com/ZrrSkywalker/MonoDETR) ·
-[Deformable DETR](https://github.com/fundamentalvision/Deformable-DETR) ·
-[DINOv3](https://github.com/facebookresearch/dinov3)
-
-We also thank the authors of [MonoCoP](https://github.com/alanzhangcs/MonoCoP),
-[DEVIANT](https://github.com/abhi1kumar/DEVIANT), and
-[DETR](https://github.com/facebookresearch/detr) for sharing their work.
+MonoCASP extends [MonoDGP](https://github.com/PuFanqi23/MonoDGP), uses pretrained [DINOv3](https://github.com/facebookresearch/dinov3) weights, and acknowledges the open-source contributions of [MonoCoP](https://github.com/alanzhangcs/MonoCoP), [DEVIANT](https://github.com/abhi1kumar/DEVIANT), [MonoDETR](https://github.com/ZrrSkywalker/MonoDETR), [DETR](https://github.com/facebookresearch/detr), and [Deformable DETR](https://github.com/fundamentalvision/Deformable-DETR). We thank the authors for making their work publicly available.
