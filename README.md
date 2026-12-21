@@ -78,3 +78,7 @@ pretrained weights. [MonoDGP](https://github.com/PuFanqi23/MonoDGP) ·
 [MonoDETR](https://github.com/ZrrSkywalker/MonoDETR) ·
 [Deformable DETR](https://github.com/fundamentalvision/Deformable-DETR) ·
 [DINOv3](https://github.com/facebookresearch/dinov3)
+
+We also thank the authors of [MonoCoP](https://github.com/alanzhangcs/MonoCoP),
+[DEVIANT](https://github.com/abhi1kumar/DEVIANT), and
+[DETR](https://github.com/facebookresearch/detr) for sharing their work.
