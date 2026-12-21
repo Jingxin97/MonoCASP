@@ -1,0 +1,5005 @@
+MonoCASP | KITTI Car | Train split
+Export of recorded total detection losses and epoch-level validation metrics.
+The run resumed after epoch 70. Checkpoint selection used spatial memory.
+Selected epoch 150, deployed 3D AP (E/M/H): 35.0789 / 26.7203 / 23.1176
+Selected epoch 150, deployed BEV AP (E/M/H): 45.2347 / 33.3228 / 29.3518
+
+Epoch 001/250
+  Batch 000  loss_detr: 11.44
+  Batch 030  loss_detr: 10.89
+  Batch 060  loss_detr: 13.40
+  Batch 090  loss_detr: 8.58
+  Batch 120  loss_detr: 10.42
+  Batch 150  loss_detr: 10.16
+  Batch 180  loss_detr: 10.61
+  Batch 210  loss_detr: 7.51
+  Batch 240  loss_detr: 7.56
+  Batch 270  loss_detr: 11.79
+  Batch 300  loss_detr: 11.98
+  Batch 330  loss_detr: 10.06
+  Batch 360  loss_detr: 12.13
+  Batch 390  loss_detr: 12.80
+  Batch 420  loss_detr: 8.01
+  Batch 450  loss_detr: 11.66
+  Car 3D AP (R40, E/M/H)  27.1016 / 20.1579 / 17.8477
+  Car BEV AP (R40, E/M/H) 36.0759 / 26.8358 / 23.4137
+
+Epoch 002/250
+  Batch 000  loss_detr: 13.76
+  Batch 030  loss_detr: 12.42
+  Batch 060  loss_detr: 13.83
+  Batch 090  loss_detr: 11.49
+  Batch 120  loss_detr: 8.41
+  Batch 150  loss_detr: 17.08
+  Batch 180  loss_detr: 7.40
+  Batch 210  loss_detr: 9.82
+  Batch 240  loss_detr: 9.53
+  Batch 270  loss_detr: 13.10
+  Batch 300  loss_detr: 10.69
+  Batch 330  loss_detr: 15.29
+  Batch 360  loss_detr: 10.20
+  Batch 390  loss_detr: 10.10
+  Batch 420  loss_detr: 7.85
+  Batch 450  loss_detr: 14.69
+  Car 3D AP (R40, E/M/H)  22.5943 / 18.0663 / 16.1796
+  Car BEV AP (R40, E/M/H) 32.9003 / 24.1939 / 21.7476
+
+Epoch 003/250
+  Batch 000  loss_detr: 11.24
+  Batch 030  loss_detr: 12.20
+  Batch 060  loss_detr: 12.07
+  Batch 090  loss_detr: 4.68
+  Batch 120  loss_detr: 10.11
+  Batch 150  loss_detr: 10.68
+  Batch 180  loss_detr: 6.07
+  Batch 210  loss_detr: 7.05
+  Batch 240  loss_detr: 13.71
+  Batch 270  loss_detr: 6.84
+  Batch 300  loss_detr: 8.96
+  Batch 330  loss_detr: 16.33
+  Batch 360  loss_detr: 6.63
+  Batch 390  loss_detr: 12.41
+  Batch 420  loss_detr: 10.64
+  Batch 450  loss_detr: 14.48
+  Car 3D AP (R40, E/M/H)  25.0082 / 17.9951 / 15.9849
+  Car BEV AP (R40, E/M/H) 34.1660 / 25.0036 / 21.7600
+
+Epoch 004/250
+  Batch 000  loss_detr: 12.20
+  Batch 030  loss_detr: 10.69
+  Batch 060  loss_detr: 15.49
+  Batch 090  loss_detr: 9.98
+  Batch 120  loss_detr: 11.64
+  Batch 150  loss_detr: 9.20
+  Batch 180  loss_detr: 10.98
+  Batch 210  loss_detr: 14.36
+  Batch 240  loss_detr: 9.40
+  Batch 270  loss_detr: 8.80
+  Batch 300  loss_detr: 9.78
+  Batch 330  loss_detr: 7.31
+  Batch 360  loss_detr: 13.88
+  Batch 390  loss_detr: 11.82
+  Batch 420  loss_detr: 9.97
+  Batch 450  loss_detr: 7.30
+  Car 3D AP (R40, E/M/H)  29.4428 / 21.3700 / 18.0180
+  Car BEV AP (R40, E/M/H) 38.6996 / 28.1820 / 24.3135
+
+Epoch 005/250
+  Batch 000  loss_detr: 11.61
+  Batch 030  loss_detr: 6.18
+  Batch 060  loss_detr: 14.52
+  Batch 090  loss_detr: 12.23
+  Batch 120  loss_detr: 8.09
+  Batch 150  loss_detr: 9.52
+  Batch 180  loss_detr: 13.40
+  Batch 210  loss_detr: 7.07
+  Batch 240  loss_detr: 14.05
+  Batch 270  loss_detr: 8.85
+  Batch 300  loss_detr: 9.34
+  Batch 330  loss_detr: 6.43
+  Batch 360  loss_detr: 11.45
+  Batch 390  loss_detr: 10.47
+  Batch 420  loss_detr: 11.89
+  Batch 450  loss_detr: 7.31
+  Car 3D AP (R40, E/M/H)  30.0215 / 22.6023 / 19.5069
+  Car BEV AP (R40, E/M/H) 39.9674 / 29.2191 / 25.5038
+
+Epoch 006/250
+  Batch 000  loss_detr: 8.09
+  Batch 030  loss_detr: 11.25
+  Batch 060  loss_detr: 15.56
+  Batch 090  loss_detr: 6.84
+  Batch 120  loss_detr: 13.34
+  Batch 150  loss_detr: 12.68
+  Batch 180  loss_detr: 11.30
+  Batch 210  loss_detr: 9.17
+  Batch 240  loss_detr: 9.27
+  Batch 270  loss_detr: 8.98
+  Batch 300  loss_detr: 13.10
+  Batch 330  loss_detr: 7.24
+  Batch 360  loss_detr: 11.65
+  Batch 390  loss_detr: 11.06
+  Batch 420  loss_detr: 9.47
+  Batch 450  loss_detr: 9.85
+  Car 3D AP (R40, E/M/H)  29.8379 / 22.6577 / 19.6041
+  Car BEV AP (R40, E/M/H) 39.9502 / 29.2196 / 26.4761
+
+Epoch 007/250
+  Batch 000  loss_detr: 10.94
+  Batch 030  loss_detr: 9.67
+  Batch 060  loss_detr: 11.64
+  Batch 090  loss_detr: 9.14
+  Batch 120  loss_detr: 12.71
+  Batch 150  loss_detr: 11.45
+  Batch 180  loss_detr: 14.45
+  Batch 210  loss_detr: 10.61
+  Batch 240  loss_detr: 12.31
+  Batch 270  loss_detr: 14.51
+  Batch 300  loss_detr: 11.65
+  Batch 330  loss_detr: 9.17
+  Batch 360  loss_detr: 7.19
+  Batch 390  loss_detr: 7.48
+  Batch 420  loss_detr: 15.76
+  Batch 450  loss_detr: 9.09
+  Car 3D AP (R40, E/M/H)  29.1609 / 21.3387 / 18.1076
+  Car BEV AP (R40, E/M/H) 38.5626 / 28.3377 / 24.6492
+
+Epoch 008/250
+  Batch 000  loss_detr: 11.17
+  Batch 030  loss_detr: 10.39
+  Batch 060  loss_detr: 16.14
+  Batch 090  loss_detr: 9.25
+  Batch 120  loss_detr: 7.45
+  Batch 150  loss_detr: 15.36
+  Batch 180  loss_detr: 9.02
+  Batch 210  loss_detr: 12.30
+  Batch 240  loss_detr: 13.37
+  Batch 270  loss_detr: 13.13
+  Batch 300  loss_detr: 11.16
+  Batch 330  loss_detr: 10.96
+  Batch 360  loss_detr: 12.12
+  Batch 390  loss_detr: 12.59
+  Batch 420  loss_detr: 9.67
+  Batch 450  loss_detr: 13.51
+  Car 3D AP (R40, E/M/H)  26.2951 / 18.6458 / 15.9729
+  Car BEV AP (R40, E/M/H) 37.1584 / 26.3276 / 22.4220
+
+Epoch 009/250
+  Batch 000  loss_detr: 9.69
+  Batch 030  loss_detr: 7.09
+  Batch 060  loss_detr: 11.37
+  Batch 090  loss_detr: 12.68
+  Batch 120  loss_detr: 10.27
+  Batch 150  loss_detr: 10.53
+  Batch 180  loss_detr: 8.64
+  Batch 210  loss_detr: 11.62
+  Batch 240  loss_detr: 6.07
+  Batch 270  loss_detr: 9.22
+  Batch 300  loss_detr: 14.43
+  Batch 330  loss_detr: 9.65
+  Batch 360  loss_detr: 7.63
+  Batch 390  loss_detr: 15.62
+  Batch 420  loss_detr: 12.75
+  Batch 450  loss_detr: 7.36
+  Car 3D AP (R40, E/M/H)  28.3855 / 21.2979 / 18.9963
+  Car BEV AP (R40, E/M/H) 37.7892 / 28.2632 / 24.9285
+
+Epoch 010/250
+  Batch 000  loss_detr: 13.81
+  Batch 030  loss_detr: 12.80
+  Batch 060  loss_detr: 10.45
+  Batch 090  loss_detr: 8.64
+  Batch 120  loss_detr: 10.65
+  Batch 150  loss_detr: 7.06
+  Batch 180  loss_detr: 16.30
+  Batch 210  loss_detr: 8.30
+  Batch 240  loss_detr: 12.08
+  Batch 270  loss_detr: 10.55
+  Batch 300  loss_detr: 9.55
+  Batch 330  loss_detr: 11.35
+  Batch 360  loss_detr: 9.50
+  Batch 390  loss_detr: 9.59
+  Batch 420  loss_detr: 6.63
+  Batch 450  loss_detr: 7.10
+  Car 3D AP (R40, E/M/H)  29.4276 / 20.9771 / 18.5151
+  Car BEV AP (R40, E/M/H) 39.4460 / 28.2727 / 24.5727
+
+Epoch 011/250
+  Batch 000  loss_detr: 12.33
+  Batch 030  loss_detr: 11.91
+  Batch 060  loss_detr: 7.93
+  Batch 090  loss_detr: 9.61
+  Batch 120  loss_detr: 6.70
+  Batch 150  loss_detr: 9.30
+  Batch 180  loss_detr: 12.35
+  Batch 210  loss_detr: 15.57
+  Batch 240  loss_detr: 8.33
+  Batch 270  loss_detr: 12.97
+  Batch 300  loss_detr: 11.02
+  Batch 330  loss_detr: 5.08
+  Batch 360  loss_detr: 10.58
+  Batch 390  loss_detr: 10.83
+  Batch 420  loss_detr: 9.07
+  Batch 450  loss_detr: 8.89
+  Car 3D AP (R40, E/M/H)  23.7260 / 18.6598 / 16.0801
+  Car BEV AP (R40, E/M/H) 35.4876 / 25.9914 / 22.5229
+
+Epoch 012/250
+  Batch 000  loss_detr: 10.61
+  Batch 030  loss_detr: 8.18
+  Batch 060  loss_detr: 7.45
+  Batch 090  loss_detr: 10.69
+  Batch 120  loss_detr: 13.65
+  Batch 150  loss_detr: 13.71
+  Batch 180  loss_detr: 12.34
+  Batch 210  loss_detr: 7.59
+  Batch 240  loss_detr: 13.66
+  Batch 270  loss_detr: 15.33
+  Batch 300  loss_detr: 13.87
+  Batch 330  loss_detr: 10.95
+  Batch 360  loss_detr: 12.07
+  Batch 390  loss_detr: 12.77
+  Batch 420  loss_detr: 8.90
+  Batch 450  loss_detr: 13.14
+  Car 3D AP (R40, E/M/H)  27.3278 / 20.4540 / 18.2196
+  Car BEV AP (R40, E/M/H) 39.1826 / 28.3904 / 24.7868
+
+Epoch 013/250
+  Batch 000  loss_detr: 9.43
+  Batch 030  loss_detr: 13.03
+  Batch 060  loss_detr: 13.58
+  Batch 090  loss_detr: 13.65
+  Batch 120  loss_detr: 10.87
+  Batch 150  loss_detr: 11.59
+  Batch 180  loss_detr: 11.99
+  Batch 210  loss_detr: 10.96
+  Batch 240  loss_detr: 12.49
+  Batch 270  loss_detr: 9.29
+  Batch 300  loss_detr: 12.56
+  Batch 330  loss_detr: 9.30
+  Batch 360  loss_detr: 10.17
+  Batch 390  loss_detr: 13.82
+  Batch 420  loss_detr: 10.50
+  Batch 450  loss_detr: 11.75
+  Car 3D AP (R40, E/M/H)  30.3539 / 22.0514 / 19.6818
+  Car BEV AP (R40, E/M/H) 40.4058 / 29.2787 / 25.6671
+
+Epoch 014/250
+  Batch 000  loss_detr: 12.70
+  Batch 030  loss_detr: 12.18
+  Batch 060  loss_detr: 12.37
+  Batch 090  loss_detr: 10.05
+  Batch 120  loss_detr: 8.83
+  Batch 150  loss_detr: 7.13
+  Batch 180  loss_detr: 13.91
+  Batch 210  loss_detr: 10.94
+  Batch 240  loss_detr: 9.86
+  Batch 270  loss_detr: 13.45
+  Batch 300  loss_detr: 10.51
+  Batch 330  loss_detr: 11.35
+  Batch 360  loss_detr: 8.55
+  Batch 390  loss_detr: 10.19
+  Batch 420  loss_detr: 7.66
+  Batch 450  loss_detr: 14.56
+  Car 3D AP (R40, E/M/H)  29.0910 / 22.4624 / 19.2165
+  Car BEV AP (R40, E/M/H) 38.3439 / 29.8511 / 26.1596
+
+Epoch 015/250
+  Batch 000  loss_detr: 12.77
+  Batch 030  loss_detr: 12.23
+  Batch 060  loss_detr: 8.92
+  Batch 090  loss_detr: 10.48
+  Batch 120  loss_detr: 8.75
+  Batch 150  loss_detr: 9.76
+  Batch 180  loss_detr: 11.76
+  Batch 210  loss_detr: 10.97
+  Batch 240  loss_detr: 10.56
+  Batch 270  loss_detr: 14.58
+  Batch 300  loss_detr: 9.72
+  Batch 330  loss_detr: 17.96
+  Batch 360  loss_detr: 13.23
+  Batch 390  loss_detr: 13.84
+  Batch 420  loss_detr: 9.60
+  Batch 450  loss_detr: 9.65
+  Car 3D AP (R40, E/M/H)  30.6313 / 22.7602 / 19.6632
+  Car BEV AP (R40, E/M/H) 39.3440 / 29.3188 / 25.5714
+
+Epoch 016/250
+  Batch 000  loss_detr: 9.41
+  Batch 030  loss_detr: 9.16
+  Batch 060  loss_detr: 8.95
+  Batch 090  loss_detr: 9.62
+  Batch 120  loss_detr: 7.73
+  Batch 150  loss_detr: 15.21
+  Batch 180  loss_detr: 16.00
+  Batch 210  loss_detr: 10.32
+  Batch 240  loss_detr: 12.93
+  Batch 270  loss_detr: 10.41
+  Batch 300  loss_detr: 9.61
+  Batch 330  loss_detr: 11.98
+  Batch 360  loss_detr: 13.13
+  Batch 390  loss_detr: 9.31
+  Batch 420  loss_detr: 12.81
+  Batch 450  loss_detr: 6.67
+  Car 3D AP (R40, E/M/H)  30.3211 / 22.6071 / 19.3457
+  Car BEV AP (R40, E/M/H) 39.7620 / 29.1394 / 25.2953
+
+Epoch 017/250
+  Batch 000  loss_detr: 7.87
+  Batch 030  loss_detr: 12.97
+  Batch 060  loss_detr: 12.77
+  Batch 090  loss_detr: 9.73
+  Batch 120  loss_detr: 8.18
+  Batch 150  loss_detr: 10.69
+  Batch 180  loss_detr: 11.76
+  Batch 210  loss_detr: 11.62
+  Batch 240  loss_detr: 8.43
+  Batch 270  loss_detr: 9.53
+  Batch 300  loss_detr: 9.00
+  Batch 330  loss_detr: 7.42
+  Batch 360  loss_detr: 10.91
+  Batch 390  loss_detr: 9.83
+  Batch 420  loss_detr: 10.59
+  Batch 450  loss_detr: 12.35
+  Car 3D AP (R40, E/M/H)  27.8399 / 21.3259 / 18.9237
+  Car BEV AP (R40, E/M/H) 39.1036 / 28.1533 / 25.2271
+
+Epoch 018/250
+  Batch 000  loss_detr: 11.47
+  Batch 030  loss_detr: 10.95
+  Batch 060  loss_detr: 14.28
+  Batch 090  loss_detr: 9.56
+  Batch 120  loss_detr: 6.81
+  Batch 150  loss_detr: 15.03
+  Batch 180  loss_detr: 7.97
+  Batch 210  loss_detr: 16.63
+  Batch 240  loss_detr: 12.58
+  Batch 270  loss_detr: 8.64
+  Batch 300  loss_detr: 12.23
+  Batch 330  loss_detr: 7.16
+  Batch 360  loss_detr: 7.46
+  Batch 390  loss_detr: 11.04
+  Batch 420  loss_detr: 9.36
+  Batch 450  loss_detr: 9.60
+  Car 3D AP (R40, E/M/H)  26.3007 / 20.5151 / 17.5680
+  Car BEV AP (R40, E/M/H) 36.2627 / 27.7314 / 24.2968
+
+Epoch 019/250
+  Batch 000  loss_detr: 11.69
+  Batch 030  loss_detr: 7.87
+  Batch 060  loss_detr: 7.32
+  Batch 090  loss_detr: 9.43
+  Batch 120  loss_detr: 8.85
+  Batch 150  loss_detr: 7.88
+  Batch 180  loss_detr: 9.06
+  Batch 210  loss_detr: 10.78
+  Batch 240  loss_detr: 11.78
+  Batch 270  loss_detr: 8.29
+  Batch 300  loss_detr: 10.94
+  Batch 330  loss_detr: 8.81
+  Batch 360  loss_detr: 11.80
+  Batch 390  loss_detr: 11.12
+  Batch 420  loss_detr: 10.63
+  Batch 450  loss_detr: 7.43
+  Car 3D AP (R40, E/M/H)  24.3260 / 18.0507 / 14.9867
+  Car BEV AP (R40, E/M/H) 34.0211 / 24.2489 / 20.5747
+
+Epoch 020/250
+  Batch 000  loss_detr: 10.52
+  Batch 030  loss_detr: 11.09
+  Batch 060  loss_detr: 9.80
+  Batch 090  loss_detr: 10.17
+  Batch 120  loss_detr: 6.00
+  Batch 150  loss_detr: 12.13
+  Batch 180  loss_detr: 9.15
+  Batch 210  loss_detr: 10.03
+  Batch 240  loss_detr: 7.92
+  Batch 270  loss_detr: 8.34
+  Batch 300  loss_detr: 12.13
+  Batch 330  loss_detr: 16.00
+  Batch 360  loss_detr: 11.63
+  Batch 390  loss_detr: 11.26
+  Batch 420  loss_detr: 9.39
+  Batch 450  loss_detr: 12.35
+  Car 3D AP (R40, E/M/H)  29.1224 / 22.1884 / 19.0140
+  Car BEV AP (R40, E/M/H) 38.7165 / 28.6279 / 25.0701
+
+Epoch 021/250
+  Batch 000  loss_detr: 8.68
+  Batch 030  loss_detr: 6.27
+  Batch 060  loss_detr: 8.79
+  Batch 090  loss_detr: 7.57
+  Batch 120  loss_detr: 8.92
+  Batch 150  loss_detr: 9.40
+  Batch 180  loss_detr: 11.93
+  Batch 210  loss_detr: 11.86
+  Batch 240  loss_detr: 9.70
+  Batch 270  loss_detr: 12.48
+  Batch 300  loss_detr: 8.98
+  Batch 330  loss_detr: 11.48
+  Batch 360  loss_detr: 11.80
+  Batch 390  loss_detr: 12.53
+  Batch 420  loss_detr: 11.64
+  Batch 450  loss_detr: 17.01
+  Car 3D AP (R40, E/M/H)  29.4526 / 22.4577 / 19.6159
+  Car BEV AP (R40, E/M/H) 38.9017 / 28.9407 / 25.3548
+
+Epoch 022/250
+  Batch 000  loss_detr: 15.63
+  Batch 030  loss_detr: 11.08
+  Batch 060  loss_detr: 9.97
+  Batch 090  loss_detr: 11.10
+  Batch 120  loss_detr: 6.56
+  Batch 150  loss_detr: 9.13
+  Batch 180  loss_detr: 8.22
+  Batch 210  loss_detr: 15.94
+  Batch 240  loss_detr: 7.91
+  Batch 270  loss_detr: 7.87
+  Batch 300  loss_detr: 11.24
+  Batch 330  loss_detr: 14.33
+  Batch 360  loss_detr: 9.41
+  Batch 390  loss_detr: 9.83
+  Batch 420  loss_detr: 10.09
+  Batch 450  loss_detr: 12.77
+  Car 3D AP (R40, E/M/H)  28.3548 / 21.5213 / 19.1456
+  Car BEV AP (R40, E/M/H) 39.6473 / 29.3075 / 25.5870
+
+Epoch 023/250
+  Batch 000  loss_detr: 13.36
+  Batch 030  loss_detr: 11.25
+  Batch 060  loss_detr: 8.88
+  Batch 090  loss_detr: 12.77
+  Batch 120  loss_detr: 8.09
+  Batch 150  loss_detr: 11.88
+  Batch 180  loss_detr: 12.18
+  Batch 210  loss_detr: 14.30
+  Batch 240  loss_detr: 10.51
+  Batch 270  loss_detr: 8.43
+  Batch 300  loss_detr: 11.86
+  Batch 330  loss_detr: 14.08
+  Batch 360  loss_detr: 12.06
+  Batch 390  loss_detr: 12.76
+  Batch 420  loss_detr: 12.19
+  Batch 450  loss_detr: 12.27
+  Car 3D AP (R40, E/M/H)  29.5590 / 21.7453 / 18.2881
+  Car BEV AP (R40, E/M/H) 40.3384 / 29.5279 / 25.5140
+
+Epoch 024/250
+  Batch 000  loss_detr: 12.36
+  Batch 030  loss_detr: 11.16
+  Batch 060  loss_detr: 12.27
+  Batch 090  loss_detr: 9.38
+  Batch 120  loss_detr: 13.10
+  Batch 150  loss_detr: 8.24
+  Batch 180  loss_detr: 8.02
+  Batch 210  loss_detr: 6.10
+  Batch 240  loss_detr: 11.22
+  Batch 270  loss_detr: 10.36
+  Batch 300  loss_detr: 9.85
+  Batch 330  loss_detr: 8.78
+  Batch 360  loss_detr: 10.06
+  Batch 390  loss_detr: 11.98
+  Batch 420  loss_detr: 8.69
+  Batch 450  loss_detr: 10.44
+  Car 3D AP (R40, E/M/H)  24.8354 / 18.9622 / 16.1579
+  Car BEV AP (R40, E/M/H) 35.4878 / 26.0604 / 22.3805
+
+Epoch 025/250
+  Batch 000  loss_detr: 12.25
+  Batch 030  loss_detr: 16.02
+  Batch 060  loss_detr: 13.40
+  Batch 090  loss_detr: 7.06
+  Batch 120  loss_detr: 8.53
+  Batch 150  loss_detr: 14.32
+  Batch 180  loss_detr: 9.58
+  Batch 210  loss_detr: 10.07
+  Batch 240  loss_detr: 15.73
+  Batch 270  loss_detr: 5.02
+  Batch 300  loss_detr: 9.37
+  Batch 330  loss_detr: 9.97
+  Batch 360  loss_detr: 7.94
+  Batch 390  loss_detr: 16.64
+  Batch 420  loss_detr: 15.28
+  Batch 450  loss_detr: 10.28
+  Car 3D AP (R40, E/M/H)  21.3834 / 17.0516 / 15.1677
+  Car BEV AP (R40, E/M/H) 32.6988 / 24.8644 / 22.3031
+
+Epoch 026/250
+  Batch 000  loss_detr: 10.68
+  Batch 030  loss_detr: 10.03
+  Batch 060  loss_detr: 9.97
+  Batch 090  loss_detr: 8.17
+  Batch 120  loss_detr: 12.39
+  Batch 150  loss_detr: 10.63
+  Batch 180  loss_detr: 14.51
+  Batch 210  loss_detr: 13.03
+  Batch 240  loss_detr: 10.40
+  Batch 270  loss_detr: 13.69
+  Batch 300  loss_detr: 12.35
+  Batch 330  loss_detr: 13.08
+  Batch 360  loss_detr: 8.33
+  Batch 390  loss_detr: 12.70
+  Batch 420  loss_detr: 14.79
+  Batch 450  loss_detr: 12.30
+  Car 3D AP (R40, E/M/H)  22.8298 / 17.4038 / 14.4244
+  Car BEV AP (R40, E/M/H) 33.4116 / 24.2894 / 20.4753
+
+Epoch 027/250
+  Batch 000  loss_detr: 13.23
+  Batch 030  loss_detr: 9.26
+  Batch 060  loss_detr: 7.64
+  Batch 090  loss_detr: 15.43
+  Batch 120  loss_detr: 6.91
+  Batch 150  loss_detr: 12.26
+  Batch 180  loss_detr: 5.51
+  Batch 210  loss_detr: 7.05
+  Batch 240  loss_detr: 11.38
+  Batch 270  loss_detr: 10.14
+  Batch 300  loss_detr: 7.68
+  Batch 330  loss_detr: 15.88
+  Batch 360  loss_detr: 12.52
+  Batch 390  loss_detr: 11.41
+  Batch 420  loss_detr: 9.48
+  Batch 450  loss_detr: 9.69
+  Car 3D AP (R40, E/M/H)  24.2657 / 19.6061 / 17.1156
+  Car BEV AP (R40, E/M/H) 34.0721 / 26.3039 / 23.8969
+
+Epoch 028/250
+  Batch 000  loss_detr: 11.01
+  Batch 030  loss_detr: 8.93
+  Batch 060  loss_detr: 12.13
+  Batch 090  loss_detr: 9.41
+  Batch 120  loss_detr: 9.39
+  Batch 150  loss_detr: 11.96
+  Batch 180  loss_detr: 9.86
+  Batch 210  loss_detr: 11.09
+  Batch 240  loss_detr: 13.33
+  Batch 270  loss_detr: 7.84
+  Batch 300  loss_detr: 12.27
+  Batch 330  loss_detr: 10.84
+  Batch 360  loss_detr: 8.75
+  Batch 390  loss_detr: 9.63
+  Batch 420  loss_detr: 10.03
+  Batch 450  loss_detr: 12.45
+  Car 3D AP (R40, E/M/H)  28.9300 / 21.5292 / 19.1656
+  Car BEV AP (R40, E/M/H) 39.4929 / 29.2081 / 25.4533
+
+Epoch 029/250
+  Batch 000  loss_detr: 12.85
+  Batch 030  loss_detr: 12.26
+  Batch 060  loss_detr: 8.55
+  Batch 090  loss_detr: 9.65
+  Batch 120  loss_detr: 11.64
+  Batch 150  loss_detr: 13.33
+  Batch 180  loss_detr: 11.22
+  Batch 210  loss_detr: 10.21
+  Batch 240  loss_detr: 17.17
+  Batch 270  loss_detr: 9.67
+  Batch 300  loss_detr: 11.60
+  Batch 330  loss_detr: 12.79
+  Batch 360  loss_detr: 12.78
+  Batch 390  loss_detr: 9.42
+  Batch 420  loss_detr: 8.28
+  Batch 450  loss_detr: 10.29
+  Car 3D AP (R40, E/M/H)  21.9897 / 16.7628 / 14.2051
+  Car BEV AP (R40, E/M/H) 31.9522 / 24.3683 / 21.0924
+
+Epoch 030/250
+  Batch 000  loss_detr: 13.56
+  Batch 030  loss_detr: 15.84
+  Batch 060  loss_detr: 10.29
+  Batch 090  loss_detr: 11.89
+  Batch 120  loss_detr: 7.81
+  Batch 150  loss_detr: 9.60
+  Batch 180  loss_detr: 13.92
+  Batch 210  loss_detr: 9.67
+  Batch 240  loss_detr: 9.82
+  Batch 270  loss_detr: 9.80
+  Batch 300  loss_detr: 8.96
+  Batch 330  loss_detr: 9.55
+  Batch 360  loss_detr: 12.25
+  Batch 390  loss_detr: 11.46
+  Batch 420  loss_detr: 9.85
+  Batch 450  loss_detr: 10.41
+  Car 3D AP (R40, E/M/H)  29.3001 / 21.8418 / 19.5410
+  Car BEV AP (R40, E/M/H) 38.3259 / 28.6613 / 25.3006
+
+Epoch 031/250
+  Batch 000  loss_detr: 12.76
+  Batch 030  loss_detr: 6.82
+  Batch 060  loss_detr: 9.00
+  Batch 090  loss_detr: 11.71
+  Batch 120  loss_detr: 13.73
+  Batch 150  loss_detr: 8.08
+  Batch 180  loss_detr: 11.33
+  Batch 210  loss_detr: 11.00
+  Batch 240  loss_detr: 10.98
+  Batch 270  loss_detr: 9.79
+  Batch 300  loss_detr: 12.62
+  Batch 330  loss_detr: 15.52
+  Batch 360  loss_detr: 8.67
+  Batch 390  loss_detr: 10.80
+  Batch 420  loss_detr: 10.37
+  Batch 450  loss_detr: 13.91
+  Car 3D AP (R40, E/M/H)  27.1885 / 20.9062 / 18.5699
+  Car BEV AP (R40, E/M/H) 37.6941 / 28.2842 / 24.6903
+
+Epoch 032/250
+  Batch 000  loss_detr: 13.43
+  Batch 030  loss_detr: 8.56
+  Batch 060  loss_detr: 8.18
+  Batch 090  loss_detr: 14.57
+  Batch 120  loss_detr: 17.99
+  Batch 150  loss_detr: 12.85
+  Batch 180  loss_detr: 15.37
+  Batch 210  loss_detr: 8.76
+  Batch 240  loss_detr: 14.85
+  Batch 270  loss_detr: 12.00
+  Batch 300  loss_detr: 7.65
+  Batch 330  loss_detr: 12.02
+  Batch 360  loss_detr: 16.79
+  Batch 390  loss_detr: 8.66
+  Batch 420  loss_detr: 10.55
+  Batch 450  loss_detr: 13.94
+  Car 3D AP (R40, E/M/H)  25.2247 / 19.5256 / 16.4891
+  Car BEV AP (R40, E/M/H) 34.7572 / 26.6412 / 23.2042
+
+Epoch 033/250
+  Batch 000  loss_detr: 11.13
+  Batch 030  loss_detr: 13.08
+  Batch 060  loss_detr: 7.67
+  Batch 090  loss_detr: 9.31
+  Batch 120  loss_detr: 6.77
+  Batch 150  loss_detr: 12.30
+  Batch 180  loss_detr: 10.47
+  Batch 210  loss_detr: 10.82
+  Batch 240  loss_detr: 13.01
+  Batch 270  loss_detr: 10.26
+  Batch 300  loss_detr: 14.70
+  Batch 330  loss_detr: 11.08
+  Batch 360  loss_detr: 10.42
+  Batch 390  loss_detr: 9.28
+  Batch 420  loss_detr: 6.88
+  Batch 450  loss_detr: 12.17
+  Car 3D AP (R40, E/M/H)  26.2777 / 19.0505 / 17.0920
+  Car BEV AP (R40, E/M/H) 35.2664 / 25.7586 / 22.6638
+
+Epoch 034/250
+  Batch 000  loss_detr: 18.19
+  Batch 030  loss_detr: 11.78
+  Batch 060  loss_detr: 11.68
+  Batch 090  loss_detr: 13.55
+  Batch 120  loss_detr: 7.62
+  Batch 150  loss_detr: 12.57
+  Batch 180  loss_detr: 10.84
+  Batch 210  loss_detr: 9.61
+  Batch 240  loss_detr: 11.74
+  Batch 270  loss_detr: 6.72
+  Batch 300  loss_detr: 12.43
+  Batch 330  loss_detr: 11.67
+  Batch 360  loss_detr: 6.56
+  Batch 390  loss_detr: 8.24
+  Batch 420  loss_detr: 9.98
+  Batch 450  loss_detr: 13.59
+  Car 3D AP (R40, E/M/H)  25.3001 / 19.1870 / 17.2385
+  Car BEV AP (R40, E/M/H) 36.9932 / 27.5134 / 24.3363
+
+Epoch 035/250
+  Batch 000  loss_detr: 10.18
+  Batch 030  loss_detr: 11.90
+  Batch 060  loss_detr: 11.04
+  Batch 090  loss_detr: 7.94
+  Batch 120  loss_detr: 8.99
+  Batch 150  loss_detr: 11.53
+  Batch 180  loss_detr: 9.17
+  Batch 210  loss_detr: 13.50
+  Batch 240  loss_detr: 9.78
+  Batch 270  loss_detr: 10.65
+  Batch 300  loss_detr: 10.33
+  Batch 330  loss_detr: 6.32
+  Batch 360  loss_detr: 14.84
+  Batch 390  loss_detr: 8.62
+  Batch 420  loss_detr: 6.15
+  Batch 450  loss_detr: 10.24
+  Car 3D AP (R40, E/M/H)  30.7301 / 23.0705 / 19.8617
+  Car BEV AP (R40, E/M/H) 40.1913 / 29.4858 / 25.6870
+
+Epoch 036/250
+  Batch 000  loss_detr: 11.53
+  Batch 030  loss_detr: 9.85
+  Batch 060  loss_detr: 12.57
+  Batch 090  loss_detr: 12.55
+  Batch 120  loss_detr: 8.13
+  Batch 150  loss_detr: 10.42
+  Batch 180  loss_detr: 7.27
+  Batch 210  loss_detr: 11.47
+  Batch 240  loss_detr: 13.63
+  Batch 270  loss_detr: 8.75
+  Batch 300  loss_detr: 9.23
+  Batch 330  loss_detr: 10.18
+  Batch 360  loss_detr: 10.49
+  Batch 390  loss_detr: 12.27
+  Batch 420  loss_detr: 9.97
+  Batch 450  loss_detr: 11.04
+  Car 3D AP (R40, E/M/H)  27.3407 / 20.1744 / 17.0239
+  Car BEV AP (R40, E/M/H) 37.4268 / 26.7007 / 22.9537
+
+Epoch 037/250
+  Batch 000  loss_detr: 10.13
+  Batch 030  loss_detr: 11.19
+  Batch 060  loss_detr: 9.79
+  Batch 090  loss_detr: 12.88
+  Batch 120  loss_detr: 7.84
+  Batch 150  loss_detr: 8.65
+  Batch 180  loss_detr: 15.37
+  Batch 210  loss_detr: 7.36
+  Batch 240  loss_detr: 15.33
+  Batch 270  loss_detr: 12.06
+  Batch 300  loss_detr: 15.01
+  Batch 330  loss_detr: 8.90
+  Batch 360  loss_detr: 10.49
+  Batch 390  loss_detr: 7.66
+  Batch 420  loss_detr: 12.93
+  Batch 450  loss_detr: 11.23
+  Car 3D AP (R40, E/M/H)  30.0845 / 22.0263 / 19.4454
+  Car BEV AP (R40, E/M/H) 40.2132 / 29.2839 / 25.5713
+
+Epoch 038/250
+  Batch 000  loss_detr: 10.20
+  Batch 030  loss_detr: 8.40
+  Batch 060  loss_detr: 12.55
+  Batch 090  loss_detr: 8.25
+  Batch 120  loss_detr: 10.85
+  Batch 150  loss_detr: 11.69
+  Batch 180  loss_detr: 9.34
+  Batch 210  loss_detr: 10.92
+  Batch 240  loss_detr: 8.36
+  Batch 270  loss_detr: 12.02
+  Batch 300  loss_detr: 10.69
+  Batch 330  loss_detr: 8.91
+  Batch 360  loss_detr: 7.02
+  Batch 390  loss_detr: 9.67
+  Batch 420  loss_detr: 7.94
+  Batch 450  loss_detr: 12.08
+  Car 3D AP (R40, E/M/H)  29.2687 / 21.1958 / 18.6518
+  Car BEV AP (R40, E/M/H) 38.1566 / 27.8868 / 24.3594
+
+Epoch 039/250
+  Batch 000  loss_detr: 9.67
+  Batch 030  loss_detr: 11.46
+  Batch 060  loss_detr: 10.41
+  Batch 090  loss_detr: 12.26
+  Batch 120  loss_detr: 12.46
+  Batch 150  loss_detr: 11.86
+  Batch 180  loss_detr: 11.62
+  Batch 210  loss_detr: 5.70
+  Batch 240  loss_detr: 11.35
+  Batch 270  loss_detr: 8.33
+  Batch 300  loss_detr: 9.01
+  Batch 330  loss_detr: 9.77
+  Batch 360  loss_detr: 10.86
+  Batch 390  loss_detr: 9.79
+  Batch 420  loss_detr: 13.05
+  Batch 450  loss_detr: 10.91
+  Car 3D AP (R40, E/M/H)  25.8991 / 20.1920 / 17.3099
+  Car BEV AP (R40, E/M/H) 38.3878 / 28.4039 / 24.8640
+
+Epoch 040/250
+  Batch 000  loss_detr: 8.88
+  Batch 030  loss_detr: 8.75
+  Batch 060  loss_detr: 9.75
+  Batch 090  loss_detr: 5.31
+  Batch 120  loss_detr: 6.09
+  Batch 150  loss_detr: 8.18
+  Batch 180  loss_detr: 13.86
+  Batch 210  loss_detr: 10.15
+  Batch 240  loss_detr: 9.17
+  Batch 270  loss_detr: 13.42
+  Batch 300  loss_detr: 8.62
+  Batch 330  loss_detr: 11.66
+  Batch 360  loss_detr: 11.43
+  Batch 390  loss_detr: 8.75
+  Batch 420  loss_detr: 9.44
+  Batch 450  loss_detr: 10.87
+  Car 3D AP (R40, E/M/H)  30.4466 / 21.9042 / 18.4048
+  Car BEV AP (R40, E/M/H) 39.0746 / 27.5348 / 24.4303
+
+Epoch 041/250
+  Batch 000  loss_detr: 8.68
+  Batch 030  loss_detr: 10.32
+  Batch 060  loss_detr: 6.69
+  Batch 090  loss_detr: 13.37
+  Batch 120  loss_detr: 10.89
+  Batch 150  loss_detr: 9.51
+  Batch 180  loss_detr: 7.34
+  Batch 210  loss_detr: 5.21
+  Batch 240  loss_detr: 12.16
+  Batch 270  loss_detr: 9.74
+  Batch 300  loss_detr: 7.21
+  Batch 330  loss_detr: 10.77
+  Batch 360  loss_detr: 9.40
+  Batch 390  loss_detr: 11.47
+  Batch 420  loss_detr: 12.16
+  Batch 450  loss_detr: 13.15
+  Car 3D AP (R40, E/M/H)  32.1535 / 23.7404 / 20.5661
+  Car BEV AP (R40, E/M/H) 42.1854 / 30.2967 / 27.5148
+
+Epoch 042/250
+  Batch 000  loss_detr: 11.53
+  Batch 030  loss_detr: 12.85
+  Batch 060  loss_detr: 7.24
+  Batch 090  loss_detr: 12.32
+  Batch 120  loss_detr: 14.04
+  Batch 150  loss_detr: 7.73
+  Batch 180  loss_detr: 5.08
+  Batch 210  loss_detr: 5.97
+  Batch 240  loss_detr: 13.94
+  Batch 270  loss_detr: 12.06
+  Batch 300  loss_detr: 11.01
+  Batch 330  loss_detr: 11.60
+  Batch 360  loss_detr: 8.01
+  Batch 390  loss_detr: 10.04
+  Batch 420  loss_detr: 12.72
+  Batch 450  loss_detr: 12.88
+  Car 3D AP (R40, E/M/H)  27.5724 / 21.0013 / 17.7797
+  Car BEV AP (R40, E/M/H) 37.2287 / 27.2877 / 24.3575
+
+Epoch 043/250
+  Batch 000  loss_detr: 8.68
+  Batch 030  loss_detr: 10.45
+  Batch 060  loss_detr: 12.73
+  Batch 090  loss_detr: 14.56
+  Batch 120  loss_detr: 4.51
+  Batch 150  loss_detr: 8.76
+  Batch 180  loss_detr: 8.61
+  Batch 210  loss_detr: 12.32
+  Batch 240  loss_detr: 12.92
+  Batch 270  loss_detr: 10.32
+  Batch 300  loss_detr: 9.87
+  Batch 330  loss_detr: 11.02
+  Batch 360  loss_detr: 10.42
+  Batch 390  loss_detr: 11.14
+  Batch 420  loss_detr: 10.62
+  Batch 450  loss_detr: 13.89
+  Car 3D AP (R40, E/M/H)  28.4609 / 20.7542 / 17.4758
+  Car BEV AP (R40, E/M/H) 37.8176 / 28.0059 / 24.1804
+
+Epoch 044/250
+  Batch 000  loss_detr: 10.35
+  Batch 030  loss_detr: 7.35
+  Batch 060  loss_detr: 6.09
+  Batch 090  loss_detr: 7.45
+  Batch 120  loss_detr: 5.82
+  Batch 150  loss_detr: 10.59
+  Batch 180  loss_detr: 15.35
+  Batch 210  loss_detr: 7.87
+  Batch 240  loss_detr: 9.80
+  Batch 270  loss_detr: 12.35
+  Batch 300  loss_detr: 10.17
+  Batch 330  loss_detr: 7.30
+  Batch 360  loss_detr: 8.92
+  Batch 390  loss_detr: 11.40
+  Batch 420  loss_detr: 7.15
+  Batch 450  loss_detr: 6.31
+  Car 3D AP (R40, E/M/H)  27.7472 / 20.8685 / 17.5150
+  Car BEV AP (R40, E/M/H) 38.2537 / 28.3989 / 24.5673
+
+Epoch 045/250
+  Batch 000  loss_detr: 10.16
+  Batch 030  loss_detr: 12.28
+  Batch 060  loss_detr: 13.86
+  Batch 090  loss_detr: 10.13
+  Batch 120  loss_detr: 8.30
+  Batch 150  loss_detr: 10.49
+  Batch 180  loss_detr: 9.91
+  Batch 210  loss_detr: 11.59
+  Batch 240  loss_detr: 10.27
+  Batch 270  loss_detr: 12.03
+  Batch 300  loss_detr: 9.36
+  Batch 330  loss_detr: 8.92
+  Batch 360  loss_detr: 10.94
+  Batch 390  loss_detr: 7.99
+  Batch 420  loss_detr: 11.94
+  Batch 450  loss_detr: 7.86
+  Car 3D AP (R40, E/M/H)  27.7812 / 20.8719 / 17.9184
+  Car BEV AP (R40, E/M/H) 36.5456 / 26.9742 / 24.4126
+
+Epoch 046/250
+  Batch 000  loss_detr: 10.09
+  Batch 030  loss_detr: 13.32
+  Batch 060  loss_detr: 12.86
+  Batch 090  loss_detr: 9.83
+  Batch 120  loss_detr: 14.05
+  Batch 150  loss_detr: 9.52
+  Batch 180  loss_detr: 13.48
+  Batch 210  loss_detr: 11.98
+  Batch 240  loss_detr: 10.91
+  Batch 270  loss_detr: 10.42
+  Batch 300  loss_detr: 12.11
+  Batch 330  loss_detr: 12.94
+  Batch 360  loss_detr: 11.30
+  Batch 390  loss_detr: 10.88
+  Batch 420  loss_detr: 12.59
+  Batch 450  loss_detr: 9.98
+  Car 3D AP (R40, E/M/H)  30.2191 / 22.7688 / 19.7757
+  Car BEV AP (R40, E/M/H) 39.8084 / 29.1100 / 25.6201
+
+Epoch 047/250
+  Batch 000  loss_detr: 12.06
+  Batch 030  loss_detr: 9.13
+  Batch 060  loss_detr: 11.74
+  Batch 090  loss_detr: 7.24
+  Batch 120  loss_detr: 11.71
+  Batch 150  loss_detr: 10.11
+  Batch 180  loss_detr: 9.76
+  Batch 210  loss_detr: 9.75
+  Batch 240  loss_detr: 13.02
+  Batch 270  loss_detr: 5.46
+  Batch 300  loss_detr: 12.65
+  Batch 330  loss_detr: 11.76
+  Batch 360  loss_detr: 10.42
+  Batch 390  loss_detr: 12.44
+  Batch 420  loss_detr: 9.03
+  Batch 450  loss_detr: 13.25
+  Car 3D AP (R40, E/M/H)  30.4622 / 22.7954 / 19.7209
+  Car BEV AP (R40, E/M/H) 40.2907 / 29.5420 / 25.7098
+
+Epoch 048/250
+  Batch 000  loss_detr: 12.32
+  Batch 030  loss_detr: 9.33
+  Batch 060  loss_detr: 7.62
+  Batch 090  loss_detr: 13.69
+  Batch 120  loss_detr: 10.12
+  Batch 150  loss_detr: 10.82
+  Batch 180  loss_detr: 12.18
+  Batch 210  loss_detr: 11.69
+  Batch 240  loss_detr: 11.91
+  Batch 270  loss_detr: 7.70
+  Batch 300  loss_detr: 10.79
+  Batch 330  loss_detr: 8.87
+  Batch 360  loss_detr: 10.27
+  Batch 390  loss_detr: 13.37
+  Batch 420  loss_detr: 10.06
+  Batch 450  loss_detr: 8.80
+  Car 3D AP (R40, E/M/H)  28.9915 / 21.7948 / 19.4056
+  Car BEV AP (R40, E/M/H) 39.6563 / 29.2893 / 25.6067
+
+Epoch 049/250
+  Batch 000  loss_detr: 11.55
+  Batch 030  loss_detr: 10.10
+  Batch 060  loss_detr: 12.48
+  Batch 090  loss_detr: 6.36
+  Batch 120  loss_detr: 10.58
+  Batch 150  loss_detr: 6.38
+  Batch 180  loss_detr: 11.53
+  Batch 210  loss_detr: 7.86
+  Batch 240  loss_detr: 11.80
+  Batch 270  loss_detr: 6.95
+  Batch 300  loss_detr: 8.50
+  Batch 330  loss_detr: 14.57
+  Batch 360  loss_detr: 12.57
+  Batch 390  loss_detr: 10.80
+  Batch 420  loss_detr: 12.01
+  Batch 450  loss_detr: 11.43
+  Car 3D AP (R40, E/M/H)  23.5556 / 18.2884 / 16.3697
+  Car BEV AP (R40, E/M/H) 32.5952 / 24.3892 / 22.0592
+
+Epoch 050/250
+  Batch 000  loss_detr: 11.07
+  Batch 030  loss_detr: 14.04
+  Batch 060  loss_detr: 13.86
+  Batch 090  loss_detr: 13.60
+  Batch 120  loss_detr: 10.43
+  Batch 150  loss_detr: 13.33
+  Batch 180  loss_detr: 7.07
+  Batch 210  loss_detr: 10.80
+  Batch 240  loss_detr: 11.26
+  Batch 270  loss_detr: 11.95
+  Batch 300  loss_detr: 8.52
+  Batch 330  loss_detr: 12.05
+  Batch 360  loss_detr: 8.20
+  Batch 390  loss_detr: 10.61
+  Batch 420  loss_detr: 9.75
+  Batch 450  loss_detr: 9.51
+  Car 3D AP (R40, E/M/H)  31.5829 / 23.4329 / 20.2603
+  Car BEV AP (R40, E/M/H) 42.1576 / 30.2402 / 26.4747
+
+Epoch 051/250
+  Batch 000  loss_detr: 13.22
+  Batch 030  loss_detr: 11.96
+  Batch 060  loss_detr: 13.29
+  Batch 090  loss_detr: 9.29
+  Batch 120  loss_detr: 9.11
+  Batch 150  loss_detr: 6.97
+  Batch 180  loss_detr: 13.02
+  Batch 210  loss_detr: 8.49
+  Batch 240  loss_detr: 5.55
+  Batch 270  loss_detr: 4.81
+  Batch 300  loss_detr: 8.91
+  Batch 330  loss_detr: 10.86
+  Batch 360  loss_detr: 9.04
+  Batch 390  loss_detr: 12.52
+  Batch 420  loss_detr: 8.91
+  Batch 450  loss_detr: 7.89
+  Car 3D AP (R40, E/M/H)  30.0321 / 23.2792 / 20.2540
+  Car BEV AP (R40, E/M/H) 41.3734 / 31.1546 / 27.5360
+
+Epoch 052/250
+  Batch 000  loss_detr: 13.84
+  Batch 030  loss_detr: 16.76
+  Batch 060  loss_detr: 10.14
+  Batch 090  loss_detr: 10.04
+  Batch 120  loss_detr: 17.07
+  Batch 150  loss_detr: 9.77
+  Batch 180  loss_detr: 8.97
+  Batch 210  loss_detr: 9.07
+  Batch 240  loss_detr: 15.34
+  Batch 270  loss_detr: 9.01
+  Batch 300  loss_detr: 8.02
+  Batch 330  loss_detr: 15.72
+  Batch 360  loss_detr: 9.62
+  Batch 390  loss_detr: 13.04
+  Batch 420  loss_detr: 12.89
+  Batch 450  loss_detr: 9.54
+  Car 3D AP (R40, E/M/H)  26.3116 / 20.1701 / 17.9104
+  Car BEV AP (R40, E/M/H) 38.6693 / 28.3446 / 24.7529
+
+Epoch 053/250
+  Batch 000  loss_detr: 12.26
+  Batch 030  loss_detr: 15.64
+  Batch 060  loss_detr: 12.81
+  Batch 090  loss_detr: 12.09
+  Batch 120  loss_detr: 7.28
+  Batch 150  loss_detr: 6.61
+  Batch 180  loss_detr: 9.22
+  Batch 210  loss_detr: 12.00
+  Batch 240  loss_detr: 9.50
+  Batch 270  loss_detr: 9.56
+  Batch 300  loss_detr: 9.59
+  Batch 330  loss_detr: 14.33
+  Batch 360  loss_detr: 13.00
+  Batch 390  loss_detr: 12.64
+  Batch 420  loss_detr: 8.51
+  Batch 450  loss_detr: 5.80
+  Car 3D AP (R40, E/M/H)  35.0940 / 24.6819 / 20.8842
+  Car BEV AP (R40, E/M/H) 44.5597 / 32.0507 / 27.8115
+
+Epoch 054/250
+  Batch 000  loss_detr: 13.41
+  Batch 030  loss_detr: 10.52
+  Batch 060  loss_detr: 11.06
+  Batch 090  loss_detr: 8.92
+  Batch 120  loss_detr: 9.43
+  Batch 150  loss_detr: 11.44
+  Batch 180  loss_detr: 10.95
+  Batch 210  loss_detr: 8.99
+  Batch 240  loss_detr: 11.75
+  Batch 270  loss_detr: 7.89
+  Batch 300  loss_detr: 10.39
+  Batch 330  loss_detr: 11.95
+  Batch 360  loss_detr: 8.61
+  Batch 390  loss_detr: 10.60
+  Batch 420  loss_detr: 15.85
+  Batch 450  loss_detr: 9.20
+  Car 3D AP (R40, E/M/H)  29.3366 / 21.7388 / 18.5990
+  Car BEV AP (R40, E/M/H) 38.4445 / 27.8433 / 24.8213
+
+Epoch 055/250
+  Batch 000  loss_detr: 10.19
+  Batch 030  loss_detr: 11.87
+  Batch 060  loss_detr: 10.49
+  Batch 090  loss_detr: 12.59
+  Batch 120  loss_detr: 7.90
+  Batch 150  loss_detr: 10.32
+  Batch 180  loss_detr: 12.98
+  Batch 210  loss_detr: 9.05
+  Batch 240  loss_detr: 10.05
+  Batch 270  loss_detr: 8.51
+  Batch 300  loss_detr: 11.57
+  Batch 330  loss_detr: 11.07
+  Batch 360  loss_detr: 8.84
+  Batch 390  loss_detr: 7.65
+  Batch 420  loss_detr: 9.09
+  Batch 450  loss_detr: 8.74
+  Car 3D AP (R40, E/M/H)  26.7982 / 20.7194 / 17.6942
+  Car BEV AP (R40, E/M/H) 36.7487 / 27.1558 / 23.4107
+
+Epoch 056/250
+  Batch 000  loss_detr: 11.88
+  Batch 030  loss_detr: 5.68
+  Batch 060  loss_detr: 12.40
+  Batch 090  loss_detr: 8.32
+  Batch 120  loss_detr: 8.78
+  Batch 150  loss_detr: 13.68
+  Batch 180  loss_detr: 4.45
+  Batch 210  loss_detr: 10.98
+  Batch 240  loss_detr: 11.53
+  Batch 270  loss_detr: 5.55
+  Batch 300  loss_detr: 11.62
+  Batch 330  loss_detr: 9.15
+  Batch 360  loss_detr: 7.86
+  Batch 390  loss_detr: 9.23
+  Batch 420  loss_detr: 11.50
+  Batch 450  loss_detr: 13.91
+  Car 3D AP (R40, E/M/H)  31.5600 / 23.8353 / 20.5633
+  Car BEV AP (R40, E/M/H) 41.3725 / 30.3399 / 27.4448
+
+Epoch 057/250
+  Batch 000  loss_detr: 9.91
+  Batch 030  loss_detr: 11.41
+  Batch 060  loss_detr: 7.90
+  Batch 090  loss_detr: 5.86
+  Batch 120  loss_detr: 11.28
+  Batch 150  loss_detr: 12.26
+  Batch 180  loss_detr: 6.48
+  Batch 210  loss_detr: 13.41
+  Batch 240  loss_detr: 10.35
+  Batch 270  loss_detr: 6.64
+  Batch 300  loss_detr: 11.09
+  Batch 330  loss_detr: 10.53
+  Batch 360  loss_detr: 8.60
+  Batch 390  loss_detr: 6.06
+  Batch 420  loss_detr: 10.57
+  Batch 450  loss_detr: 15.64
+  Car 3D AP (R40, E/M/H)  31.9973 / 23.0289 / 20.2250
+  Car BEV AP (R40, E/M/H) 41.6520 / 30.3812 / 26.2283
+
+Epoch 058/250
+  Batch 000  loss_detr: 8.66
+  Batch 030  loss_detr: 11.16
+  Batch 060  loss_detr: 11.68
+  Batch 090  loss_detr: 7.60
+  Batch 120  loss_detr: 9.08
+  Batch 150  loss_detr: 12.61
+  Batch 180  loss_detr: 13.86
+  Batch 210  loss_detr: 7.64
+  Batch 240  loss_detr: 10.26
+  Batch 270  loss_detr: 12.18
+  Batch 300  loss_detr: 10.23
+  Batch 330  loss_detr: 11.86
+  Batch 360  loss_detr: 10.73
+  Batch 390  loss_detr: 13.34
+  Batch 420  loss_detr: 8.37
+  Batch 450  loss_detr: 12.14
+  Car 3D AP (R40, E/M/H)  22.9983 / 17.7926 / 15.2598
+  Car BEV AP (R40, E/M/H) 33.5307 / 24.7844 / 21.4916
+
+Epoch 059/250
+  Batch 000  loss_detr: 11.08
+  Batch 030  loss_detr: 13.83
+  Batch 060  loss_detr: 10.05
+  Batch 090  loss_detr: 12.26
+  Batch 120  loss_detr: 10.49
+  Batch 150  loss_detr: 8.83
+  Batch 180  loss_detr: 8.04
+  Batch 210  loss_detr: 8.71
+  Batch 240  loss_detr: 7.07
+  Batch 270  loss_detr: 8.67
+  Batch 300  loss_detr: 9.31
+  Batch 330  loss_detr: 8.06
+  Batch 360  loss_detr: 11.51
+  Batch 390  loss_detr: 12.10
+  Batch 420  loss_detr: 9.97
+  Batch 450  loss_detr: 11.35
+  Car 3D AP (R40, E/M/H)  30.0405 / 22.9680 / 19.9031
+  Car BEV AP (R40, E/M/H) 39.6439 / 29.4048 / 25.7284
+
+Epoch 060/250
+  Batch 000  loss_detr: 13.61
+  Batch 030  loss_detr: 8.96
+  Batch 060  loss_detr: 13.21
+  Batch 090  loss_detr: 12.68
+  Batch 120  loss_detr: 7.38
+  Batch 150  loss_detr: 15.49
+  Batch 180  loss_detr: 7.06
+  Batch 210  loss_detr: 8.51
+  Batch 240  loss_detr: 10.88
+  Batch 270  loss_detr: 8.45
+  Batch 300  loss_detr: 11.91
+  Batch 330  loss_detr: 11.87
+  Batch 360  loss_detr: 9.75
+  Batch 390  loss_detr: 6.58
+  Batch 420  loss_detr: 11.23
+  Batch 450  loss_detr: 3.58
+  Car 3D AP (R40, E/M/H)  30.1554 / 23.0465 / 20.0334
+  Car BEV AP (R40, E/M/H) 40.1554 / 30.7649 / 27.3849
+
+Epoch 061/250
+  Batch 000  loss_detr: 10.99
+  Batch 030  loss_detr: 9.87
+  Batch 060  loss_detr: 9.77
+  Batch 090  loss_detr: 11.79
+  Batch 120  loss_detr: 7.81
+  Batch 150  loss_detr: 13.64
+  Batch 180  loss_detr: 6.83
+  Batch 210  loss_detr: 11.44
+  Batch 240  loss_detr: 8.65
+  Batch 270  loss_detr: 11.00
+  Batch 300  loss_detr: 7.01
+  Batch 330  loss_detr: 11.79
+  Batch 360  loss_detr: 11.26
+  Batch 390  loss_detr: 8.54
+  Batch 420  loss_detr: 9.54
+  Batch 450  loss_detr: 11.88
+  Car 3D AP (R40, E/M/H)  27.4736 / 21.4853 / 19.2874
+  Car BEV AP (R40, E/M/H) 37.9293 / 29.1530 / 25.6672
+
+Epoch 062/250
+  Batch 000  loss_detr: 9.94
+  Batch 030  loss_detr: 15.63
+  Batch 060  loss_detr: 12.01
+  Batch 090  loss_detr: 10.25
+  Batch 120  loss_detr: 8.62
+  Batch 150  loss_detr: 12.23
+  Batch 180  loss_detr: 10.29
+  Batch 210  loss_detr: 10.59
+  Batch 240  loss_detr: 11.39
+  Batch 270  loss_detr: 8.67
+  Batch 300  loss_detr: 10.61
+  Batch 330  loss_detr: 12.81
+  Batch 360  loss_detr: 7.34
+  Batch 390  loss_detr: 7.93
+  Batch 420  loss_detr: 14.79
+  Batch 450  loss_detr: 11.46
+  Car 3D AP (R40, E/M/H)  27.5946 / 20.8472 / 17.6071
+  Car BEV AP (R40, E/M/H) 38.2579 / 27.5925 / 23.6741
+
+Epoch 063/250
+  Batch 000  loss_detr: 9.43
+  Batch 030  loss_detr: 9.08
+  Batch 060  loss_detr: 10.68
+  Batch 090  loss_detr: 8.99
+  Batch 120  loss_detr: 9.65
+  Batch 150  loss_detr: 10.62
+  Batch 180  loss_detr: 14.37
+  Batch 210  loss_detr: 10.96
+  Batch 240  loss_detr: 10.91
+  Batch 270  loss_detr: 10.14
+  Batch 300  loss_detr: 11.17
+  Batch 330  loss_detr: 12.35
+  Batch 360  loss_detr: 12.62
+  Batch 390  loss_detr: 9.21
+  Batch 420  loss_detr: 6.94
+  Batch 450  loss_detr: 9.54
+  Car 3D AP (R40, E/M/H)  33.5041 / 24.2175 / 20.6916
+  Car BEV AP (R40, E/M/H) 44.0034 / 31.7872 / 27.7275
+
+Epoch 064/250
+  Batch 000  loss_detr: 13.05
+  Batch 030  loss_detr: 5.27
+  Batch 060  loss_detr: 8.72
+  Batch 090  loss_detr: 5.46
+  Batch 120  loss_detr: 6.02
+  Batch 150  loss_detr: 10.02
+  Batch 180  loss_detr: 12.09
+  Batch 210  loss_detr: 7.13
+  Batch 240  loss_detr: 10.41
+  Batch 270  loss_detr: 10.22
+  Batch 300  loss_detr: 9.93
+  Batch 330  loss_detr: 4.83
+  Batch 360  loss_detr: 11.99
+  Batch 390  loss_detr: 11.71
+  Batch 420  loss_detr: 10.48
+  Batch 450  loss_detr: 7.31
+  Car 3D AP (R40, E/M/H)  30.2994 / 22.0875 / 19.5134
+  Car BEV AP (R40, E/M/H) 40.8915 / 29.6978 / 25.6325
+
+Epoch 065/250
+  Batch 000  loss_detr: 9.74
+  Batch 030  loss_detr: 13.27
+  Batch 060  loss_detr: 10.38
+  Batch 090  loss_detr: 10.17
+  Batch 120  loss_detr: 11.24
+  Batch 150  loss_detr: 8.10
+  Batch 180  loss_detr: 13.02
+  Batch 210  loss_detr: 10.52
+  Batch 240  loss_detr: 10.58
+  Batch 270  loss_detr: 7.94
+  Batch 300  loss_detr: 11.03
+  Batch 330  loss_detr: 7.45
+  Batch 360  loss_detr: 9.09
+  Batch 390  loss_detr: 13.58
+  Batch 420  loss_detr: 5.37
+  Batch 450  loss_detr: 6.96
+  Car 3D AP (R40, E/M/H)  29.9962 / 22.7661 / 19.5554
+  Car BEV AP (R40, E/M/H) 41.1471 / 30.1070 / 26.0815
+
+Epoch 066/250
+  Batch 000  loss_detr: 14.26
+  Batch 030  loss_detr: 7.47
+  Batch 060  loss_detr: 9.38
+  Batch 090  loss_detr: 5.71
+  Batch 120  loss_detr: 7.47
+  Batch 150  loss_detr: 13.07
+  Batch 180  loss_detr: 13.53
+  Batch 210  loss_detr: 9.29
+  Batch 240  loss_detr: 10.48
+  Batch 270  loss_detr: 8.41
+  Batch 300  loss_detr: 10.09
+  Batch 330  loss_detr: 12.10
+  Batch 360  loss_detr: 10.50
+  Batch 390  loss_detr: 7.97
+  Batch 420  loss_detr: 8.97
+  Batch 450  loss_detr: 11.24
+  Car 3D AP (R40, E/M/H)  23.4334 / 18.0964 / 15.4171
+  Car BEV AP (R40, E/M/H) 34.3191 / 25.8338 / 22.5180
+
+Epoch 067/250
+  Batch 000  loss_detr: 11.21
+  Batch 030  loss_detr: 9.23
+  Batch 060  loss_detr: 8.09
+  Batch 090  loss_detr: 8.01
+  Batch 120  loss_detr: 12.94
+  Batch 150  loss_detr: 11.39
+  Batch 180  loss_detr: 11.22
+  Batch 210  loss_detr: 9.86
+  Batch 240  loss_detr: 10.14
+  Batch 270  loss_detr: 10.04
+  Batch 300  loss_detr: 11.10
+  Batch 330  loss_detr: 9.39
+  Batch 360  loss_detr: 11.74
+  Batch 390  loss_detr: 6.42
+  Batch 420  loss_detr: 12.13
+  Batch 450  loss_detr: 11.20
+  Car 3D AP (R40, E/M/H)  31.7479 / 23.4888 / 20.1422
+  Car BEV AP (R40, E/M/H) 42.3737 / 30.5108 / 26.5103
+
+Epoch 068/250
+  Batch 000  loss_detr: 12.18
+  Batch 030  loss_detr: 12.25
+  Batch 060  loss_detr: 11.86
+  Batch 090  loss_detr: 8.44
+  Batch 120  loss_detr: 5.65
+  Batch 150  loss_detr: 8.08
+  Batch 180  loss_detr: 10.78
+  Batch 210  loss_detr: 10.98
+  Batch 240  loss_detr: 12.50
+  Batch 270  loss_detr: 7.72
+  Batch 300  loss_detr: 10.97
+  Batch 330  loss_detr: 10.35
+  Batch 360  loss_detr: 11.78
+  Batch 390  loss_detr: 11.78
+  Batch 420  loss_detr: 10.76
+  Batch 450  loss_detr: 11.47
+  Car 3D AP (R40, E/M/H)  28.6676 / 21.3148 / 18.1904
+  Car BEV AP (R40, E/M/H) 38.5725 / 28.6826 / 25.1528
+
+Epoch 069/250
+  Batch 000  loss_detr: 10.99
+  Batch 030  loss_detr: 15.20
+  Batch 060  loss_detr: 10.62
+  Batch 090  loss_detr: 10.42
+  Batch 120  loss_detr: 8.87
+  Batch 150  loss_detr: 10.75
+  Batch 180  loss_detr: 7.59
+  Batch 210  loss_detr: 13.18
+  Batch 240  loss_detr: 9.78
+  Batch 270  loss_detr: 8.28
+  Batch 300  loss_detr: 9.35
+  Batch 330  loss_detr: 4.49
+  Batch 360  loss_detr: 9.46
+  Batch 390  loss_detr: 6.76
+  Batch 420  loss_detr: 10.60
+  Batch 450  loss_detr: 12.99
+  Car 3D AP (R40, E/M/H)  27.3030 / 20.6324 / 17.7762
+  Car BEV AP (R40, E/M/H) 37.9536 / 28.3942 / 24.8463
+
+Epoch 070/250
+  Batch 000  loss_detr: 10.58
+  Batch 030  loss_detr: 10.25
+  Batch 060  loss_detr: 8.88
+  Batch 090  loss_detr: 11.87
+  Batch 120  loss_detr: 10.62
+  Batch 150  loss_detr: 10.91
+  Batch 180  loss_detr: 11.60
+  Batch 210  loss_detr: 11.56
+  Batch 240  loss_detr: 14.63
+  Batch 270  loss_detr: 7.26
+  Batch 300  loss_detr: 13.63
+  Batch 330  loss_detr: 11.01
+  Batch 360  loss_detr: 12.64
+  Batch 390  loss_detr: 12.59
+  Batch 420  loss_detr: 11.35
+  Batch 450  loss_detr: 12.82
+  Car 3D AP (R40, E/M/H)  33.8069 / 25.3850 / 22.0249
+  Car BEV AP (R40, E/M/H) 43.7395 / 32.3787 / 28.3973
+
+Epoch 071/250
+  Batch 000  loss_detr: 13.15
+  Batch 030  loss_detr: 10.56
+  Batch 060  loss_detr: 12.53
+  Batch 090  loss_detr: 8.78
+  Batch 120  loss_detr: 9.60
+  Batch 150  loss_detr: 9.15
+  Batch 180  loss_detr: 9.41
+  Batch 210  loss_detr: 6.87
+  Batch 240  loss_detr: 7.02
+  Batch 270  loss_detr: 11.32
+  Batch 300  loss_detr: 11.47
+  Batch 330  loss_detr: 9.05
+  Batch 360  loss_detr: 11.39
+  Batch 390  loss_detr: 11.78
+  Batch 420  loss_detr: 7.85
+  Batch 450  loss_detr: 9.95
+  Car 3D AP (R40, E/M/H)  30.4657 / 23.1607 / 20.1582
+  Car BEV AP (R40, E/M/H) 42.0122 / 31.2596 / 27.7185
+
+Epoch 072/250
+  Batch 000  loss_detr: 13.31
+  Batch 030  loss_detr: 10.24
+  Batch 060  loss_detr: 13.68
+  Batch 090  loss_detr: 9.38
+  Batch 120  loss_detr: 7.47
+  Batch 150  loss_detr: 15.47
+  Batch 180  loss_detr: 6.11
+  Batch 210  loss_detr: 9.65
+  Batch 240  loss_detr: 9.39
+  Batch 270  loss_detr: 10.30
+  Batch 300  loss_detr: 9.81
+  Batch 330  loss_detr: 14.79
+  Batch 360  loss_detr: 10.68
+  Batch 390  loss_detr: 9.17
+  Batch 420  loss_detr: 6.74
+  Batch 450  loss_detr: 13.12
+  Car 3D AP (R40, E/M/H)  29.1635 / 21.8838 / 19.6361
+  Car BEV AP (R40, E/M/H) 38.3156 / 28.7185 / 25.3216
+
+Epoch 073/250
+  Batch 000  loss_detr: 10.36
+  Batch 030  loss_detr: 11.40
+  Batch 060  loss_detr: 11.82
+  Batch 090  loss_detr: 3.23
+  Batch 120  loss_detr: 9.58
+  Batch 150  loss_detr: 10.03
+  Batch 180  loss_detr: 5.03
+  Batch 210  loss_detr: 6.17
+  Batch 240  loss_detr: 13.27
+  Batch 270  loss_detr: 6.87
+  Batch 300  loss_detr: 8.13
+  Batch 330  loss_detr: 15.29
+  Batch 360  loss_detr: 6.46
+  Batch 390  loss_detr: 10.95
+  Batch 420  loss_detr: 9.32
+  Batch 450  loss_detr: 12.91
+  Car 3D AP (R40, E/M/H)  29.1152 / 22.2602 / 19.2732
+  Car BEV AP (R40, E/M/H) 39.1675 / 30.0483 / 26.5155
+
+Epoch 074/250
+  Batch 000  loss_detr: 10.79
+  Batch 030  loss_detr: 8.28
+  Batch 060  loss_detr: 13.83
+  Batch 090  loss_detr: 8.29
+  Batch 120  loss_detr: 11.02
+  Batch 150  loss_detr: 8.66
+  Batch 180  loss_detr: 8.41
+  Batch 210  loss_detr: 13.40
+  Batch 240  loss_detr: 8.58
+  Batch 270  loss_detr: 7.40
+  Batch 300  loss_detr: 9.54
+  Batch 330  loss_detr: 7.16
+  Batch 360  loss_detr: 12.54
+  Batch 390  loss_detr: 12.38
+  Batch 420  loss_detr: 9.25
+  Batch 450  loss_detr: 6.31
+  Car 3D AP (R40, E/M/H)  29.4851 / 21.4620 / 18.3634
+  Car BEV AP (R40, E/M/H) 39.7846 / 28.3188 / 25.3774
+
+Epoch 075/250
+  Batch 000  loss_detr: 10.60
+  Batch 030  loss_detr: 5.97
+  Batch 060  loss_detr: 11.87
+  Batch 090  loss_detr: 10.46
+  Batch 120  loss_detr: 8.05
+  Batch 150  loss_detr: 8.07
+  Batch 180  loss_detr: 12.81
+  Batch 210  loss_detr: 6.69
+  Batch 240  loss_detr: 12.48
+  Batch 270  loss_detr: 8.26
+  Batch 300  loss_detr: 8.36
+  Batch 330  loss_detr: 6.05
+  Batch 360  loss_detr: 10.62
+  Batch 390  loss_detr: 9.73
+  Batch 420  loss_detr: 10.69
+  Batch 450  loss_detr: 6.32
+  Car 3D AP (R40, E/M/H)  29.8015 / 21.5547 / 19.3103
+  Car BEV AP (R40, E/M/H) 37.5350 / 28.3441 / 24.9668
+
+Epoch 076/250
+  Batch 000  loss_detr: 7.66
+  Batch 030  loss_detr: 10.92
+  Batch 060  loss_detr: 15.50
+  Batch 090  loss_detr: 5.89
+  Batch 120  loss_detr: 13.38
+  Batch 150  loss_detr: 11.53
+  Batch 180  loss_detr: 10.45
+  Batch 210  loss_detr: 7.55
+  Batch 240  loss_detr: 8.36
+  Batch 270  loss_detr: 7.92
+  Batch 300  loss_detr: 11.37
+  Batch 330  loss_detr: 6.02
+  Batch 360  loss_detr: 10.36
+  Batch 390  loss_detr: 10.22
+  Batch 420  loss_detr: 8.71
+  Batch 450  loss_detr: 8.92
+  Car 3D AP (R40, E/M/H)  26.1571 / 20.4254 / 17.6456
+  Car BEV AP (R40, E/M/H) 34.6181 / 26.4758 / 24.0038
+
+Epoch 077/250
+  Batch 000  loss_detr: 10.74
+  Batch 030  loss_detr: 7.74
+  Batch 060  loss_detr: 12.28
+  Batch 090  loss_detr: 7.22
+  Batch 120  loss_detr: 10.16
+  Batch 150  loss_detr: 9.82
+  Batch 180  loss_detr: 13.75
+  Batch 210  loss_detr: 9.80
+  Batch 240  loss_detr: 12.34
+  Batch 270  loss_detr: 15.29
+  Batch 300  loss_detr: 10.66
+  Batch 330  loss_detr: 7.92
+  Batch 360  loss_detr: 6.49
+  Batch 390  loss_detr: 7.16
+  Batch 420  loss_detr: 15.48
+  Batch 450  loss_detr: 7.81
+  Car 3D AP (R40, E/M/H)  26.1266 / 20.5679 / 18.5882
+  Car BEV AP (R40, E/M/H) 36.9105 / 27.2136 / 24.8628
+
+Epoch 078/250
+  Batch 000  loss_detr: 10.75
+  Batch 030  loss_detr: 8.16
+  Batch 060  loss_detr: 14.80
+  Batch 090  loss_detr: 8.37
+  Batch 120  loss_detr: 6.73
+  Batch 150  loss_detr: 13.54
+  Batch 180  loss_detr: 8.59
+  Batch 210  loss_detr: 10.36
+  Batch 240  loss_detr: 11.45
+  Batch 270  loss_detr: 11.45
+  Batch 300  loss_detr: 9.59
+  Batch 330  loss_detr: 8.69
+  Batch 360  loss_detr: 10.85
+  Batch 390  loss_detr: 11.41
+  Batch 420  loss_detr: 8.73
+  Batch 450  loss_detr: 12.40
+  Car 3D AP (R40, E/M/H)  28.1234 / 21.0810 / 18.9038
+  Car BEV AP (R40, E/M/H) 39.8802 / 29.3405 / 25.7329
+
+Epoch 079/250
+  Batch 000  loss_detr: 8.63
+  Batch 030  loss_detr: 6.62
+  Batch 060  loss_detr: 9.75
+  Batch 090  loss_detr: 11.94
+  Batch 120  loss_detr: 9.48
+  Batch 150  loss_detr: 8.98
+  Batch 180  loss_detr: 7.47
+  Batch 210  loss_detr: 9.20
+  Batch 240  loss_detr: 6.03
+  Batch 270  loss_detr: 8.69
+  Batch 300  loss_detr: 13.29
+  Batch 330  loss_detr: 8.42
+  Batch 360  loss_detr: 7.18
+  Batch 390  loss_detr: 13.77
+  Batch 420  loss_detr: 12.38
+  Batch 450  loss_detr: 6.51
+  Car 3D AP (R40, E/M/H)  31.4977 / 23.2269 / 20.1596
+  Car BEV AP (R40, E/M/H) 40.9081 / 29.7361 / 26.0282
+
+Epoch 080/250
+  Batch 000  loss_detr: 12.87
+  Batch 030  loss_detr: 10.24
+  Batch 060  loss_detr: 9.33
+  Batch 090  loss_detr: 8.15
+  Batch 120  loss_detr: 7.79
+  Batch 150  loss_detr: 5.95
+  Batch 180  loss_detr: 14.16
+  Batch 210  loss_detr: 7.06
+  Batch 240  loss_detr: 11.04
+  Batch 270  loss_detr: 9.43
+  Batch 300  loss_detr: 8.08
+  Batch 330  loss_detr: 12.28
+  Batch 360  loss_detr: 7.87
+  Batch 390  loss_detr: 8.31
+  Batch 420  loss_detr: 5.55
+  Batch 450  loss_detr: 5.70
+  Car 3D AP (R40, E/M/H)  32.9607 / 25.0771 / 21.9630
+  Car BEV AP (R40, E/M/H) 43.9991 / 32.0795 / 28.2802
+
+Epoch 081/250
+  Batch 000  loss_detr: 10.78
+  Batch 030  loss_detr: 10.50
+  Batch 060  loss_detr: 7.55
+  Batch 090  loss_detr: 8.93
+  Batch 120  loss_detr: 5.42
+  Batch 150  loss_detr: 7.94
+  Batch 180  loss_detr: 10.99
+  Batch 210  loss_detr: 13.08
+  Batch 240  loss_detr: 7.44
+  Batch 270  loss_detr: 11.22
+  Batch 300  loss_detr: 10.43
+  Batch 330  loss_detr: 4.38
+  Batch 360  loss_detr: 9.37
+  Batch 390  loss_detr: 10.11
+  Batch 420  loss_detr: 9.24
+  Batch 450  loss_detr: 7.51
+  Car 3D AP (R40, E/M/H)  29.2561 / 22.3024 / 19.1157
+  Car BEV AP (R40, E/M/H) 39.5740 / 29.3035 / 25.3988
+
+Epoch 082/250
+  Batch 000  loss_detr: 8.10
+  Batch 030  loss_detr: 6.86
+  Batch 060  loss_detr: 5.73
+  Batch 090  loss_detr: 7.51
+  Batch 120  loss_detr: 12.82
+  Batch 150  loss_detr: 12.35
+  Batch 180  loss_detr: 10.94
+  Batch 210  loss_detr: 6.09
+  Batch 240  loss_detr: 12.86
+  Batch 270  loss_detr: 13.32
+  Batch 300  loss_detr: 12.80
+  Batch 330  loss_detr: 10.84
+  Batch 360  loss_detr: 9.43
+  Batch 390  loss_detr: 11.24
+  Batch 420  loss_detr: 7.28
+  Batch 450  loss_detr: 12.33
+  Car 3D AP (R40, E/M/H)  32.7801 / 23.9969 / 20.8215
+  Car BEV AP (R40, E/M/H) 43.9573 / 31.8724 / 28.1141
+
+Epoch 083/250
+  Batch 000  loss_detr: 8.61
+  Batch 030  loss_detr: 12.30
+  Batch 060  loss_detr: 12.67
+  Batch 090  loss_detr: 11.31
+  Batch 120  loss_detr: 9.67
+  Batch 150  loss_detr: 10.01
+  Batch 180  loss_detr: 9.13
+  Batch 210  loss_detr: 9.43
+  Batch 240  loss_detr: 12.32
+  Batch 270  loss_detr: 9.48
+  Batch 300  loss_detr: 11.18
+  Batch 330  loss_detr: 8.59
+  Batch 360  loss_detr: 8.61
+  Batch 390  loss_detr: 14.80
+  Batch 420  loss_detr: 9.52
+  Batch 450  loss_detr: 11.50
+  Car 3D AP (R40, E/M/H)  31.8688 / 23.6840 / 20.5317
+  Car BEV AP (R40, E/M/H) 41.8153 / 30.1245 / 26.4624
+
+Epoch 084/250
+  Batch 000  loss_detr: 10.44
+  Batch 030  loss_detr: 10.69
+  Batch 060  loss_detr: 11.26
+  Batch 090  loss_detr: 8.70
+  Batch 120  loss_detr: 8.48
+  Batch 150  loss_detr: 6.70
+  Batch 180  loss_detr: 13.04
+  Batch 210  loss_detr: 10.39
+  Batch 240  loss_detr: 7.54
+  Batch 270  loss_detr: 9.85
+  Batch 300  loss_detr: 9.40
+  Batch 330  loss_detr: 9.84
+  Batch 360  loss_detr: 7.78
+  Batch 390  loss_detr: 9.32
+  Batch 420  loss_detr: 6.72
+  Batch 450  loss_detr: 13.47
+  Car 3D AP (R40, E/M/H)  26.5113 / 20.2058 / 17.3089
+  Car BEV AP (R40, E/M/H) 36.9088 / 27.5600 / 24.0229
+
+Epoch 085/250
+  Batch 000  loss_detr: 11.33
+  Batch 030  loss_detr: 11.31
+  Batch 060  loss_detr: 8.76
+  Batch 090  loss_detr: 9.25
+  Batch 120  loss_detr: 8.23
+  Batch 150  loss_detr: 7.74
+  Batch 180  loss_detr: 11.59
+  Batch 210  loss_detr: 9.84
+  Batch 240  loss_detr: 9.82
+  Batch 270  loss_detr: 15.47
+  Batch 300  loss_detr: 9.22
+  Batch 330  loss_detr: 15.83
+  Batch 360  loss_detr: 12.94
+  Batch 390  loss_detr: 13.06
+  Batch 420  loss_detr: 7.70
+  Batch 450  loss_detr: 8.83
+  Car 3D AP (R40, E/M/H)  29.7519 / 21.6818 / 19.3170
+  Car BEV AP (R40, E/M/H) 40.6050 / 29.6932 / 25.9301
+
+Epoch 086/250
+  Batch 000  loss_detr: 7.52
+  Batch 030  loss_detr: 8.05
+  Batch 060  loss_detr: 6.13
+  Batch 090  loss_detr: 7.70
+  Batch 120  loss_detr: 4.59
+  Batch 150  loss_detr: 12.56
+  Batch 180  loss_detr: 13.59
+  Batch 210  loss_detr: 9.59
+  Batch 240  loss_detr: 12.10
+  Batch 270  loss_detr: 7.34
+  Batch 300  loss_detr: 9.00
+  Batch 330  loss_detr: 9.31
+  Batch 360  loss_detr: 10.27
+  Batch 390  loss_detr: 7.79
+  Batch 420  loss_detr: 9.65
+  Batch 450  loss_detr: 4.57
+  Car 3D AP (R40, E/M/H)  32.4695 / 24.6026 / 21.1235
+  Car BEV AP (R40, E/M/H) 42.4738 / 31.8742 / 28.0691
+
+Epoch 087/250
+  Batch 000  loss_detr: 5.36
+  Batch 030  loss_detr: 10.68
+  Batch 060  loss_detr: 11.17
+  Batch 090  loss_detr: 8.28
+  Batch 120  loss_detr: 6.38
+  Batch 150  loss_detr: 8.39
+  Batch 180  loss_detr: 10.07
+  Batch 210  loss_detr: 11.21
+  Batch 240  loss_detr: 6.07
+  Batch 270  loss_detr: 7.57
+  Batch 300  loss_detr: 7.31
+  Batch 330  loss_detr: 6.13
+  Batch 360  loss_detr: 9.07
+  Batch 390  loss_detr: 7.26
+  Batch 420  loss_detr: 8.43
+  Batch 450  loss_detr: 10.69
+  Car 3D AP (R40, E/M/H)  29.8785 / 23.1204 / 20.2014
+  Car BEV AP (R40, E/M/H) 40.4073 / 29.7942 / 26.3593
+
+Epoch 088/250
+  Batch 000  loss_detr: 10.42
+  Batch 030  loss_detr: 8.35
+  Batch 060  loss_detr: 12.50
+  Batch 090  loss_detr: 8.66
+  Batch 120  loss_detr: 4.86
+  Batch 150  loss_detr: 12.03
+  Batch 180  loss_detr: 6.17
+  Batch 210  loss_detr: 13.88
+  Batch 240  loss_detr: 10.75
+  Batch 270  loss_detr: 6.97
+  Batch 300  loss_detr: 9.62
+  Batch 330  loss_detr: 4.81
+  Batch 360  loss_detr: 6.25
+  Batch 390  loss_detr: 8.99
+  Batch 420  loss_detr: 7.65
+  Batch 450  loss_detr: 7.28
+  Car 3D AP (R40, E/M/H)  31.4873 / 24.1384 / 20.9940
+  Car BEV AP (R40, E/M/H) 40.8347 / 30.3926 / 27.6014
+
+Epoch 089/250
+  Batch 000  loss_detr: 8.72
+  Batch 030  loss_detr: 6.02
+  Batch 060  loss_detr: 5.15
+  Batch 090  loss_detr: 7.90
+  Batch 120  loss_detr: 7.62
+  Batch 150  loss_detr: 6.81
+  Batch 180  loss_detr: 7.23
+  Batch 210  loss_detr: 8.35
+  Batch 240  loss_detr: 9.93
+  Batch 270  loss_detr: 6.84
+  Batch 300  loss_detr: 8.09
+  Batch 330  loss_detr: 6.78
+  Batch 360  loss_detr: 7.34
+  Batch 390  loss_detr: 9.52
+  Batch 420  loss_detr: 7.44
+  Batch 450  loss_detr: 5.30
+  Car 3D AP (R40, E/M/H)  30.3096 / 23.1490 / 20.0140
+  Car BEV AP (R40, E/M/H) 40.5633 / 29.9757 / 26.4331
+
+Epoch 090/250
+  Batch 000  loss_detr: 7.22
+  Batch 030  loss_detr: 8.78
+  Batch 060  loss_detr: 8.11
+  Batch 090  loss_detr: 7.47
+  Batch 120  loss_detr: 4.28
+  Batch 150  loss_detr: 10.90
+  Batch 180  loss_detr: 7.61
+  Batch 210  loss_detr: 8.14
+  Batch 240  loss_detr: 4.02
+  Batch 270  loss_detr: 6.32
+  Batch 300  loss_detr: 9.97
+  Batch 330  loss_detr: 14.60
+  Batch 360  loss_detr: 7.86
+  Batch 390  loss_detr: 9.52
+  Batch 420  loss_detr: 6.97
+  Batch 450  loss_detr: 10.76
+  Car 3D AP (R40, E/M/H)  31.3341 / 24.0005 / 20.7713
+  Car BEV AP (R40, E/M/H) 40.7897 / 30.2347 / 27.5343
+
+Epoch 091/250
+  Batch 000  loss_detr: 6.47
+  Batch 030  loss_detr: 5.25
+  Batch 060  loss_detr: 7.36
+  Batch 090  loss_detr: 5.37
+  Batch 120  loss_detr: 7.11
+  Batch 150  loss_detr: 6.86
+  Batch 180  loss_detr: 8.93
+  Batch 210  loss_detr: 10.06
+  Batch 240  loss_detr: 7.63
+  Batch 270  loss_detr: 10.29
+  Batch 300  loss_detr: 7.33
+  Batch 330  loss_detr: 9.23
+  Batch 360  loss_detr: 9.19
+  Batch 390  loss_detr: 9.69
+  Batch 420  loss_detr: 9.47
+  Batch 450  loss_detr: 14.57
+  Car 3D AP (R40, E/M/H)  29.7844 / 23.2781 / 20.4303
+  Car BEV AP (R40, E/M/H) 40.4683 / 30.1988 / 27.5542
+
+Epoch 092/250
+  Batch 000  loss_detr: 12.47
+  Batch 030  loss_detr: 8.32
+  Batch 060  loss_detr: 8.01
+  Batch 090  loss_detr: 8.67
+  Batch 120  loss_detr: 5.29
+  Batch 150  loss_detr: 6.70
+  Batch 180  loss_detr: 6.74
+  Batch 210  loss_detr: 11.66
+  Batch 240  loss_detr: 4.64
+  Batch 270  loss_detr: 5.44
+  Batch 300  loss_detr: 9.01
+  Batch 330  loss_detr: 12.23
+  Batch 360  loss_detr: 6.80
+  Batch 390  loss_detr: 7.29
+  Batch 420  loss_detr: 7.93
+  Batch 450  loss_detr: 9.08
+  Car 3D AP (R40, E/M/H)  29.9477 / 23.2290 / 20.2749
+  Car BEV AP (R40, E/M/H) 41.2947 / 30.5458 / 27.8299
+
+Epoch 093/250
+  Batch 000  loss_detr: 10.54
+  Batch 030  loss_detr: 10.76
+  Batch 060  loss_detr: 6.79
+  Batch 090  loss_detr: 9.16
+  Batch 120  loss_detr: 4.66
+  Batch 150  loss_detr: 8.58
+  Batch 180  loss_detr: 10.40
+  Batch 210  loss_detr: 12.52
+  Batch 240  loss_detr: 8.06
+  Batch 270  loss_detr: 5.00
+  Batch 300  loss_detr: 9.92
+  Batch 330  loss_detr: 12.73
+  Batch 360  loss_detr: 10.57
+  Batch 390  loss_detr: 10.41
+  Batch 420  loss_detr: 9.16
+  Batch 450  loss_detr: 9.71
+  Car 3D AP (R40, E/M/H)  33.1392 / 24.2124 / 20.7986
+  Car BEV AP (R40, E/M/H) 41.8855 / 30.7348 / 26.8359
+
+Epoch 094/250
+  Batch 000  loss_detr: 9.54
+  Batch 030  loss_detr: 9.07
+  Batch 060  loss_detr: 9.76
+  Batch 090  loss_detr: 7.46
+  Batch 120  loss_detr: 10.90
+  Batch 150  loss_detr: 6.05
+  Batch 180  loss_detr: 6.20
+  Batch 210  loss_detr: 3.37
+  Batch 240  loss_detr: 8.57
+  Batch 270  loss_detr: 7.88
+  Batch 300  loss_detr: 7.16
+  Batch 330  loss_detr: 7.02
+  Batch 360  loss_detr: 8.02
+  Batch 390  loss_detr: 9.76
+  Batch 420  loss_detr: 7.32
+  Batch 450  loss_detr: 6.91
+  Car 3D AP (R40, E/M/H)  31.7352 / 23.7929 / 20.4191
+  Car BEV AP (R40, E/M/H) 42.8194 / 31.6694 / 26.6795
+
+Epoch 095/250
+  Batch 000  loss_detr: 9.53
+  Batch 030  loss_detr: 13.50
+  Batch 060  loss_detr: 11.00
+  Batch 090  loss_detr: 5.91
+  Batch 120  loss_detr: 6.47
+  Batch 150  loss_detr: 11.51
+  Batch 180  loss_detr: 7.32
+  Batch 210  loss_detr: 8.68
+  Batch 240  loss_detr: 11.96
+  Batch 270  loss_detr: 2.66
+  Batch 300  loss_detr: 7.98
+  Batch 330  loss_detr: 7.57
+  Batch 360  loss_detr: 6.22
+  Batch 390  loss_detr: 12.29
+  Batch 420  loss_detr: 13.41
+  Batch 450  loss_detr: 8.37
+  Car 3D AP (R40, E/M/H)  31.0853 / 23.8875 / 20.6058
+  Car BEV AP (R40, E/M/H) 42.0434 / 31.9399 / 28.1020
+
+Epoch 096/250
+  Batch 000  loss_detr: 8.74
+  Batch 030  loss_detr: 7.82
+  Batch 060  loss_detr: 6.99
+  Batch 090  loss_detr: 5.78
+  Batch 120  loss_detr: 9.05
+  Batch 150  loss_detr: 8.25
+  Batch 180  loss_detr: 11.80
+  Batch 210  loss_detr: 8.85
+  Batch 240  loss_detr: 7.52
+  Batch 270  loss_detr: 12.31
+  Batch 300  loss_detr: 9.46
+  Batch 330  loss_detr: 10.31
+  Batch 360  loss_detr: 4.87
+  Batch 390  loss_detr: 8.25
+  Batch 420  loss_detr: 12.62
+  Batch 450  loss_detr: 11.04
+  Car 3D AP (R40, E/M/H)  33.7431 / 25.1079 / 22.5591
+  Car BEV AP (R40, E/M/H) 44.7823 / 32.9630 / 29.1427
+
+Epoch 097/250
+  Batch 000  loss_detr: 10.24
+  Batch 030  loss_detr: 6.18
+  Batch 060  loss_detr: 4.80
+  Batch 090  loss_detr: 11.56
+  Batch 120  loss_detr: 5.52
+  Batch 150  loss_detr: 11.05
+  Batch 180  loss_detr: 4.03
+  Batch 210  loss_detr: 4.70
+  Batch 240  loss_detr: 8.83
+  Batch 270  loss_detr: 7.23
+  Batch 300  loss_detr: 5.43
+  Batch 330  loss_detr: 12.20
+  Batch 360  loss_detr: 9.47
+  Batch 390  loss_detr: 8.97
+  Batch 420  loss_detr: 6.44
+  Batch 450  loss_detr: 7.98
+  Car 3D AP (R40, E/M/H)  30.7366 / 23.5570 / 20.4498
+  Car BEV AP (R40, E/M/H) 40.4708 / 30.2316 / 26.4605
+
+Epoch 098/250
+  Batch 000  loss_detr: 9.18
+  Batch 030  loss_detr: 8.20
+  Batch 060  loss_detr: 9.53
+  Batch 090  loss_detr: 6.95
+  Batch 120  loss_detr: 6.31
+  Batch 150  loss_detr: 9.20
+  Batch 180  loss_detr: 6.36
+  Batch 210  loss_detr: 9.63
+  Batch 240  loss_detr: 10.64
+  Batch 270  loss_detr: 5.95
+  Batch 300  loss_detr: 9.84
+  Batch 330  loss_detr: 9.85
+  Batch 360  loss_detr: 4.11
+  Batch 390  loss_detr: 7.74
+  Batch 420  loss_detr: 7.98
+  Batch 450  loss_detr: 9.33
+  Car 3D AP (R40, E/M/H)  30.7178 / 23.5018 / 20.2659
+  Car BEV AP (R40, E/M/H) 42.3605 / 30.4563 / 26.5349
+
+Epoch 099/250
+  Batch 000  loss_detr: 11.16
+  Batch 030  loss_detr: 9.91
+  Batch 060  loss_detr: 6.61
+  Batch 090  loss_detr: 6.52
+  Batch 120  loss_detr: 10.06
+  Batch 150  loss_detr: 12.01
+  Batch 180  loss_detr: 8.50
+  Batch 210  loss_detr: 9.81
+  Batch 240  loss_detr: 13.99
+  Batch 270  loss_detr: 7.16
+  Batch 300  loss_detr: 9.75
+  Batch 330  loss_detr: 11.02
+  Batch 360  loss_detr: 11.13
+  Batch 390  loss_detr: 6.21
+  Batch 420  loss_detr: 6.14
+  Batch 450  loss_detr: 8.62
+  Car 3D AP (R40, E/M/H)  33.3661 / 24.5999 / 22.1329
+  Car BEV AP (R40, E/M/H) 44.0298 / 32.4418 / 28.5904
+
+Epoch 100/250
+  Batch 000  loss_detr: 9.65
+  Batch 030  loss_detr: 13.00
+  Batch 060  loss_detr: 8.00
+  Batch 090  loss_detr: 8.88
+  Batch 120  loss_detr: 7.59
+  Batch 150  loss_detr: 7.32
+  Batch 180  loss_detr: 12.21
+  Batch 210  loss_detr: 7.02
+  Batch 240  loss_detr: 7.69
+  Batch 270  loss_detr: 8.00
+  Batch 300  loss_detr: 6.71
+  Batch 330  loss_detr: 7.37
+  Batch 360  loss_detr: 8.72
+  Batch 390  loss_detr: 8.22
+  Batch 420  loss_detr: 7.16
+  Batch 450  loss_detr: 7.42
+  Car 3D AP (R40, E/M/H)  32.1010 / 23.9160 / 20.9240
+  Car BEV AP (R40, E/M/H) 42.9077 / 30.9893 / 28.2439
+
+Epoch 101/250
+  Batch 000  loss_detr: 10.61
+  Batch 030  loss_detr: 3.98
+  Batch 060  loss_detr: 6.61
+  Batch 090  loss_detr: 9.32
+  Batch 120  loss_detr: 10.32
+  Batch 150  loss_detr: 6.52
+  Batch 180  loss_detr: 9.16
+  Batch 210  loss_detr: 8.51
+  Batch 240  loss_detr: 9.67
+  Batch 270  loss_detr: 6.16
+  Batch 300  loss_detr: 10.07
+  Batch 330  loss_detr: 12.60
+  Batch 360  loss_detr: 7.57
+  Batch 390  loss_detr: 6.84
+  Batch 420  loss_detr: 7.12
+  Batch 450  loss_detr: 11.53
+  Car 3D AP (R40, E/M/H)  31.1769 / 23.6260 / 20.5196
+  Car BEV AP (R40, E/M/H) 41.1030 / 30.2454 / 27.3964
+
+Epoch 102/250
+  Batch 000  loss_detr: 10.08
+  Batch 030  loss_detr: 6.64
+  Batch 060  loss_detr: 6.09
+  Batch 090  loss_detr: 13.14
+  Batch 120  loss_detr: 14.24
+  Batch 150  loss_detr: 9.19
+  Batch 180  loss_detr: 13.00
+  Batch 210  loss_detr: 7.42
+  Batch 240  loss_detr: 12.87
+  Batch 270  loss_detr: 9.34
+  Batch 300  loss_detr: 6.56
+  Batch 330  loss_detr: 9.45
+  Batch 360  loss_detr: 15.91
+  Batch 390  loss_detr: 6.50
+  Batch 420  loss_detr: 8.10
+  Batch 450  loss_detr: 12.65
+  Car 3D AP (R40, E/M/H)  32.7187 / 24.1908 / 20.9577
+  Car BEV AP (R40, E/M/H) 43.0802 / 31.7847 / 28.0936
+
+Epoch 103/250
+  Batch 000  loss_detr: 9.98
+  Batch 030  loss_detr: 10.26
+  Batch 060  loss_detr: 4.85
+  Batch 090  loss_detr: 7.19
+  Batch 120  loss_detr: 4.68
+  Batch 150  loss_detr: 8.43
+  Batch 180  loss_detr: 8.05
+  Batch 210  loss_detr: 8.14
+  Batch 240  loss_detr: 9.94
+  Batch 270  loss_detr: 7.64
+  Batch 300  loss_detr: 10.94
+  Batch 330  loss_detr: 9.20
+  Batch 360  loss_detr: 8.21
+  Batch 390  loss_detr: 6.13
+  Batch 420  loss_detr: 5.66
+  Batch 450  loss_detr: 10.41
+  Car 3D AP (R40, E/M/H)  30.8947 / 23.6727 / 20.5289
+  Car BEV AP (R40, E/M/H) 42.4895 / 30.8038 / 27.9534
+
+Epoch 104/250
+  Batch 000  loss_detr: 14.38
+  Batch 030  loss_detr: 9.70
+  Batch 060  loss_detr: 9.19
+  Batch 090  loss_detr: 9.57
+  Batch 120  loss_detr: 5.22
+  Batch 150  loss_detr: 9.85
+  Batch 180  loss_detr: 9.68
+  Batch 210  loss_detr: 6.90
+  Batch 240  loss_detr: 9.20
+  Batch 270  loss_detr: 5.52
+  Batch 300  loss_detr: 10.94
+  Batch 330  loss_detr: 8.44
+  Batch 360  loss_detr: 3.97
+  Batch 390  loss_detr: 5.92
+  Batch 420  loss_detr: 9.08
+  Batch 450  loss_detr: 11.58
+  Car 3D AP (R40, E/M/H)  31.9764 / 23.9551 / 21.5486
+  Car BEV AP (R40, E/M/H) 43.8002 / 32.4135 / 28.4575
+
+Epoch 105/250
+  Batch 000  loss_detr: 7.80
+  Batch 030  loss_detr: 10.26
+  Batch 060  loss_detr: 8.24
+  Batch 090  loss_detr: 5.85
+  Batch 120  loss_detr: 7.61
+  Batch 150  loss_detr: 8.07
+  Batch 180  loss_detr: 7.09
+  Batch 210  loss_detr: 10.19
+  Batch 240  loss_detr: 7.27
+  Batch 270  loss_detr: 8.31
+  Batch 300  loss_detr: 9.20
+  Batch 330  loss_detr: 4.10
+  Batch 360  loss_detr: 11.44
+  Batch 390  loss_detr: 5.03
+  Batch 420  loss_detr: 3.76
+  Batch 450  loss_detr: 7.16
+  Car 3D AP (R40, E/M/H)  33.1307 / 24.5706 / 21.2331
+  Car BEV AP (R40, E/M/H) 44.0969 / 32.5518 / 28.6620
+
+Epoch 106/250
+  Batch 000  loss_detr: 10.23
+  Batch 030  loss_detr: 7.23
+  Batch 060  loss_detr: 9.23
+  Batch 090  loss_detr: 9.96
+  Batch 120  loss_detr: 6.46
+  Batch 150  loss_detr: 8.11
+  Batch 180  loss_detr: 4.47
+  Batch 210  loss_detr: 8.14
+  Batch 240  loss_detr: 11.14
+  Batch 270  loss_detr: 6.55
+  Batch 300  loss_detr: 6.24
+  Batch 330  loss_detr: 8.38
+  Batch 360  loss_detr: 8.95
+  Batch 390  loss_detr: 11.23
+  Batch 420  loss_detr: 6.54
+  Batch 450  loss_detr: 8.35
+  Car 3D AP (R40, E/M/H)  30.0326 / 22.9339 / 19.7208
+  Car BEV AP (R40, E/M/H) 40.6017 / 29.7573 / 25.8047
+
+Epoch 107/250
+  Batch 000  loss_detr: 8.62
+  Batch 030  loss_detr: 9.66
+  Batch 060  loss_detr: 8.14
+  Batch 090  loss_detr: 10.38
+  Batch 120  loss_detr: 5.68
+  Batch 150  loss_detr: 5.81
+  Batch 180  loss_detr: 10.54
+  Batch 210  loss_detr: 5.20
+  Batch 240  loss_detr: 11.33
+  Batch 270  loss_detr: 9.75
+  Batch 300  loss_detr: 12.80
+  Batch 330  loss_detr: 5.95
+  Batch 360  loss_detr: 9.16
+  Batch 390  loss_detr: 6.22
+  Batch 420  loss_detr: 10.58
+  Batch 450  loss_detr: 9.70
+  Car 3D AP (R40, E/M/H)  30.4184 / 23.5425 / 20.4900
+  Car BEV AP (R40, E/M/H) 40.9897 / 30.3122 / 27.5791
+
+Epoch 108/250
+  Batch 000  loss_detr: 7.97
+  Batch 030  loss_detr: 6.35
+  Batch 060  loss_detr: 8.28
+  Batch 090  loss_detr: 5.63
+  Batch 120  loss_detr: 8.27
+  Batch 150  loss_detr: 9.75
+  Batch 180  loss_detr: 5.99
+  Batch 210  loss_detr: 8.97
+  Batch 240  loss_detr: 5.45
+  Batch 270  loss_detr: 9.04
+  Batch 300  loss_detr: 9.58
+  Batch 330  loss_detr: 5.84
+  Batch 360  loss_detr: 4.78
+  Batch 390  loss_detr: 6.81
+  Batch 420  loss_detr: 5.72
+  Batch 450  loss_detr: 10.17
+  Car 3D AP (R40, E/M/H)  30.3074 / 23.1573 / 20.1294
+  Car BEV AP (R40, E/M/H) 41.7610 / 30.5462 / 27.6774
+
+Epoch 109/250
+  Batch 000  loss_detr: 7.47
+  Batch 030  loss_detr: 9.65
+  Batch 060  loss_detr: 8.02
+  Batch 090  loss_detr: 9.02
+  Batch 120  loss_detr: 10.61
+  Batch 150  loss_detr: 9.60
+  Batch 180  loss_detr: 9.71
+  Batch 210  loss_detr: 3.17
+  Batch 240  loss_detr: 8.77
+  Batch 270  loss_detr: 6.64
+  Batch 300  loss_detr: 5.95
+  Batch 330  loss_detr: 7.39
+  Batch 360  loss_detr: 8.00
+  Batch 390  loss_detr: 7.65
+  Batch 420  loss_detr: 11.52
+  Batch 450  loss_detr: 8.36
+  Car 3D AP (R40, E/M/H)  31.7949 / 23.6884 / 20.4729
+  Car BEV AP (R40, E/M/H) 43.3858 / 31.0050 / 28.1180
+
+Epoch 110/250
+  Batch 000  loss_detr: 6.52
+  Batch 030  loss_detr: 6.59
+  Batch 060  loss_detr: 7.13
+  Batch 090  loss_detr: 3.77
+  Batch 120  loss_detr: 4.85
+  Batch 150  loss_detr: 5.37
+  Batch 180  loss_detr: 12.01
+  Batch 210  loss_detr: 7.17
+  Batch 240  loss_detr: 7.23
+  Batch 270  loss_detr: 10.69
+  Batch 300  loss_detr: 7.16
+  Batch 330  loss_detr: 7.85
+  Batch 360  loss_detr: 9.73
+  Batch 390  loss_detr: 5.65
+  Batch 420  loss_detr: 6.43
+  Batch 450  loss_detr: 8.26
+  Car 3D AP (R40, E/M/H)  29.8936 / 22.7064 / 19.8796
+  Car BEV AP (R40, E/M/H) 41.3181 / 30.2993 / 26.6140
+
+Epoch 111/250
+  Batch 000  loss_detr: 6.30
+  Batch 030  loss_detr: 8.47
+  Batch 060  loss_detr: 4.97
+  Batch 090  loss_detr: 10.35
+  Batch 120  loss_detr: 8.62
+  Batch 150  loss_detr: 7.59
+  Batch 180  loss_detr: 4.31
+  Batch 210  loss_detr: 3.28
+  Batch 240  loss_detr: 8.27
+  Batch 270  loss_detr: 6.86
+  Batch 300  loss_detr: 5.02
+  Batch 330  loss_detr: 7.86
+  Batch 360  loss_detr: 7.06
+  Batch 390  loss_detr: 9.15
+  Batch 420  loss_detr: 9.08
+  Batch 450  loss_detr: 10.89
+  Car 3D AP (R40, E/M/H)  32.4741 / 24.1983 / 20.9607
+  Car BEV AP (R40, E/M/H) 43.3022 / 32.1424 / 28.3207
+
+Epoch 112/250
+  Batch 000  loss_detr: 9.31
+  Batch 030  loss_detr: 10.69
+  Batch 060  loss_detr: 5.44
+  Batch 090  loss_detr: 9.39
+  Batch 120  loss_detr: 9.90
+  Batch 150  loss_detr: 5.49
+  Batch 180  loss_detr: 3.56
+  Batch 210  loss_detr: 4.57
+  Batch 240  loss_detr: 11.87
+  Batch 270  loss_detr: 10.45
+  Batch 300  loss_detr: 7.75
+  Batch 330  loss_detr: 7.86
+  Batch 360  loss_detr: 5.47
+  Batch 390  loss_detr: 8.78
+  Batch 420  loss_detr: 10.98
+  Batch 450  loss_detr: 10.07
+  Car 3D AP (R40, E/M/H)  32.8176 / 24.1992 / 20.9825
+  Car BEV AP (R40, E/M/H) 43.4234 / 31.1412 / 28.1970
+
+Epoch 113/250
+  Batch 000  loss_detr: 6.85
+  Batch 030  loss_detr: 8.49
+  Batch 060  loss_detr: 9.81
+  Batch 090  loss_detr: 11.38
+  Batch 120  loss_detr: 3.11
+  Batch 150  loss_detr: 7.03
+  Batch 180  loss_detr: 7.08
+  Batch 210  loss_detr: 9.94
+  Batch 240  loss_detr: 10.61
+  Batch 270  loss_detr: 8.01
+  Batch 300  loss_detr: 7.12
+  Batch 330  loss_detr: 9.55
+  Batch 360  loss_detr: 7.90
+  Batch 390  loss_detr: 8.50
+  Batch 420  loss_detr: 7.82
+  Batch 450  loss_detr: 11.60
+  Car 3D AP (R40, E/M/H)  33.2670 / 24.4311 / 21.0020
+  Car BEV AP (R40, E/M/H) 44.3151 / 31.4019 / 28.4043
+
+Epoch 114/250
+  Batch 000  loss_detr: 8.60
+  Batch 030  loss_detr: 5.71
+  Batch 060  loss_detr: 4.44
+  Batch 090  loss_detr: 6.97
+  Batch 120  loss_detr: 3.57
+  Batch 150  loss_detr: 7.40
+  Batch 180  loss_detr: 11.18
+  Batch 210  loss_detr: 5.43
+  Batch 240  loss_detr: 8.02
+  Batch 270  loss_detr: 10.53
+  Batch 300  loss_detr: 7.51
+  Batch 330  loss_detr: 5.82
+  Batch 360  loss_detr: 6.64
+  Batch 390  loss_detr: 8.49
+  Batch 420  loss_detr: 4.39
+  Batch 450  loss_detr: 4.65
+  Car 3D AP (R40, E/M/H)  30.7506 / 23.6018 / 20.4787
+  Car BEV AP (R40, E/M/H) 41.7350 / 30.6267 / 27.8195
+
+Epoch 115/250
+  Batch 000  loss_detr: 8.03
+  Batch 030  loss_detr: 10.24
+  Batch 060  loss_detr: 10.02
+  Batch 090  loss_detr: 7.70
+  Batch 120  loss_detr: 5.69
+  Batch 150  loss_detr: 7.94
+  Batch 180  loss_detr: 8.74
+  Batch 210  loss_detr: 8.41
+  Batch 240  loss_detr: 7.75
+  Batch 270  loss_detr: 8.22
+  Batch 300  loss_detr: 6.80
+  Batch 330  loss_detr: 7.18
+  Batch 360  loss_detr: 8.66
+  Batch 390  loss_detr: 6.01
+  Batch 420  loss_detr: 9.11
+  Batch 450  loss_detr: 5.69
+  Car 3D AP (R40, E/M/H)  32.2868 / 23.8624 / 20.8282
+  Car BEV AP (R40, E/M/H) 43.2621 / 30.9058 / 28.1860
+
+Epoch 116/250
+  Batch 000  loss_detr: 7.14
+  Batch 030  loss_detr: 9.98
+  Batch 060  loss_detr: 9.44
+  Batch 090  loss_detr: 7.36
+  Batch 120  loss_detr: 11.96
+  Batch 150  loss_detr: 7.28
+  Batch 180  loss_detr: 12.41
+  Batch 210  loss_detr: 9.52
+  Batch 240  loss_detr: 9.05
+  Batch 270  loss_detr: 7.18
+  Batch 300  loss_detr: 9.80
+  Batch 330  loss_detr: 10.31
+  Batch 360  loss_detr: 10.46
+  Batch 390  loss_detr: 8.02
+  Batch 420  loss_detr: 9.67
+  Batch 450  loss_detr: 8.01
+  Car 3D AP (R40, E/M/H)  31.9801 / 24.0428 / 21.7452
+  Car BEV AP (R40, E/M/H) 43.8049 / 32.3397 / 28.5902
+
+Epoch 117/250
+  Batch 000  loss_detr: 8.84
+  Batch 030  loss_detr: 6.54
+  Batch 060  loss_detr: 8.65
+  Batch 090  loss_detr: 5.23
+  Batch 120  loss_detr: 8.44
+  Batch 150  loss_detr: 7.93
+  Batch 180  loss_detr: 8.47
+  Batch 210  loss_detr: 7.49
+  Batch 240  loss_detr: 11.05
+  Batch 270  loss_detr: 3.35
+  Batch 300  loss_detr: 10.51
+  Batch 330  loss_detr: 8.32
+  Batch 360  loss_detr: 8.45
+  Batch 390  loss_detr: 10.19
+  Batch 420  loss_detr: 6.74
+  Batch 450  loss_detr: 10.12
+  Car 3D AP (R40, E/M/H)  28.5383 / 21.3562 / 18.1584
+  Car BEV AP (R40, E/M/H) 39.2039 / 29.2739 / 25.5534
+
+Epoch 118/250
+  Batch 000  loss_detr: 9.34
+  Batch 030  loss_detr: 7.62
+  Batch 060  loss_detr: 6.05
+  Batch 090  loss_detr: 11.63
+  Batch 120  loss_detr: 7.18
+  Batch 150  loss_detr: 9.04
+  Batch 180  loss_detr: 9.22
+  Batch 210  loss_detr: 9.94
+  Batch 240  loss_detr: 9.11
+  Batch 270  loss_detr: 4.63
+  Batch 300  loss_detr: 8.89
+  Batch 330  loss_detr: 6.83
+  Batch 360  loss_detr: 7.81
+  Batch 390  loss_detr: 10.30
+  Batch 420  loss_detr: 7.92
+  Batch 450  loss_detr: 7.10
+  Car 3D AP (R40, E/M/H)  29.2936 / 22.3121 / 19.4866
+  Car BEV AP (R40, E/M/H) 40.0842 / 29.5367 / 25.9253
+
+Epoch 119/250
+  Batch 000  loss_detr: 8.55
+  Batch 030  loss_detr: 8.98
+  Batch 060  loss_detr: 10.69
+  Batch 090  loss_detr: 4.81
+  Batch 120  loss_detr: 7.98
+  Batch 150  loss_detr: 5.98
+  Batch 180  loss_detr: 9.06
+  Batch 210  loss_detr: 5.18
+  Batch 240  loss_detr: 10.55
+  Batch 270  loss_detr: 4.95
+  Batch 300  loss_detr: 6.21
+  Batch 330  loss_detr: 12.50
+  Batch 360  loss_detr: 9.89
+  Batch 390  loss_detr: 8.57
+  Batch 420  loss_detr: 9.53
+  Batch 450  loss_detr: 8.67
+  Car 3D AP (R40, E/M/H)  32.5344 / 24.4197 / 22.2664
+  Car BEV AP (R40, E/M/H) 43.6683 / 32.3158 / 28.7299
+
+Epoch 120/250
+  Batch 000  loss_detr: 9.12
+  Batch 030  loss_detr: 11.32
+  Batch 060  loss_detr: 12.37
+  Batch 090  loss_detr: 10.40
+  Batch 120  loss_detr: 6.82
+  Batch 150  loss_detr: 10.77
+  Batch 180  loss_detr: 4.53
+  Batch 210  loss_detr: 7.53
+  Batch 240  loss_detr: 9.54
+  Batch 270  loss_detr: 7.76
+  Batch 300  loss_detr: 5.95
+  Batch 330  loss_detr: 6.72
+  Batch 360  loss_detr: 6.10
+  Batch 390  loss_detr: 7.57
+  Batch 420  loss_detr: 5.88
+  Batch 450  loss_detr: 6.17
+  Car 3D AP (R40, E/M/H)  32.6554 / 24.3702 / 21.8202
+  Car BEV AP (R40, E/M/H) 43.4623 / 32.0636 / 28.4234
+
+Epoch 121/250
+  Batch 000  loss_detr: 11.66
+  Batch 030  loss_detr: 10.22
+  Batch 060  loss_detr: 10.84
+  Batch 090  loss_detr: 7.07
+  Batch 120  loss_detr: 6.72
+  Batch 150  loss_detr: 4.36
+  Batch 180  loss_detr: 9.79
+  Batch 210  loss_detr: 6.32
+  Batch 240  loss_detr: 4.03
+  Batch 270  loss_detr: 3.58
+  Batch 300  loss_detr: 6.40
+  Batch 330  loss_detr: 8.75
+  Batch 360  loss_detr: 7.13
+  Batch 390  loss_detr: 9.71
+  Batch 420  loss_detr: 6.19
+  Batch 450  loss_detr: 5.36
+  Car 3D AP (R40, E/M/H)  26.6297 / 20.7071 / 18.8114
+  Car BEV AP (R40, E/M/H) 38.5867 / 28.7594 / 25.3989
+
+Epoch 122/250
+  Batch 000  loss_detr: 11.11
+  Batch 030  loss_detr: 13.90
+  Batch 060  loss_detr: 8.61
+  Batch 090  loss_detr: 8.06
+  Batch 120  loss_detr: 14.48
+  Batch 150  loss_detr: 7.45
+  Batch 180  loss_detr: 7.16
+  Batch 210  loss_detr: 6.10
+  Batch 240  loss_detr: 12.27
+  Batch 270  loss_detr: 5.55
+  Batch 300  loss_detr: 4.36
+  Batch 330  loss_detr: 13.36
+  Batch 360  loss_detr: 5.93
+  Batch 390  loss_detr: 13.20
+  Batch 420  loss_detr: 9.84
+  Batch 450  loss_detr: 6.89
+  Car 3D AP (R40, E/M/H)  31.3197 / 23.7892 / 20.6446
+  Car BEV AP (R40, E/M/H) 42.6819 / 31.5607 / 27.9549
+
+Epoch 123/250
+  Batch 000  loss_detr: 10.20
+  Batch 030  loss_detr: 12.98
+  Batch 060  loss_detr: 11.26
+  Batch 090  loss_detr: 10.51
+  Batch 120  loss_detr: 5.51
+  Batch 150  loss_detr: 5.12
+  Batch 180  loss_detr: 7.71
+  Batch 210  loss_detr: 9.85
+  Batch 240  loss_detr: 7.27
+  Batch 270  loss_detr: 7.62
+  Batch 300  loss_detr: 7.93
+  Batch 330  loss_detr: 11.27
+  Batch 360  loss_detr: 10.14
+  Batch 390  loss_detr: 9.78
+  Batch 420  loss_detr: 5.06
+  Batch 450  loss_detr: 4.64
+  Car 3D AP (R40, E/M/H)  32.9930 / 24.5333 / 22.1335
+  Car BEV AP (R40, E/M/H) 42.6340 / 32.1227 / 28.3183
+
+Epoch 124/250
+  Batch 000  loss_detr: 10.75
+  Batch 030  loss_detr: 7.58
+  Batch 060  loss_detr: 8.69
+  Batch 090  loss_detr: 7.80
+  Batch 120  loss_detr: 6.79
+  Batch 150  loss_detr: 9.32
+  Batch 180  loss_detr: 8.01
+  Batch 210  loss_detr: 6.80
+  Batch 240  loss_detr: 8.71
+  Batch 270  loss_detr: 6.37
+  Batch 300  loss_detr: 8.35
+  Batch 330  loss_detr: 9.98
+  Batch 360  loss_detr: 6.09
+  Batch 390  loss_detr: 9.47
+  Batch 420  loss_detr: 13.19
+  Batch 450  loss_detr: 7.23
+  Car 3D AP (R40, E/M/H)  31.9818 / 23.9380 / 20.6829
+  Car BEV AP (R40, E/M/H) 41.4237 / 30.6080 / 27.7970
+
+Epoch 125/250
+  Batch 000  loss_detr: 7.61
+  Batch 030  loss_detr: 9.01
+  Batch 060  loss_detr: 7.61
+  Batch 090  loss_detr: 9.50
+  Batch 120  loss_detr: 5.16
+  Batch 150  loss_detr: 7.51
+  Batch 180  loss_detr: 10.43
+  Batch 210  loss_detr: 6.11
+  Batch 240  loss_detr: 8.79
+  Batch 270  loss_detr: 5.65
+  Batch 300  loss_detr: 8.29
+  Batch 330  loss_detr: 9.04
+  Batch 360  loss_detr: 6.98
+  Batch 390  loss_detr: 5.70
+  Batch 420  loss_detr: 7.81
+  Batch 450  loss_detr: 5.99
+  Car 3D AP (R40, E/M/H)  31.6376 / 23.9630 / 20.5721
+  Car BEV AP (R40, E/M/H) 42.0220 / 30.7136 / 27.8635
+
+Epoch 126/250
+  Batch 000  loss_detr: 9.69
+  Batch 030  loss_detr: 1.90
+  Batch 060  loss_detr: 8.98
+  Batch 090  loss_detr: 4.91
+  Batch 120  loss_detr: 4.10
+  Batch 150  loss_detr: 10.74
+  Batch 180  loss_detr: 2.63
+  Batch 210  loss_detr: 7.59
+  Batch 240  loss_detr: 9.69
+  Batch 270  loss_detr: 2.09
+  Batch 300  loss_detr: 8.34
+  Batch 330  loss_detr: 5.78
+  Batch 360  loss_detr: 5.08
+  Batch 390  loss_detr: 6.60
+  Batch 420  loss_detr: 9.99
+  Batch 450  loss_detr: 10.82
+  Car 3D AP (R40, E/M/H)  33.1328 / 24.7302 / 22.2987
+  Car BEV AP (R40, E/M/H) 43.6771 / 32.3909 / 28.6660
+
+Epoch 127/250
+  Batch 000  loss_detr: 8.10
+  Batch 030  loss_detr: 9.32
+  Batch 060  loss_detr: 4.53
+  Batch 090  loss_detr: 4.53
+  Batch 120  loss_detr: 7.47
+  Batch 150  loss_detr: 8.65
+  Batch 180  loss_detr: 3.37
+  Batch 210  loss_detr: 10.49
+  Batch 240  loss_detr: 6.86
+  Batch 270  loss_detr: 4.13
+  Batch 300  loss_detr: 6.81
+  Batch 330  loss_detr: 7.77
+  Batch 360  loss_detr: 6.24
+  Batch 390  loss_detr: 2.99
+  Batch 420  loss_detr: 6.45
+  Batch 450  loss_detr: 13.27
+  Car 3D AP (R40, E/M/H)  31.1916 / 24.0602 / 20.7634
+  Car BEV AP (R40, E/M/H) 41.8953 / 30.9587 / 28.2158
+
+Epoch 128/250
+  Batch 000  loss_detr: 6.32
+  Batch 030  loss_detr: 9.02
+  Batch 060  loss_detr: 8.48
+  Batch 090  loss_detr: 4.79
+  Batch 120  loss_detr: 6.62
+  Batch 150  loss_detr: 9.15
+  Batch 180  loss_detr: 10.48
+  Batch 210  loss_detr: 4.91
+  Batch 240  loss_detr: 7.45
+  Batch 270  loss_detr: 9.14
+  Batch 300  loss_detr: 7.36
+  Batch 330  loss_detr: 10.04
+  Batch 360  loss_detr: 7.38
+  Batch 390  loss_detr: 10.25
+  Batch 420  loss_detr: 5.65
+  Batch 450  loss_detr: 9.76
+  Car 3D AP (R40, E/M/H)  30.1966 / 23.3364 / 20.3116
+  Car BEV AP (R40, E/M/H) 41.2199 / 30.5106 / 27.8095
+
+Epoch 129/250
+  Batch 000  loss_detr: 6.94
+  Batch 030  loss_detr: 10.77
+  Batch 060  loss_detr: 6.50
+  Batch 090  loss_detr: 9.02
+  Batch 120  loss_detr: 7.97
+  Batch 150  loss_detr: 6.33
+  Batch 180  loss_detr: 5.14
+  Batch 210  loss_detr: 5.39
+  Batch 240  loss_detr: 4.56
+  Batch 270  loss_detr: 5.07
+  Batch 300  loss_detr: 6.51
+  Batch 330  loss_detr: 5.71
+  Batch 360  loss_detr: 8.79
+  Batch 390  loss_detr: 8.95
+  Batch 420  loss_detr: 6.40
+  Batch 450  loss_detr: 7.90
+  Car 3D AP (R40, E/M/H)  33.3582 / 25.6693 / 22.5543
+  Car BEV AP (R40, E/M/H) 43.8138 / 32.4956 / 28.8420
+
+Epoch 130/250
+  Batch 000  loss_detr: 10.86
+  Batch 030  loss_detr: 6.21
+  Batch 060  loss_detr: 10.72
+  Batch 090  loss_detr: 10.16
+  Batch 120  loss_detr: 4.67
+  Batch 150  loss_detr: 10.93
+  Batch 180  loss_detr: 4.73
+  Batch 210  loss_detr: 5.71
+  Batch 240  loss_detr: 7.83
+  Batch 270  loss_detr: 6.37
+  Batch 300  loss_detr: 8.38
+  Batch 330  loss_detr: 9.23
+  Batch 360  loss_detr: 6.37
+  Batch 390  loss_detr: 3.37
+  Batch 420  loss_detr: 8.22
+  Batch 450  loss_detr: 1.56
+  Car 3D AP (R40, E/M/H)  32.3670 / 24.3644 / 22.1528
+  Car BEV AP (R40, E/M/H) 42.6673 / 32.3324 / 28.6651
+
+Epoch 131/250
+  Batch 000  loss_detr: 9.11
+  Batch 030  loss_detr: 7.49
+  Batch 060  loss_detr: 7.23
+  Batch 090  loss_detr: 9.50
+  Batch 120  loss_detr: 5.96
+  Batch 150  loss_detr: 10.24
+  Batch 180  loss_detr: 5.03
+  Batch 210  loss_detr: 8.67
+  Batch 240  loss_detr: 6.29
+  Batch 270  loss_detr: 7.79
+  Batch 300  loss_detr: 4.41
+  Batch 330  loss_detr: 8.55
+  Batch 360  loss_detr: 7.78
+  Batch 390  loss_detr: 5.17
+  Batch 420  loss_detr: 6.75
+  Batch 450  loss_detr: 8.22
+  Car 3D AP (R40, E/M/H)  33.4715 / 24.7261 / 21.3093
+  Car BEV AP (R40, E/M/H) 44.1328 / 32.4000 / 28.5403
+
+Epoch 132/250
+  Batch 000  loss_detr: 7.27
+  Batch 030  loss_detr: 11.20
+  Batch 060  loss_detr: 7.22
+  Batch 090  loss_detr: 7.45
+  Batch 120  loss_detr: 5.19
+  Batch 150  loss_detr: 8.43
+  Batch 180  loss_detr: 7.61
+  Batch 210  loss_detr: 7.16
+  Batch 240  loss_detr: 7.89
+  Batch 270  loss_detr: 7.07
+  Batch 300  loss_detr: 7.17
+  Batch 330  loss_detr: 8.26
+  Batch 360  loss_detr: 4.68
+  Batch 390  loss_detr: 6.49
+  Batch 420  loss_detr: 12.09
+  Batch 450  loss_detr: 7.71
+  Car 3D AP (R40, E/M/H)  31.7875 / 24.2951 / 21.0611
+  Car BEV AP (R40, E/M/H) 41.9103 / 31.8530 / 28.2562
+
+Epoch 133/250
+  Batch 000  loss_detr: 6.52
+  Batch 030  loss_detr: 5.93
+  Batch 060  loss_detr: 7.91
+  Batch 090  loss_detr: 6.26
+  Batch 120  loss_detr: 6.05
+  Batch 150  loss_detr: 6.88
+  Batch 180  loss_detr: 11.41
+  Batch 210  loss_detr: 8.61
+  Batch 240  loss_detr: 7.98
+  Batch 270  loss_detr: 5.91
+  Batch 300  loss_detr: 9.09
+  Batch 330  loss_detr: 9.00
+  Batch 360  loss_detr: 9.14
+  Batch 390  loss_detr: 4.99
+  Batch 420  loss_detr: 4.13
+  Batch 450  loss_detr: 7.90
+  Car 3D AP (R40, E/M/H)  33.1781 / 24.7675 / 22.4463
+  Car BEV AP (R40, E/M/H) 44.5335 / 32.9330 / 29.1648
+
+Epoch 134/250
+  Batch 000  loss_detr: 9.42
+  Batch 030  loss_detr: 2.93
+  Batch 060  loss_detr: 4.13
+  Batch 090  loss_detr: 2.71
+  Batch 120  loss_detr: 2.03
+  Batch 150  loss_detr: 7.07
+  Batch 180  loss_detr: 10.06
+  Batch 210  loss_detr: 3.41
+  Batch 240  loss_detr: 8.22
+  Batch 270  loss_detr: 6.35
+  Batch 300  loss_detr: 7.56
+  Batch 330  loss_detr: 3.17
+  Batch 360  loss_detr: 8.72
+  Batch 390  loss_detr: 8.77
+  Batch 420  loss_detr: 6.47
+  Batch 450  loss_detr: 4.03
+  Car 3D AP (R40, E/M/H)  32.5787 / 24.8550 / 22.5332
+  Car BEV AP (R40, E/M/H) 42.6514 / 32.2978 / 28.6835
+
+Epoch 135/250
+  Batch 000  loss_detr: 6.32
+  Batch 030  loss_detr: 10.41
+  Batch 060  loss_detr: 6.94
+  Batch 090  loss_detr: 6.30
+  Batch 120  loss_detr: 7.74
+  Batch 150  loss_detr: 5.08
+  Batch 180  loss_detr: 10.18
+  Batch 210  loss_detr: 7.23
+  Batch 240  loss_detr: 7.12
+  Batch 270  loss_detr: 5.69
+  Batch 300  loss_detr: 7.65
+  Batch 330  loss_detr: 4.28
+  Batch 360  loss_detr: 7.00
+  Batch 390  loss_detr: 9.98
+  Batch 420  loss_detr: 2.88
+  Batch 450  loss_detr: 4.66
+  Car 3D AP (R40, E/M/H)  32.3789 / 24.3070 / 21.0258
+  Car BEV AP (R40, E/M/H) 42.4160 / 32.3159 / 28.5298
+
+Epoch 136/250
+  Batch 000  loss_detr: 10.14
+  Batch 030  loss_detr: 5.19
+  Batch 060  loss_detr: 7.19
+  Batch 090  loss_detr: 2.78
+  Batch 120  loss_detr: 4.53
+  Batch 150  loss_detr: 10.67
+  Batch 180  loss_detr: 10.21
+  Batch 210  loss_detr: 6.21
+  Batch 240  loss_detr: 7.63
+  Batch 270  loss_detr: 5.19
+  Batch 300  loss_detr: 7.21
+  Batch 330  loss_detr: 8.86
+  Batch 360  loss_detr: 6.80
+  Batch 390  loss_detr: 4.26
+  Batch 420  loss_detr: 5.47
+  Batch 450  loss_detr: 8.16
+  Car 3D AP (R40, E/M/H)  31.4908 / 24.4650 / 22.2583
+  Car BEV AP (R40, E/M/H) 42.2094 / 32.1954 / 28.5626
+
+Epoch 137/250
+  Batch 000  loss_detr: 9.66
+  Batch 030  loss_detr: 5.55
+  Batch 060  loss_detr: 4.94
+  Batch 090  loss_detr: 4.91
+  Batch 120  loss_detr: 10.77
+  Batch 150  loss_detr: 6.12
+  Batch 180  loss_detr: 7.35
+  Batch 210  loss_detr: 5.88
+  Batch 240  loss_detr: 6.99
+  Batch 270  loss_detr: 6.70
+  Batch 300  loss_detr: 7.37
+  Batch 330  loss_detr: 6.47
+  Batch 360  loss_detr: 8.50
+  Batch 390  loss_detr: 4.22
+  Batch 420  loss_detr: 8.19
+  Batch 450  loss_detr: 7.29
+  Car 3D AP (R40, E/M/H)  31.7615 / 24.1323 / 21.0891
+  Car BEV AP (R40, E/M/H) 42.8434 / 31.3031 / 28.4625
+
+Epoch 138/250
+  Batch 000  loss_detr: 9.25
+  Batch 030  loss_detr: 10.36
+  Batch 060  loss_detr: 8.50
+  Batch 090  loss_detr: 5.34
+  Batch 120  loss_detr: 3.17
+  Batch 150  loss_detr: 5.86
+  Batch 180  loss_detr: 7.59
+  Batch 210  loss_detr: 7.16
+  Batch 240  loss_detr: 10.13
+  Batch 270  loss_detr: 5.09
+  Batch 300  loss_detr: 7.80
+  Batch 330  loss_detr: 6.41
+  Batch 360  loss_detr: 8.80
+  Batch 390  loss_detr: 7.73
+  Batch 420  loss_detr: 8.08
+  Batch 450  loss_detr: 7.98
+  Car 3D AP (R40, E/M/H)  32.9816 / 24.4477 / 21.1682
+  Car BEV AP (R40, E/M/H) 43.0690 / 32.3915 / 28.5494
+
+Epoch 139/250
+  Batch 000  loss_detr: 8.80
+  Batch 030  loss_detr: 11.38
+  Batch 060  loss_detr: 8.12
+  Batch 090  loss_detr: 7.96
+  Batch 120  loss_detr: 5.37
+  Batch 150  loss_detr: 7.43
+  Batch 180  loss_detr: 3.44
+  Batch 210  loss_detr: 7.96
+  Batch 240  loss_detr: 7.01
+  Batch 270  loss_detr: 4.95
+  Batch 300  loss_detr: 5.93
+  Batch 330  loss_detr: 0.96
+  Batch 360  loss_detr: 7.01
+  Batch 390  loss_detr: 2.23
+  Batch 420  loss_detr: 7.86
+  Batch 450  loss_detr: 10.02
+  Car 3D AP (R40, E/M/H)  32.8614 / 24.6725 / 21.3136
+  Car BEV AP (R40, E/M/H) 42.4734 / 31.0654 / 28.2668
+
+Epoch 140/250
+  Batch 000  loss_detr: 8.32
+  Batch 030  loss_detr: 7.87
+  Batch 060  loss_detr: 6.26
+  Batch 090  loss_detr: 8.92
+  Batch 120  loss_detr: 7.17
+  Batch 150  loss_detr: 7.53
+  Batch 180  loss_detr: 7.69
+  Batch 210  loss_detr: 8.64
+  Batch 240  loss_detr: 10.14
+  Batch 270  loss_detr: 4.65
+  Batch 300  loss_detr: 10.26
+  Batch 330  loss_detr: 8.31
+  Batch 360  loss_detr: 9.31
+  Batch 390  loss_detr: 10.07
+  Batch 420  loss_detr: 6.24
+  Batch 450  loss_detr: 9.41
+  Car 3D AP (R40, E/M/H)  31.5407 / 24.2255 / 21.1147
+  Car BEV AP (R40, E/M/H) 42.7526 / 31.2663 / 28.5512
+
+Epoch 141/250
+  Batch 000  loss_detr: 8.13
+  Batch 030  loss_detr: 9.53
+  Batch 060  loss_detr: 4.09
+  Batch 090  loss_detr: 6.08
+  Batch 120  loss_detr: 3.19
+  Batch 150  loss_detr: 5.71
+  Batch 180  loss_detr: 9.36
+  Batch 210  loss_detr: 5.53
+  Batch 240  loss_detr: 4.85
+  Batch 270  loss_detr: 5.78
+  Batch 300  loss_detr: 7.37
+  Batch 330  loss_detr: 8.07
+  Batch 360  loss_detr: 3.57
+  Batch 390  loss_detr: 5.82
+  Batch 420  loss_detr: 5.07
+  Batch 450  loss_detr: 5.54
+  Car 3D AP (R40, E/M/H)  30.7577 / 23.9849 / 20.9586
+  Car BEV AP (R40, E/M/H) 41.6526 / 30.7419 / 28.0753
+
+Epoch 142/250
+  Batch 000  loss_detr: 8.73
+  Batch 030  loss_detr: 10.29
+  Batch 060  loss_detr: 9.96
+  Batch 090  loss_detr: 9.65
+  Batch 120  loss_detr: 3.10
+  Batch 150  loss_detr: 8.80
+  Batch 180  loss_detr: 12.65
+  Batch 210  loss_detr: 9.10
+  Batch 240  loss_detr: 13.11
+  Batch 270  loss_detr: 9.24
+  Batch 300  loss_detr: 8.00
+  Batch 330  loss_detr: 10.23
+  Batch 360  loss_detr: 6.88
+  Batch 390  loss_detr: 8.62
+  Batch 420  loss_detr: 6.01
+  Batch 450  loss_detr: 4.56
+  Car 3D AP (R40, E/M/H)  31.1113 / 24.0602 / 21.1627
+  Car BEV AP (R40, E/M/H) 40.4351 / 30.4054 / 26.9676
+
+Epoch 143/250
+  Batch 000  loss_detr: 8.52
+  Batch 030  loss_detr: 10.31
+  Batch 060  loss_detr: 7.24
+  Batch 090  loss_detr: 5.70
+  Batch 120  loss_detr: 9.79
+  Batch 150  loss_detr: 4.25
+  Batch 180  loss_detr: 4.15
+  Batch 210  loss_detr: 7.80
+  Batch 240  loss_detr: 13.12
+  Batch 270  loss_detr: 9.79
+  Batch 300  loss_detr: 4.57
+  Batch 330  loss_detr: 10.12
+  Batch 360  loss_detr: 3.47
+  Batch 390  loss_detr: 6.26
+  Batch 420  loss_detr: 7.64
+  Batch 450  loss_detr: 8.23
+  Car 3D AP (R40, E/M/H)  31.4026 / 24.3500 / 21.2282
+  Car BEV AP (R40, E/M/H) 43.6324 / 32.3071 / 28.7470
+
+Epoch 144/250
+  Batch 000  loss_detr: 7.29
+  Batch 030  loss_detr: 10.35
+  Batch 060  loss_detr: 5.12
+  Batch 090  loss_detr: 9.58
+  Batch 120  loss_detr: 5.51
+  Batch 150  loss_detr: 9.01
+  Batch 180  loss_detr: 5.34
+  Batch 210  loss_detr: 4.58
+  Batch 240  loss_detr: 13.06
+  Batch 270  loss_detr: 6.52
+  Batch 300  loss_detr: 6.37
+  Batch 330  loss_detr: 4.95
+  Batch 360  loss_detr: 3.99
+  Batch 390  loss_detr: 9.91
+  Batch 420  loss_detr: 5.31
+  Batch 450  loss_detr: 5.97
+  Car 3D AP (R40, E/M/H)  33.1091 / 24.5719 / 22.2090
+  Car BEV AP (R40, E/M/H) 42.5504 / 32.1961 / 28.4743
+
+Epoch 145/250
+  Batch 000  loss_detr: 8.04
+  Batch 030  loss_detr: 9.13
+  Batch 060  loss_detr: 8.30
+  Batch 090  loss_detr: 5.49
+  Batch 120  loss_detr: 6.90
+  Batch 150  loss_detr: 8.77
+  Batch 180  loss_detr: 10.91
+  Batch 210  loss_detr: 7.27
+  Batch 240  loss_detr: 5.77
+  Batch 270  loss_detr: 2.96
+  Batch 300  loss_detr: 3.38
+  Batch 330  loss_detr: 6.16
+  Batch 360  loss_detr: 10.16
+  Batch 390  loss_detr: 6.88
+  Batch 420  loss_detr: 6.48
+  Batch 450  loss_detr: 11.38
+  Car 3D AP (R40, E/M/H)  31.5104 / 24.2208 / 21.1720
+  Car BEV AP (R40, E/M/H) 42.5875 / 32.4186 / 28.7996
+
+Epoch 146/250
+  Batch 000  loss_detr: 8.33
+  Batch 030  loss_detr: 6.98
+  Batch 060  loss_detr: 7.41
+  Batch 090  loss_detr: 6.93
+  Batch 120  loss_detr: 3.61
+  Batch 150  loss_detr: 7.35
+  Batch 180  loss_detr: 7.12
+  Batch 210  loss_detr: 7.02
+  Batch 240  loss_detr: 9.59
+  Batch 270  loss_detr: 12.15
+  Batch 300  loss_detr: 8.21
+  Batch 330  loss_detr: 6.99
+  Batch 360  loss_detr: 5.14
+  Batch 390  loss_detr: 8.75
+  Batch 420  loss_detr: 7.75
+  Batch 450  loss_detr: 8.27
+  Car 3D AP (R40, E/M/H)  33.2387 / 24.8178 / 22.4647
+  Car BEV AP (R40, E/M/H) 42.9767 / 32.5708 / 28.8942
+
+Epoch 147/250
+  Batch 000  loss_detr: 8.10
+  Batch 030  loss_detr: 7.79
+  Batch 060  loss_detr: 9.41
+  Batch 090  loss_detr: 7.65
+  Batch 120  loss_detr: 5.03
+  Batch 150  loss_detr: 5.59
+  Batch 180  loss_detr: 8.57
+  Batch 210  loss_detr: 11.72
+  Batch 240  loss_detr: 6.07
+  Batch 270  loss_detr: 4.19
+  Batch 300  loss_detr: 5.82
+  Batch 330  loss_detr: 7.23
+  Batch 360  loss_detr: 12.58
+  Batch 390  loss_detr: 8.02
+  Batch 420  loss_detr: 7.34
+  Batch 450  loss_detr: 10.28
+  Car 3D AP (R40, E/M/H)  33.1993 / 24.5706 / 22.3080
+  Car BEV AP (R40, E/M/H) 43.8319 / 32.5253 / 28.8296
+
+Epoch 148/250
+  Batch 000  loss_detr: 9.72
+  Batch 030  loss_detr: 5.11
+  Batch 060  loss_detr: 5.95
+  Batch 090  loss_detr: 7.70
+  Batch 120  loss_detr: 7.64
+  Batch 150  loss_detr: 8.12
+  Batch 180  loss_detr: 6.20
+  Batch 210  loss_detr: 5.29
+  Batch 240  loss_detr: 3.58
+  Batch 270  loss_detr: 6.36
+  Batch 300  loss_detr: 8.50
+  Batch 330  loss_detr: 9.37
+  Batch 360  loss_detr: 4.60
+  Batch 390  loss_detr: 6.76
+  Batch 420  loss_detr: 11.07
+  Batch 450  loss_detr: 8.61
+  Car 3D AP (R40, E/M/H)  30.4092 / 23.5538 / 20.4538
+  Car BEV AP (R40, E/M/H) 41.5450 / 31.6615 / 28.0160
+
+Epoch 149/250
+  Batch 000  loss_detr: 7.40
+  Batch 030  loss_detr: 7.77
+  Batch 060  loss_detr: 4.18
+  Batch 090  loss_detr: 7.13
+  Batch 120  loss_detr: 5.09
+  Batch 150  loss_detr: 10.45
+  Batch 180  loss_detr: 5.34
+  Batch 210  loss_detr: 6.36
+  Batch 240  loss_detr: 6.79
+  Batch 270  loss_detr: 7.04
+  Batch 300  loss_detr: 3.81
+  Batch 330  loss_detr: 11.23
+  Batch 360  loss_detr: 8.03
+  Batch 390  loss_detr: 8.72
+  Batch 420  loss_detr: 8.17
+  Batch 450  loss_detr: 6.28
+  Car 3D AP (R40, E/M/H)  32.9293 / 24.6039 / 21.2148
+  Car BEV AP (R40, E/M/H) 42.5030 / 32.1684 / 28.3807
+
+Epoch 150/250
+  Batch 000  loss_detr: 7.53
+  Batch 030  loss_detr: 9.54
+  Batch 060  loss_detr: 7.92
+  Batch 090  loss_detr: 7.39
+  Batch 120  loss_detr: 6.55
+  Batch 150  loss_detr: 9.70
+  Batch 180  loss_detr: 7.64
+  Batch 210  loss_detr: 8.35
+  Batch 240  loss_detr: 8.85
+  Batch 270  loss_detr: 12.65
+  Batch 300  loss_detr: 3.47
+  Batch 330  loss_detr: 8.44
+  Batch 360  loss_detr: 2.89
+  Batch 390  loss_detr: 11.95
+  Batch 420  loss_detr: 10.98
+  Batch 450  loss_detr: 7.90
+  Car 3D AP (R40, E/M/H)  35.1920 / 26.8171 / 23.2261
+  Car BEV AP (R40, E/M/H) 45.1649 / 33.3550 / 29.3271
+
+Epoch 151/250
+  Batch 000  loss_detr: 7.87
+  Batch 030  loss_detr: 7.29
+  Batch 060  loss_detr: 9.70
+  Batch 090  loss_detr: 6.82
+  Batch 120  loss_detr: 4.17
+  Batch 150  loss_detr: 6.06
+  Batch 180  loss_detr: 10.70
+  Batch 210  loss_detr: 5.66
+  Batch 240  loss_detr: 4.40
+  Batch 270  loss_detr: 8.06
+  Batch 300  loss_detr: 6.90
+  Batch 330  loss_detr: 7.27
+  Batch 360  loss_detr: 7.79
+  Batch 390  loss_detr: 5.34
+  Batch 420  loss_detr: 2.80
+  Batch 450  loss_detr: 8.38
+  Car 3D AP (R40, E/M/H)  31.5687 / 24.4235 / 21.1433
+  Car BEV AP (R40, E/M/H) 43.8025 / 32.5193 / 28.7306
+
+Epoch 152/250
+  Batch 000  loss_detr: 9.48
+  Batch 030  loss_detr: 7.47
+  Batch 060  loss_detr: 7.32
+  Batch 090  loss_detr: 6.62
+  Batch 120  loss_detr: 7.41
+  Batch 150  loss_detr: 5.70
+  Batch 180  loss_detr: 10.12
+  Batch 210  loss_detr: 7.44
+  Batch 240  loss_detr: 7.62
+  Batch 270  loss_detr: 3.94
+  Batch 300  loss_detr: 11.42
+  Batch 330  loss_detr: 6.27
+  Batch 360  loss_detr: 5.20
+  Batch 390  loss_detr: 11.04
+  Batch 420  loss_detr: 7.29
+  Batch 450  loss_detr: 5.63
+  Car 3D AP (R40, E/M/H)  33.2627 / 24.6211 / 21.2001
+  Car BEV AP (R40, E/M/H) 42.9327 / 32.3389 / 28.5570
+
+Epoch 153/250
+  Batch 000  loss_detr: 8.24
+  Batch 030  loss_detr: 6.38
+  Batch 060  loss_detr: 6.11
+  Batch 090  loss_detr: 8.58
+  Batch 120  loss_detr: 3.29
+  Batch 150  loss_detr: 7.60
+  Batch 180  loss_detr: 11.74
+  Batch 210  loss_detr: 5.90
+  Batch 240  loss_detr: 6.34
+  Batch 270  loss_detr: 6.53
+  Batch 300  loss_detr: 12.75
+  Batch 330  loss_detr: 7.58
+  Batch 360  loss_detr: 6.55
+  Batch 390  loss_detr: 6.60
+  Batch 420  loss_detr: 3.44
+  Batch 450  loss_detr: 3.95
+  Car 3D AP (R40, E/M/H)  31.6288 / 24.3075 / 21.1791
+  Car BEV AP (R40, E/M/H) 42.5647 / 31.1462 / 28.5201
+
+Epoch 154/250
+  Batch 000  loss_detr: 7.90
+  Batch 030  loss_detr: 5.24
+  Batch 060  loss_detr: 7.41
+  Batch 090  loss_detr: 9.05
+  Batch 120  loss_detr: 12.52
+  Batch 150  loss_detr: 7.17
+  Batch 180  loss_detr: 5.21
+  Batch 210  loss_detr: 10.70
+  Batch 240  loss_detr: 8.48
+  Batch 270  loss_detr: 4.59
+  Batch 300  loss_detr: 4.57
+  Batch 330  loss_detr: 10.16
+  Batch 360  loss_detr: 9.22
+  Batch 390  loss_detr: 4.18
+  Batch 420  loss_detr: 12.02
+  Batch 450  loss_detr: 3.75
+  Car 3D AP (R40, E/M/H)  32.0999 / 24.5313 / 22.3061
+  Car BEV AP (R40, E/M/H) 44.3427 / 33.0494 / 29.1738
+
+Epoch 155/250
+  Batch 000  loss_detr: 5.31
+  Batch 030  loss_detr: 4.72
+  Batch 060  loss_detr: 9.55
+  Batch 090  loss_detr: 7.36
+  Batch 120  loss_detr: 5.83
+  Batch 150  loss_detr: 7.03
+  Batch 180  loss_detr: 4.90
+  Batch 210  loss_detr: 10.85
+  Batch 240  loss_detr: 5.69
+  Batch 270  loss_detr: 6.85
+  Batch 300  loss_detr: 5.59
+  Batch 330  loss_detr: 8.09
+  Batch 360  loss_detr: 8.24
+  Batch 390  loss_detr: 6.76
+  Batch 420  loss_detr: 8.03
+  Batch 450  loss_detr: 8.78
+  Car 3D AP (R40, E/M/H)  32.6056 / 24.5133 / 22.3214
+  Car BEV AP (R40, E/M/H) 44.2019 / 32.6568 / 29.0208
+
+Epoch 156/250
+  Batch 000  loss_detr: 7.32
+  Batch 030  loss_detr: 7.44
+  Batch 060  loss_detr: 12.14
+  Batch 090  loss_detr: 13.18
+  Batch 120  loss_detr: 2.51
+  Batch 150  loss_detr: 6.65
+  Batch 180  loss_detr: 7.75
+  Batch 210  loss_detr: 5.16
+  Batch 240  loss_detr: 9.16
+  Batch 270  loss_detr: 3.73
+  Batch 300  loss_detr: 6.58
+  Batch 330  loss_detr: 4.08
+  Batch 360  loss_detr: 9.51
+  Batch 390  loss_detr: 10.96
+  Batch 420  loss_detr: 7.58
+  Batch 450  loss_detr: 5.96
+  Car 3D AP (R40, E/M/H)  31.8741 / 24.2631 / 22.1213
+  Car BEV AP (R40, E/M/H) 41.5152 / 31.8906 / 28.4123
+
+Epoch 157/250
+  Batch 000  loss_detr: 9.87
+  Batch 030  loss_detr: 10.11
+  Batch 060  loss_detr: 5.89
+  Batch 090  loss_detr: 1.55
+  Batch 120  loss_detr: 4.79
+  Batch 150  loss_detr: 7.30
+  Batch 180  loss_detr: 3.65
+  Batch 210  loss_detr: 3.44
+  Batch 240  loss_detr: 11.43
+  Batch 270  loss_detr: 5.44
+  Batch 300  loss_detr: 5.40
+  Batch 330  loss_detr: 3.19
+  Batch 360  loss_detr: 10.14
+  Batch 390  loss_detr: 7.86
+  Batch 420  loss_detr: 4.28
+  Batch 450  loss_detr: 12.86
+  Car 3D AP (R40, E/M/H)  32.6898 / 24.4711 / 21.3599
+  Car BEV AP (R40, E/M/H) 42.8015 / 32.2255 / 28.7147
+
+Epoch 158/250
+  Batch 000  loss_detr: 6.00
+  Batch 030  loss_detr: 9.08
+  Batch 060  loss_detr: 6.57
+  Batch 090  loss_detr: 8.00
+  Batch 120  loss_detr: 5.09
+  Batch 150  loss_detr: 7.67
+  Batch 180  loss_detr: 7.51
+  Batch 210  loss_detr: 11.82
+  Batch 240  loss_detr: 2.60
+  Batch 270  loss_detr: 5.00
+  Batch 300  loss_detr: 6.50
+  Batch 330  loss_detr: 8.19
+  Batch 360  loss_detr: 4.73
+  Batch 390  loss_detr: 5.62
+  Batch 420  loss_detr: 2.99
+  Batch 450  loss_detr: 6.87
+  Car 3D AP (R40, E/M/H)  33.0868 / 24.5771 / 22.1086
+  Car BEV AP (R40, E/M/H) 43.7491 / 32.1138 / 28.5219
+
+Epoch 159/250
+  Batch 000  loss_detr: 8.25
+  Batch 030  loss_detr: 10.94
+  Batch 060  loss_detr: 6.85
+  Batch 090  loss_detr: 4.35
+  Batch 120  loss_detr: 8.40
+  Batch 150  loss_detr: 8.09
+  Batch 180  loss_detr: 5.94
+  Batch 210  loss_detr: 9.07
+  Batch 240  loss_detr: 11.98
+  Batch 270  loss_detr: 3.05
+  Batch 300  loss_detr: 5.00
+  Batch 330  loss_detr: 8.36
+  Batch 360  loss_detr: 5.95
+  Batch 390  loss_detr: 10.16
+  Batch 420  loss_detr: 7.46
+  Batch 450  loss_detr: 9.97
+  Car 3D AP (R40, E/M/H)  33.0907 / 24.8548 / 22.4631
+  Car BEV AP (R40, E/M/H) 43.6674 / 32.4052 / 28.7535
+
+Epoch 160/250
+  Batch 000  loss_detr: 5.49
+  Batch 030  loss_detr: 5.69
+  Batch 060  loss_detr: 6.26
+  Batch 090  loss_detr: 3.50
+  Batch 120  loss_detr: 4.41
+  Batch 150  loss_detr: 6.94
+  Batch 180  loss_detr: 5.12
+  Batch 210  loss_detr: 6.59
+  Batch 240  loss_detr: 7.02
+  Batch 270  loss_detr: 7.71
+  Batch 300  loss_detr: 6.23
+  Batch 330  loss_detr: 7.21
+  Batch 360  loss_detr: 6.44
+  Batch 390  loss_detr: 7.98
+  Batch 420  loss_detr: 6.64
+  Batch 450  loss_detr: 6.81
+  Car 3D AP (R40, E/M/H)  33.0909 / 24.3993 / 21.2875
+  Car BEV AP (R40, E/M/H) 43.2818 / 31.9766 / 28.5424
+
+Epoch 161/250
+  Batch 000  loss_detr: 3.10
+  Batch 030  loss_detr: 7.19
+  Batch 060  loss_detr: 6.40
+  Batch 090  loss_detr: 4.56
+  Batch 120  loss_detr: 5.95
+  Batch 150  loss_detr: 5.75
+  Batch 180  loss_detr: 7.95
+  Batch 210  loss_detr: 8.65
+  Batch 240  loss_detr: 9.14
+  Batch 270  loss_detr: 2.22
+  Batch 300  loss_detr: 5.69
+  Batch 330  loss_detr: 11.26
+  Batch 360  loss_detr: 8.65
+  Batch 390  loss_detr: 4.60
+  Batch 420  loss_detr: 7.54
+  Batch 450  loss_detr: 10.34
+  Car 3D AP (R40, E/M/H)  33.6611 / 25.0942 / 22.6333
+  Car BEV AP (R40, E/M/H) 44.3788 / 32.6758 / 29.0734
+
+Epoch 162/250
+  Batch 000  loss_detr: 5.87
+  Batch 030  loss_detr: 5.44
+  Batch 060  loss_detr: 8.25
+  Batch 090  loss_detr: 8.40
+  Batch 120  loss_detr: 8.96
+  Batch 150  loss_detr: 5.32
+  Batch 180  loss_detr: 4.66
+  Batch 210  loss_detr: 9.44
+  Batch 240  loss_detr: 2.75
+  Batch 270  loss_detr: 2.95
+  Batch 300  loss_detr: 5.96
+  Batch 330  loss_detr: 10.52
+  Batch 360  loss_detr: 6.49
+  Batch 390  loss_detr: 6.67
+  Batch 420  loss_detr: 8.02
+  Batch 450  loss_detr: 7.86
+  Car 3D AP (R40, E/M/H)  32.6726 / 24.5845 / 22.2210
+  Car BEV AP (R40, E/M/H) 42.6456 / 32.3054 / 28.6822
+
+Epoch 163/250
+  Batch 000  loss_detr: 5.82
+  Batch 030  loss_detr: 9.18
+  Batch 060  loss_detr: 7.76
+  Batch 090  loss_detr: 5.30
+  Batch 120  loss_detr: 6.15
+  Batch 150  loss_detr: 8.68
+  Batch 180  loss_detr: 13.41
+  Batch 210  loss_detr: 5.01
+  Batch 240  loss_detr: 8.08
+  Batch 270  loss_detr: 3.13
+  Batch 300  loss_detr: 11.23
+  Batch 330  loss_detr: 10.54
+  Batch 360  loss_detr: 2.80
+  Batch 390  loss_detr: 9.08
+  Batch 420  loss_detr: 7.41
+  Batch 450  loss_detr: 10.89
+  Car 3D AP (R40, E/M/H)  33.1699 / 24.8677 / 22.5598
+  Car BEV AP (R40, E/M/H) 44.4763 / 32.9434 / 29.1116
+
+Epoch 164/250
+  Batch 000  loss_detr: 4.72
+  Batch 030  loss_detr: 7.23
+  Batch 060  loss_detr: 8.05
+  Batch 090  loss_detr: 8.96
+  Batch 120  loss_detr: 9.40
+  Batch 150  loss_detr: 4.73
+  Batch 180  loss_detr: 6.12
+  Batch 210  loss_detr: 9.36
+  Batch 240  loss_detr: 7.13
+  Batch 270  loss_detr: 2.78
+  Batch 300  loss_detr: 7.96
+  Batch 330  loss_detr: 8.32
+  Batch 360  loss_detr: 8.65
+  Batch 390  loss_detr: 6.45
+  Batch 420  loss_detr: 2.64
+  Batch 450  loss_detr: 10.47
+  Car 3D AP (R40, E/M/H)  33.5232 / 25.1574 / 22.6676
+  Car BEV AP (R40, E/M/H) 44.7122 / 32.9560 / 29.1405
+
+Epoch 165/250
+  Batch 000  loss_detr: 9.65
+  Batch 030  loss_detr: 8.49
+  Batch 060  loss_detr: 7.17
+  Batch 090  loss_detr: 9.16
+  Batch 120  loss_detr: 5.07
+  Batch 150  loss_detr: 4.31
+  Batch 180  loss_detr: 3.64
+  Batch 210  loss_detr: 6.24
+  Batch 240  loss_detr: 4.83
+  Batch 270  loss_detr: 6.05
+  Batch 300  loss_detr: 4.23
+  Batch 330  loss_detr: 10.03
+  Batch 360  loss_detr: 5.98
+  Batch 390  loss_detr: 5.12
+  Batch 420  loss_detr: 4.27
+  Batch 450  loss_detr: 2.74
+  Car 3D AP (R40, E/M/H)  31.4326 / 23.9012 / 20.8208
+  Car BEV AP (R40, E/M/H) 43.2754 / 32.2118 / 28.5516
+
+Epoch 166/250
+  Batch 000  loss_detr: 6.22
+  Batch 030  loss_detr: 8.11
+  Batch 060  loss_detr: 3.79
+  Batch 090  loss_detr: 4.73
+  Batch 120  loss_detr: 6.12
+  Batch 150  loss_detr: 9.39
+  Batch 180  loss_detr: 4.67
+  Batch 210  loss_detr: 3.81
+  Batch 240  loss_detr: 3.11
+  Batch 270  loss_detr: 7.94
+  Batch 300  loss_detr: 8.09
+  Batch 330  loss_detr: 5.34
+  Batch 360  loss_detr: 6.84
+  Batch 390  loss_detr: 8.26
+  Batch 420  loss_detr: 3.63
+  Batch 450  loss_detr: 7.74
+  Car 3D AP (R40, E/M/H)  32.7194 / 24.6252 / 21.4018
+  Car BEV AP (R40, E/M/H) 42.6239 / 32.4294 / 28.7837
+
+Epoch 167/250
+  Batch 000  loss_detr: 12.55
+  Batch 030  loss_detr: 10.33
+  Batch 060  loss_detr: 8.06
+  Batch 090  loss_detr: 5.79
+  Batch 120  loss_detr: 3.28
+  Batch 150  loss_detr: 6.93
+  Batch 180  loss_detr: 4.48
+  Batch 210  loss_detr: 8.73
+  Batch 240  loss_detr: 1.72
+  Batch 270  loss_detr: 6.27
+  Batch 300  loss_detr: 4.09
+  Batch 330  loss_detr: 8.90
+  Batch 360  loss_detr: 9.99
+  Batch 390  loss_detr: 6.14
+  Batch 420  loss_detr: 9.01
+  Batch 450  loss_detr: 5.08
+  Car 3D AP (R40, E/M/H)  32.2985 / 24.4436 / 21.2683
+  Car BEV AP (R40, E/M/H) 42.7441 / 32.2140 / 28.5997
+
+Epoch 168/250
+  Batch 000  loss_detr: 7.91
+  Batch 030  loss_detr: 6.69
+  Batch 060  loss_detr: 6.63
+  Batch 090  loss_detr: 6.30
+  Batch 120  loss_detr: 4.63
+  Batch 150  loss_detr: 6.92
+  Batch 180  loss_detr: 4.56
+  Batch 210  loss_detr: 7.98
+  Batch 240  loss_detr: 8.88
+  Batch 270  loss_detr: 4.15
+  Batch 300  loss_detr: 6.46
+  Batch 330  loss_detr: 3.42
+  Batch 360  loss_detr: 6.49
+  Batch 390  loss_detr: 4.95
+  Batch 420  loss_detr: 6.33
+  Batch 450  loss_detr: 5.32
+  Car 3D AP (R40, E/M/H)  33.1994 / 24.8293 / 22.6392
+  Car BEV AP (R40, E/M/H) 42.5239 / 32.3371 / 28.8479
+
+Epoch 169/250
+  Batch 000  loss_detr: 7.21
+  Batch 030  loss_detr: 7.21
+  Batch 060  loss_detr: 9.13
+  Batch 090  loss_detr: 7.37
+  Batch 120  loss_detr: 5.13
+  Batch 150  loss_detr: 8.80
+  Batch 180  loss_detr: 10.53
+  Batch 210  loss_detr: 8.69
+  Batch 240  loss_detr: 4.15
+  Batch 270  loss_detr: 1.01
+  Batch 300  loss_detr: 5.65
+  Batch 330  loss_detr: 4.29
+  Batch 360  loss_detr: 7.06
+  Batch 390  loss_detr: 6.86
+  Batch 420  loss_detr: 5.01
+  Batch 450  loss_detr: 6.13
+  Car 3D AP (R40, E/M/H)  32.6702 / 24.4705 / 21.3085
+  Car BEV AP (R40, E/M/H) 42.9466 / 32.3795 / 28.7347
+
+Epoch 170/250
+  Batch 000  loss_detr: 6.99
+  Batch 030  loss_detr: 4.37
+  Batch 060  loss_detr: 3.81
+  Batch 090  loss_detr: 7.12
+  Batch 120  loss_detr: 5.01
+  Batch 150  loss_detr: 12.67
+  Batch 180  loss_detr: 5.79
+  Batch 210  loss_detr: 5.34
+  Batch 240  loss_detr: 6.53
+  Batch 270  loss_detr: 4.72
+  Batch 300  loss_detr: 4.56
+  Batch 330  loss_detr: 11.32
+  Batch 360  loss_detr: 7.45
+  Batch 390  loss_detr: 12.45
+  Batch 420  loss_detr: 5.18
+  Batch 450  loss_detr: 0.57
+  Car 3D AP (R40, E/M/H)  33.0737 / 24.6903 / 22.3547
+  Car BEV AP (R40, E/M/H) 43.5669 / 32.3071 / 28.6329
+
+Epoch 171/250
+  Batch 000  loss_detr: 6.70
+  Batch 030  loss_detr: 8.35
+  Batch 060  loss_detr: 4.68
+  Batch 090  loss_detr: 8.45
+  Batch 120  loss_detr: 4.30
+  Batch 150  loss_detr: 6.98
+  Batch 180  loss_detr: 6.84
+  Batch 210  loss_detr: 9.67
+  Batch 240  loss_detr: 2.26
+  Batch 270  loss_detr: 6.59
+  Batch 300  loss_detr: 3.24
+  Batch 330  loss_detr: 8.85
+  Batch 360  loss_detr: 5.61
+  Batch 390  loss_detr: 7.13
+  Batch 420  loss_detr: 9.60
+  Batch 450  loss_detr: 11.62
+  Car 3D AP (R40, E/M/H)  33.3248 / 24.8521 / 22.5834
+  Car BEV AP (R40, E/M/H) 43.7880 / 32.6067 / 28.9853
+
+Epoch 172/250
+  Batch 000  loss_detr: 12.67
+  Batch 030  loss_detr: 6.98
+  Batch 060  loss_detr: 6.75
+  Batch 090  loss_detr: 4.99
+  Batch 120  loss_detr: 6.93
+  Batch 150  loss_detr: 3.98
+  Batch 180  loss_detr: 5.80
+  Batch 210  loss_detr: 5.58
+  Batch 240  loss_detr: 7.27
+  Batch 270  loss_detr: 2.08
+  Batch 300  loss_detr: 8.91
+  Batch 330  loss_detr: 7.26
+  Batch 360  loss_detr: 4.06
+  Batch 390  loss_detr: 7.27
+  Batch 420  loss_detr: 1.15
+  Batch 450  loss_detr: 7.34
+  Car 3D AP (R40, E/M/H)  33.3913 / 24.9374 / 22.6698
+  Car BEV AP (R40, E/M/H) 43.1581 / 32.6107 / 29.0198
+
+Epoch 173/250
+  Batch 000  loss_detr: 6.29
+  Batch 030  loss_detr: 5.38
+  Batch 060  loss_detr: 4.63
+  Batch 090  loss_detr: 8.48
+  Batch 120  loss_detr: 4.39
+  Batch 150  loss_detr: 6.75
+  Batch 180  loss_detr: 5.06
+  Batch 210  loss_detr: 7.80
+  Batch 240  loss_detr: 7.99
+  Batch 270  loss_detr: 8.85
+  Batch 300  loss_detr: 7.69
+  Batch 330  loss_detr: 7.51
+  Batch 360  loss_detr: 4.55
+  Batch 390  loss_detr: 9.04
+  Batch 420  loss_detr: 4.63
+  Batch 450  loss_detr: 5.87
+  Car 3D AP (R40, E/M/H)  33.1973 / 24.7033 / 21.4641
+  Car BEV AP (R40, E/M/H) 43.9729 / 32.5288 / 28.7589
+
+Epoch 174/250
+  Batch 000  loss_detr: 7.13
+  Batch 030  loss_detr: 8.39
+  Batch 060  loss_detr: 6.35
+  Batch 090  loss_detr: 6.77
+  Batch 120  loss_detr: 8.24
+  Batch 150  loss_detr: 5.41
+  Batch 180  loss_detr: 8.25
+  Batch 210  loss_detr: 5.63
+  Batch 240  loss_detr: 11.62
+  Batch 270  loss_detr: 5.06
+  Batch 300  loss_detr: 5.25
+  Batch 330  loss_detr: 6.45
+  Batch 360  loss_detr: 6.79
+  Batch 390  loss_detr: 3.66
+  Batch 420  loss_detr: 8.96
+  Batch 450  loss_detr: 2.22
+  Car 3D AP (R40, E/M/H)  33.4416 / 24.8671 / 22.5780
+  Car BEV AP (R40, E/M/H) 43.8968 / 32.4861 / 28.8863
+
+Epoch 175/250
+  Batch 000  loss_detr: 7.28
+  Batch 030  loss_detr: 8.43
+  Batch 060  loss_detr: 7.27
+  Batch 090  loss_detr: 7.98
+  Batch 120  loss_detr: 6.13
+  Batch 150  loss_detr: 5.40
+  Batch 180  loss_detr: 7.50
+  Batch 210  loss_detr: 8.95
+  Batch 240  loss_detr: 8.89
+  Batch 270  loss_detr: 2.88
+  Batch 300  loss_detr: 5.21
+  Batch 330  loss_detr: 10.60
+  Batch 360  loss_detr: 5.22
+  Batch 390  loss_detr: 7.05
+  Batch 420  loss_detr: 7.39
+  Batch 450  loss_detr: 4.55
+  Car 3D AP (R40, E/M/H)  34.3497 / 26.2087 / 23.0031
+  Car BEV AP (R40, E/M/H) 44.5048 / 32.7730 / 29.0718
+
+Epoch 176/250
+  Batch 000  loss_detr: 10.71
+  Batch 030  loss_detr: 10.99
+  Batch 060  loss_detr: 5.69
+  Batch 090  loss_detr: 5.97
+  Batch 120  loss_detr: 5.89
+  Batch 150  loss_detr: 8.98
+  Batch 180  loss_detr: 9.54
+  Batch 210  loss_detr: 2.19
+  Batch 240  loss_detr: 5.03
+  Batch 270  loss_detr: 5.95
+  Batch 300  loss_detr: 5.25
+  Batch 330  loss_detr: 5.80
+  Batch 360  loss_detr: 2.42
+  Batch 390  loss_detr: 7.80
+  Batch 420  loss_detr: 6.41
+  Batch 450  loss_detr: 9.86
+  Car 3D AP (R40, E/M/H)  32.9713 / 24.6756 / 22.3552
+  Car BEV AP (R40, E/M/H) 44.2142 / 32.6451 / 28.7957
+
+Epoch 177/250
+  Batch 000  loss_detr: 8.34
+  Batch 030  loss_detr: 7.94
+  Batch 060  loss_detr: 6.35
+  Batch 090  loss_detr: 6.46
+  Batch 120  loss_detr: 10.39
+  Batch 150  loss_detr: 7.72
+  Batch 180  loss_detr: 7.22
+  Batch 210  loss_detr: 6.98
+  Batch 240  loss_detr: 10.19
+  Batch 270  loss_detr: 7.41
+  Batch 300  loss_detr: 7.33
+  Batch 330  loss_detr: 9.25
+  Batch 360  loss_detr: 8.02
+  Batch 390  loss_detr: 7.48
+  Batch 420  loss_detr: 7.13
+  Batch 450  loss_detr: 6.35
+  Car 3D AP (R40, E/M/H)  32.5778 / 24.4714 / 22.2117
+  Car BEV AP (R40, E/M/H) 43.3836 / 32.2783 / 28.6773
+
+Epoch 178/250
+  Batch 000  loss_detr: 10.92
+  Batch 030  loss_detr: 6.49
+  Batch 060  loss_detr: 8.09
+  Batch 090  loss_detr: 8.74
+  Batch 120  loss_detr: 4.12
+  Batch 150  loss_detr: 5.79
+  Batch 180  loss_detr: 5.60
+  Batch 210  loss_detr: 5.57
+  Batch 240  loss_detr: 5.74
+  Batch 270  loss_detr: 5.89
+  Batch 300  loss_detr: 7.25
+  Batch 330  loss_detr: 3.04
+  Batch 360  loss_detr: 5.15
+  Batch 390  loss_detr: 9.49
+  Batch 420  loss_detr: 3.27
+  Batch 450  loss_detr: 6.40
+  Car 3D AP (R40, E/M/H)  32.8545 / 24.5751 / 22.2072
+  Car BEV AP (R40, E/M/H) 42.2207 / 31.0314 / 28.3751
+
+Epoch 179/250
+  Batch 000  loss_detr: 9.24
+  Batch 030  loss_detr: 3.29
+  Batch 060  loss_detr: 5.51
+  Batch 090  loss_detr: 6.02
+  Batch 120  loss_detr: 5.02
+  Batch 150  loss_detr: 10.29
+  Batch 180  loss_detr: 3.51
+  Batch 210  loss_detr: 10.34
+  Batch 240  loss_detr: 9.79
+  Batch 270  loss_detr: 4.00
+  Batch 300  loss_detr: 8.89
+  Batch 330  loss_detr: 5.38
+  Batch 360  loss_detr: 8.30
+  Batch 390  loss_detr: 10.05
+  Batch 420  loss_detr: 8.11
+  Batch 450  loss_detr: 8.52
+  Car 3D AP (R40, E/M/H)  32.8036 / 24.7073 / 22.3512
+  Car BEV AP (R40, E/M/H) 42.9404 / 32.5112 / 28.8338
+
+Epoch 180/250
+  Batch 000  loss_detr: 8.85
+  Batch 030  loss_detr: 6.98
+  Batch 060  loss_detr: 3.87
+  Batch 090  loss_detr: 7.71
+  Batch 120  loss_detr: 9.65
+  Batch 150  loss_detr: 5.01
+  Batch 180  loss_detr: 10.36
+  Batch 210  loss_detr: 5.48
+  Batch 240  loss_detr: 8.69
+  Batch 270  loss_detr: 3.74
+  Batch 300  loss_detr: 2.40
+  Batch 330  loss_detr: 4.65
+  Batch 360  loss_detr: 4.67
+  Batch 390  loss_detr: 6.04
+  Batch 420  loss_detr: 6.46
+  Batch 450  loss_detr: 9.70
+  Car 3D AP (R40, E/M/H)  32.0884 / 24.2551 / 22.1909
+  Car BEV AP (R40, E/M/H) 42.3054 / 32.1920 / 28.5734
+
+Epoch 181/250
+  Batch 000  loss_detr: 5.94
+  Batch 030  loss_detr: 8.74
+  Batch 060  loss_detr: 10.92
+  Batch 090  loss_detr: 9.48
+  Batch 120  loss_detr: 9.85
+  Batch 150  loss_detr: 8.48
+  Batch 180  loss_detr: 3.66
+  Batch 210  loss_detr: 7.45
+  Batch 240  loss_detr: 6.13
+  Batch 270  loss_detr: 5.33
+  Batch 300  loss_detr: 8.33
+  Batch 330  loss_detr: 5.19
+  Batch 360  loss_detr: 5.38
+  Batch 390  loss_detr: 10.60
+  Batch 420  loss_detr: 4.91
+  Batch 450  loss_detr: 5.46
+  Car 3D AP (R40, E/M/H)  32.9810 / 24.6809 / 22.3687
+  Car BEV AP (R40, E/M/H) 42.7924 / 32.3550 / 28.7415
+
+Epoch 182/250
+  Batch 000  loss_detr: 6.77
+  Batch 030  loss_detr: 10.07
+  Batch 060  loss_detr: 7.96
+  Batch 090  loss_detr: 3.67
+  Batch 120  loss_detr: 5.08
+  Batch 150  loss_detr: 8.81
+  Batch 180  loss_detr: 9.29
+  Batch 210  loss_detr: 8.65
+  Batch 240  loss_detr: 5.48
+  Batch 270  loss_detr: 10.05
+  Batch 300  loss_detr: 6.94
+  Batch 330  loss_detr: 8.00
+  Batch 360  loss_detr: 3.74
+  Batch 390  loss_detr: 3.88
+  Batch 420  loss_detr: 3.37
+  Batch 450  loss_detr: 3.20
+  Car 3D AP (R40, E/M/H)  32.6136 / 24.4604 / 22.1650
+  Car BEV AP (R40, E/M/H) 42.7111 / 32.5454 / 28.8721
+
+Epoch 183/250
+  Batch 000  loss_detr: 4.55
+  Batch 030  loss_detr: 7.33
+  Batch 060  loss_detr: 6.97
+  Batch 090  loss_detr: 9.67
+  Batch 120  loss_detr: 7.76
+  Batch 150  loss_detr: 4.61
+  Batch 180  loss_detr: 8.93
+  Batch 210  loss_detr: 6.24
+  Batch 240  loss_detr: 4.93
+  Batch 270  loss_detr: 8.59
+  Batch 300  loss_detr: 4.13
+  Batch 330  loss_detr: 4.95
+  Batch 360  loss_detr: 7.71
+  Batch 390  loss_detr: 6.02
+  Batch 420  loss_detr: 8.47
+  Batch 450  loss_detr: 9.78
+  Car 3D AP (R40, E/M/H)  32.1044 / 24.3319 / 21.2419
+  Car BEV AP (R40, E/M/H) 43.0891 / 32.3206 / 28.7110
+
+Epoch 184/250
+  Batch 000  loss_detr: 6.86
+  Batch 030  loss_detr: 10.63
+  Batch 060  loss_detr: 9.92
+  Batch 090  loss_detr: 3.90
+  Batch 120  loss_detr: 8.47
+  Batch 150  loss_detr: 9.28
+  Batch 180  loss_detr: 6.23
+  Batch 210  loss_detr: 7.85
+  Batch 240  loss_detr: 6.36
+  Batch 270  loss_detr: 8.69
+  Batch 300  loss_detr: 7.24
+  Batch 330  loss_detr: 3.68
+  Batch 360  loss_detr: 7.60
+  Batch 390  loss_detr: 9.56
+  Batch 420  loss_detr: 8.47
+  Batch 450  loss_detr: 7.25
+  Car 3D AP (R40, E/M/H)  32.7964 / 24.3546 / 21.1232
+  Car BEV AP (R40, E/M/H) 43.5281 / 32.3123 / 28.5989
+
+Epoch 185/250
+  Batch 000  loss_detr: 6.19
+  Batch 030  loss_detr: 5.14
+  Batch 060  loss_detr: 4.34
+  Batch 090  loss_detr: 6.07
+  Batch 120  loss_detr: 6.61
+  Batch 150  loss_detr: 6.96
+  Batch 180  loss_detr: 11.09
+  Batch 210  loss_detr: 4.59
+  Batch 240  loss_detr: 2.96
+  Batch 270  loss_detr: 1.77
+  Batch 300  loss_detr: 6.86
+  Batch 330  loss_detr: 9.23
+  Batch 360  loss_detr: 4.97
+  Batch 390  loss_detr: 8.25
+  Batch 420  loss_detr: 5.53
+  Batch 450  loss_detr: 3.55
+  Car 3D AP (R40, E/M/H)  32.6121 / 24.7006 / 22.4913
+  Car BEV AP (R40, E/M/H) 42.3949 / 32.3433 / 28.7340
+
+Epoch 186/250
+  Batch 000  loss_detr: 8.64
+  Batch 030  loss_detr: 7.42
+  Batch 060  loss_detr: 7.45
+  Batch 090  loss_detr: 8.82
+  Batch 120  loss_detr: 8.34
+  Batch 150  loss_detr: 5.27
+  Batch 180  loss_detr: 3.85
+  Batch 210  loss_detr: 5.09
+  Batch 240  loss_detr: 4.45
+  Batch 270  loss_detr: 1.29
+  Batch 300  loss_detr: 6.20
+  Batch 330  loss_detr: 10.19
+  Batch 360  loss_detr: 4.63
+  Batch 390  loss_detr: 7.91
+  Batch 420  loss_detr: 6.90
+  Batch 450  loss_detr: 7.57
+  Car 3D AP (R40, E/M/H)  33.6650 / 25.0555 / 22.5455
+  Car BEV AP (R40, E/M/H) 43.8437 / 32.6267 / 28.8436
+
+Epoch 187/250
+  Batch 000  loss_detr: 10.21
+  Batch 030  loss_detr: 6.66
+  Batch 060  loss_detr: 4.57
+  Batch 090  loss_detr: 6.59
+  Batch 120  loss_detr: 3.03
+  Batch 150  loss_detr: 5.03
+  Batch 180  loss_detr: 5.69
+  Batch 210  loss_detr: 3.20
+  Batch 240  loss_detr: 3.61
+  Batch 270  loss_detr: 9.27
+  Batch 300  loss_detr: 6.14
+  Batch 330  loss_detr: 6.08
+  Batch 360  loss_detr: 8.11
+  Batch 390  loss_detr: 5.80
+  Batch 420  loss_detr: 5.95
+  Batch 450  loss_detr: 6.86
+  Car 3D AP (R40, E/M/H)  33.2200 / 24.7912 / 22.2953
+  Car BEV AP (R40, E/M/H) 42.4069 / 32.2637 / 28.5863
+
+Epoch 188/250
+  Batch 000  loss_detr: 5.28
+  Batch 030  loss_detr: 7.79
+  Batch 060  loss_detr: 6.43
+  Batch 090  loss_detr: 2.67
+  Batch 120  loss_detr: 1.14
+  Batch 150  loss_detr: 6.62
+  Batch 180  loss_detr: 7.50
+  Batch 210  loss_detr: 6.21
+  Batch 240  loss_detr: 10.45
+  Batch 270  loss_detr: 2.60
+  Batch 300  loss_detr: 5.65
+  Batch 330  loss_detr: 9.18
+  Batch 360  loss_detr: 3.92
+  Batch 390  loss_detr: 7.35
+  Batch 420  loss_detr: 6.15
+  Batch 450  loss_detr: 2.45
+  Car 3D AP (R40, E/M/H)  32.8403 / 24.8116 / 22.4348
+  Car BEV AP (R40, E/M/H) 43.9926 / 32.6648 / 28.9030
+
+Epoch 189/250
+  Batch 000  loss_detr: 13.08
+  Batch 030  loss_detr: 6.96
+  Batch 060  loss_detr: 5.98
+  Batch 090  loss_detr: 5.19
+  Batch 120  loss_detr: 4.20
+  Batch 150  loss_detr: 3.30
+  Batch 180  loss_detr: 2.92
+  Batch 210  loss_detr: 3.79
+  Batch 240  loss_detr: 2.91
+  Batch 270  loss_detr: 8.09
+  Batch 300  loss_detr: 9.41
+  Batch 330  loss_detr: 7.12
+  Batch 360  loss_detr: 5.42
+  Batch 390  loss_detr: 5.71
+  Batch 420  loss_detr: 6.26
+  Batch 450  loss_detr: 4.90
+  Car 3D AP (R40, E/M/H)  32.4851 / 24.4205 / 22.1683
+  Car BEV AP (R40, E/M/H) 42.5614 / 32.2789 / 28.7950
+
+Epoch 190/250
+  Batch 000  loss_detr: 6.13
+  Batch 030  loss_detr: 6.62
+  Batch 060  loss_detr: 5.71
+  Batch 090  loss_detr: 7.98
+  Batch 120  loss_detr: 9.97
+  Batch 150  loss_detr: 4.21
+  Batch 180  loss_detr: 6.12
+  Batch 210  loss_detr: 5.72
+  Batch 240  loss_detr: 7.54
+  Batch 270  loss_detr: 3.20
+  Batch 300  loss_detr: 9.78
+  Batch 330  loss_detr: 4.43
+  Batch 360  loss_detr: 3.48
+  Batch 390  loss_detr: 7.80
+  Batch 420  loss_detr: 1.82
+  Batch 450  loss_detr: 8.81
+  Car 3D AP (R40, E/M/H)  32.9073 / 24.8717 / 22.6376
+  Car BEV AP (R40, E/M/H) 43.9293 / 32.5594 / 28.9293
+
+Epoch 191/250
+  Batch 000  loss_detr: 8.35
+  Batch 030  loss_detr: 5.84
+  Batch 060  loss_detr: 4.38
+  Batch 090  loss_detr: 4.09
+  Batch 120  loss_detr: 9.35
+  Batch 150  loss_detr: 5.47
+  Batch 180  loss_detr: 7.87
+  Batch 210  loss_detr: 3.49
+  Batch 240  loss_detr: 4.60
+  Batch 270  loss_detr: 12.37
+  Batch 300  loss_detr: 8.34
+  Batch 330  loss_detr: 10.53
+  Batch 360  loss_detr: 7.83
+  Batch 390  loss_detr: 7.31
+  Batch 420  loss_detr: 4.54
+  Batch 450  loss_detr: 6.33
+  Car 3D AP (R40, E/M/H)  32.6031 / 24.3054 / 21.1138
+  Car BEV AP (R40, E/M/H) 42.4699 / 31.9984 / 28.3707
+
+Epoch 192/250
+  Batch 000  loss_detr: 7.80
+  Batch 030  loss_detr: 7.06
+  Batch 060  loss_detr: 7.72
+  Batch 090  loss_detr: 5.11
+  Batch 120  loss_detr: 3.66
+  Batch 150  loss_detr: 3.88
+  Batch 180  loss_detr: 4.54
+  Batch 210  loss_detr: 7.45
+  Batch 240  loss_detr: 6.26
+  Batch 270  loss_detr: 6.12
+  Batch 300  loss_detr: 4.51
+  Batch 330  loss_detr: 0.88
+  Batch 360  loss_detr: 6.86
+  Batch 390  loss_detr: 8.76
+  Batch 420  loss_detr: 4.89
+  Batch 450  loss_detr: 8.11
+  Car 3D AP (R40, E/M/H)  31.2582 / 24.2921 / 21.1761
+  Car BEV AP (R40, E/M/H) 41.9471 / 31.7661 / 28.3046
+
+Epoch 193/250
+  Batch 000  loss_detr: 8.21
+  Batch 030  loss_detr: 5.54
+  Batch 060  loss_detr: 12.31
+  Batch 090  loss_detr: 4.34
+  Batch 120  loss_detr: 12.80
+  Batch 150  loss_detr: 4.81
+  Batch 180  loss_detr: 4.58
+  Batch 210  loss_detr: 9.52
+  Batch 240  loss_detr: 7.16
+  Batch 270  loss_detr: 1.92
+  Batch 300  loss_detr: 8.78
+  Batch 330  loss_detr: 8.87
+  Batch 360  loss_detr: 6.98
+  Batch 390  loss_detr: 5.21
+  Batch 420  loss_detr: 8.78
+  Batch 450  loss_detr: 7.07
+  Car 3D AP (R40, E/M/H)  32.9002 / 24.8036 / 22.4897
+  Car BEV AP (R40, E/M/H) 43.0414 / 32.6931 / 29.0885
+
+Epoch 194/250
+  Batch 000  loss_detr: 10.09
+  Batch 030  loss_detr: 9.69
+  Batch 060  loss_detr: 4.15
+  Batch 090  loss_detr: 4.61
+  Batch 120  loss_detr: 4.47
+  Batch 150  loss_detr: 7.93
+  Batch 180  loss_detr: 4.65
+  Batch 210  loss_detr: 6.19
+  Batch 240  loss_detr: 9.74
+  Batch 270  loss_detr: 12.00
+  Batch 300  loss_detr: 8.70
+  Batch 330  loss_detr: 10.37
+  Batch 360  loss_detr: 2.65
+  Batch 390  loss_detr: 4.09
+  Batch 420  loss_detr: 8.45
+  Batch 450  loss_detr: 3.85
+  Car 3D AP (R40, E/M/H)  32.0795 / 24.4794 / 22.2077
+  Car BEV AP (R40, E/M/H) 42.2536 / 30.9583 / 28.3418
+
+Epoch 195/250
+  Batch 000  loss_detr: 10.36
+  Batch 030  loss_detr: 5.64
+  Batch 060  loss_detr: 5.84
+  Batch 090  loss_detr: 6.41
+  Batch 120  loss_detr: 3.51
+  Batch 150  loss_detr: 3.42
+  Batch 180  loss_detr: 5.44
+  Batch 210  loss_detr: 8.15
+  Batch 240  loss_detr: 6.55
+  Batch 270  loss_detr: 8.20
+  Batch 300  loss_detr: 6.95
+  Batch 330  loss_detr: 9.65
+  Batch 360  loss_detr: 6.90
+  Batch 390  loss_detr: 10.53
+  Batch 420  loss_detr: 3.98
+  Batch 450  loss_detr: 8.41
+  Car 3D AP (R40, E/M/H)  32.8158 / 24.6750 / 22.4193
+  Car BEV AP (R40, E/M/H) 42.8025 / 32.5089 / 28.8080
+
+Epoch 196/250
+  Batch 000  loss_detr: 10.82
+  Batch 030  loss_detr: 9.09
+  Batch 060  loss_detr: 9.40
+  Batch 090  loss_detr: 3.30
+  Batch 120  loss_detr: 6.01
+  Batch 150  loss_detr: 8.62
+  Batch 180  loss_detr: 1.49
+  Batch 210  loss_detr: 7.10
+  Batch 240  loss_detr: 10.10
+  Batch 270  loss_detr: 2.45
+  Batch 300  loss_detr: 4.37
+  Batch 330  loss_detr: 7.07
+  Batch 360  loss_detr: 7.80
+  Batch 390  loss_detr: 7.11
+  Batch 420  loss_detr: 6.09
+  Batch 450  loss_detr: 6.98
+  Car 3D AP (R40, E/M/H)  33.5069 / 24.9041 / 22.5220
+  Car BEV AP (R40, E/M/H) 43.2864 / 32.5324 / 28.8933
+
+Epoch 197/250
+  Batch 000  loss_detr: 6.72
+  Batch 030  loss_detr: 7.83
+  Batch 060  loss_detr: 4.39
+  Batch 090  loss_detr: 5.57
+  Batch 120  loss_detr: 8.18
+  Batch 150  loss_detr: 3.00
+  Batch 180  loss_detr: 6.66
+  Batch 210  loss_detr: 10.94
+  Batch 240  loss_detr: 6.53
+  Batch 270  loss_detr: 7.09
+  Batch 300  loss_detr: 5.49
+  Batch 330  loss_detr: 6.07
+  Batch 360  loss_detr: 6.23
+  Batch 390  loss_detr: 5.32
+  Batch 420  loss_detr: 2.32
+  Batch 450  loss_detr: 5.92
+  Car 3D AP (R40, E/M/H)  34.2304 / 25.2918 / 22.8305
+  Car BEV AP (R40, E/M/H) 44.3290 / 32.8145 / 29.0927
+
+Epoch 198/250
+  Batch 000  loss_detr: 5.78
+  Batch 030  loss_detr: 4.08
+  Batch 060  loss_detr: 4.93
+  Batch 090  loss_detr: 5.97
+  Batch 120  loss_detr: 4.98
+  Batch 150  loss_detr: 5.51
+  Batch 180  loss_detr: 7.03
+  Batch 210  loss_detr: 6.75
+  Batch 240  loss_detr: 9.29
+  Batch 270  loss_detr: 0.83
+  Batch 300  loss_detr: 9.79
+  Batch 330  loss_detr: 8.57
+  Batch 360  loss_detr: 5.34
+  Batch 390  loss_detr: 6.58
+  Batch 420  loss_detr: 6.53
+  Batch 450  loss_detr: 4.99
+  Car 3D AP (R40, E/M/H)  33.3348 / 24.9548 / 22.4385
+  Car BEV AP (R40, E/M/H) 43.3864 / 32.4720 / 28.8872
+
+Epoch 199/250
+  Batch 000  loss_detr: 11.30
+  Batch 030  loss_detr: 6.35
+  Batch 060  loss_detr: 11.76
+  Batch 090  loss_detr: 3.25
+  Batch 120  loss_detr: 4.87
+  Batch 150  loss_detr: 5.88
+  Batch 180  loss_detr: 7.12
+  Batch 210  loss_detr: 4.08
+  Batch 240  loss_detr: 6.60
+  Batch 270  loss_detr: 2.24
+  Batch 300  loss_detr: 6.55
+  Batch 330  loss_detr: 9.75
+  Batch 360  loss_detr: 9.69
+  Batch 390  loss_detr: 8.93
+  Batch 420  loss_detr: 7.59
+  Batch 450  loss_detr: 5.79
+  Car 3D AP (R40, E/M/H)  33.6247 / 25.0812 / 22.6146
+  Car BEV AP (R40, E/M/H) 42.6042 / 32.3614 / 28.7816
+
+Epoch 200/250
+  Batch 000  loss_detr: 6.50
+  Batch 030  loss_detr: 10.15
+  Batch 060  loss_detr: 7.69
+  Batch 090  loss_detr: 1.54
+  Batch 120  loss_detr: 4.07
+  Batch 150  loss_detr: 4.66
+  Batch 180  loss_detr: 9.33
+  Batch 210  loss_detr: 3.29
+  Batch 240  loss_detr: 6.70
+  Batch 270  loss_detr: 4.54
+  Batch 300  loss_detr: 7.75
+  Batch 330  loss_detr: 5.79
+  Batch 360  loss_detr: 6.11
+  Batch 390  loss_detr: 8.04
+  Batch 420  loss_detr: 4.69
+  Batch 450  loss_detr: 5.73
+  Car 3D AP (R40, E/M/H)  31.5098 / 24.3299 / 21.2648
+  Car BEV AP (R40, E/M/H) 42.3921 / 31.2329 / 28.5575
+
+Epoch 201/250
+  Batch 000  loss_detr: 7.08
+  Batch 030  loss_detr: 7.93
+  Batch 060  loss_detr: 8.01
+  Batch 090  loss_detr: 8.53
+  Batch 120  loss_detr: 2.33
+  Batch 150  loss_detr: 6.48
+  Batch 180  loss_detr: 6.08
+  Batch 210  loss_detr: 5.67
+  Batch 240  loss_detr: 5.24
+  Batch 270  loss_detr: 2.93
+  Batch 300  loss_detr: 4.76
+  Batch 330  loss_detr: 8.87
+  Batch 360  loss_detr: 10.69
+  Batch 390  loss_detr: 7.36
+  Batch 420  loss_detr: 6.86
+  Batch 450  loss_detr: 7.56
+  Car 3D AP (R40, E/M/H)  33.5061 / 25.9240 / 22.9106
+  Car BEV AP (R40, E/M/H) 42.6204 / 32.4663 / 28.9598
+
+Epoch 202/250
+  Batch 000  loss_detr: 6.13
+  Batch 030  loss_detr: 2.62
+  Batch 060  loss_detr: 9.67
+  Batch 090  loss_detr: 5.57
+  Batch 120  loss_detr: 6.99
+  Batch 150  loss_detr: 6.64
+  Batch 180  loss_detr: 7.73
+  Batch 210  loss_detr: 9.60
+  Batch 240  loss_detr: 8.75
+  Batch 270  loss_detr: 11.70
+  Batch 300  loss_detr: 8.39
+  Batch 330  loss_detr: 10.85
+  Batch 360  loss_detr: 7.45
+  Batch 390  loss_detr: 6.93
+  Batch 420  loss_detr: 5.97
+  Batch 450  loss_detr: 3.55
+  Car 3D AP (R40, E/M/H)  32.7824 / 24.5717 / 21.3654
+  Car BEV AP (R40, E/M/H) 43.2809 / 32.2126 / 28.6323
+
+Epoch 203/250
+  Batch 000  loss_detr: 8.35
+  Batch 030  loss_detr: 6.86
+  Batch 060  loss_detr: 5.44
+  Batch 090  loss_detr: 5.75
+  Batch 120  loss_detr: 8.35
+  Batch 150  loss_detr: 5.32
+  Batch 180  loss_detr: 7.01
+  Batch 210  loss_detr: 7.22
+  Batch 240  loss_detr: 4.13
+  Batch 270  loss_detr: 4.69
+  Batch 300  loss_detr: 6.10
+  Batch 330  loss_detr: 6.59
+  Batch 360  loss_detr: 3.66
+  Batch 390  loss_detr: 4.15
+  Batch 420  loss_detr: 4.71
+  Batch 450  loss_detr: 7.53
+  Car 3D AP (R40, E/M/H)  34.0624 / 25.2425 / 22.8604
+  Car BEV AP (R40, E/M/H) 43.0263 / 32.6624 / 29.0764
+
+Epoch 204/250
+  Batch 000  loss_detr: 5.67
+  Batch 030  loss_detr: 7.92
+  Batch 060  loss_detr: 4.64
+  Batch 090  loss_detr: 5.13
+  Batch 120  loss_detr: 4.43
+  Batch 150  loss_detr: 4.46
+  Batch 180  loss_detr: 10.96
+  Batch 210  loss_detr: 5.30
+  Batch 240  loss_detr: 7.09
+  Batch 270  loss_detr: 5.88
+  Batch 300  loss_detr: 3.47
+  Batch 330  loss_detr: 4.72
+  Batch 360  loss_detr: 9.50
+  Batch 390  loss_detr: 4.45
+  Batch 420  loss_detr: 5.53
+  Batch 450  loss_detr: 7.12
+  Car 3D AP (R40, E/M/H)  33.5968 / 25.0386 / 22.7560
+  Car BEV AP (R40, E/M/H) 43.9241 / 32.6483 / 29.0271
+
+Epoch 205/250
+  Batch 000  loss_detr: 8.47
+  Batch 030  loss_detr: 8.65
+  Batch 060  loss_detr: 5.29
+  Batch 090  loss_detr: 7.57
+  Batch 120  loss_detr: 4.23
+  Batch 150  loss_detr: 7.24
+  Batch 180  loss_detr: 8.25
+  Batch 210  loss_detr: 3.93
+  Batch 240  loss_detr: 4.06
+  Batch 270  loss_detr: 2.92
+  Batch 300  loss_detr: 8.25
+  Batch 330  loss_detr: 8.58
+  Batch 360  loss_detr: 9.30
+  Batch 390  loss_detr: 4.99
+  Batch 420  loss_detr: 4.01
+  Batch 450  loss_detr: 9.93
+  Car 3D AP (R40, E/M/H)  33.2421 / 24.8598 / 22.6064
+  Car BEV AP (R40, E/M/H) 42.5943 / 32.4227 / 28.8792
+
+Epoch 206/250
+  Batch 000  loss_detr: 9.12
+  Batch 030  loss_detr: 5.55
+  Batch 060  loss_detr: 7.04
+  Batch 090  loss_detr: 5.86
+  Batch 120  loss_detr: 5.79
+  Batch 150  loss_detr: 7.16
+  Batch 180  loss_detr: 7.25
+  Batch 210  loss_detr: 6.26
+  Batch 240  loss_detr: 7.59
+  Batch 270  loss_detr: 6.25
+  Batch 300  loss_detr: 4.65
+  Batch 330  loss_detr: 4.50
+  Batch 360  loss_detr: 6.66
+  Batch 390  loss_detr: 6.23
+  Batch 420  loss_detr: 2.83
+  Batch 450  loss_detr: 8.71
+  Car 3D AP (R40, E/M/H)  33.3332 / 25.0185 / 22.6712
+  Car BEV AP (R40, E/M/H) 43.9841 / 32.7438 / 29.1132
+
+Epoch 207/250
+  Batch 000  loss_detr: 5.32
+  Batch 030  loss_detr: 4.97
+  Batch 060  loss_detr: 7.90
+  Batch 090  loss_detr: 7.52
+  Batch 120  loss_detr: 5.04
+  Batch 150  loss_detr: 6.89
+  Batch 180  loss_detr: 2.26
+  Batch 210  loss_detr: 4.75
+  Batch 240  loss_detr: 2.52
+  Batch 270  loss_detr: 3.20
+  Batch 300  loss_detr: 6.97
+  Batch 330  loss_detr: 8.25
+  Batch 360  loss_detr: 4.44
+  Batch 390  loss_detr: 4.15
+  Batch 420  loss_detr: 6.94
+  Batch 450  loss_detr: 8.03
+  Car 3D AP (R40, E/M/H)  33.6386 / 24.9517 / 22.5897
+  Car BEV AP (R40, E/M/H) 44.2296 / 32.7244 / 29.0682
+
+Epoch 208/250
+  Batch 000  loss_detr: 8.33
+  Batch 030  loss_detr: 7.65
+  Batch 060  loss_detr: 5.96
+  Batch 090  loss_detr: 5.32
+  Batch 120  loss_detr: 5.85
+  Batch 150  loss_detr: 5.54
+  Batch 180  loss_detr: 2.73
+  Batch 210  loss_detr: 9.01
+  Batch 240  loss_detr: 8.22
+  Batch 270  loss_detr: 6.86
+  Batch 300  loss_detr: 3.00
+  Batch 330  loss_detr: 5.09
+  Batch 360  loss_detr: 5.92
+  Batch 390  loss_detr: 7.37
+  Batch 420  loss_detr: 9.43
+  Batch 450  loss_detr: 5.59
+  Car 3D AP (R40, E/M/H)  33.2249 / 24.9686 / 22.5121
+  Car BEV AP (R40, E/M/H) 44.0278 / 32.6610 / 28.9476
+
+Epoch 209/250
+  Batch 000  loss_detr: 6.94
+  Batch 030  loss_detr: 6.16
+  Batch 060  loss_detr: 6.73
+  Batch 090  loss_detr: 7.83
+  Batch 120  loss_detr: 3.78
+  Batch 150  loss_detr: 8.96
+  Batch 180  loss_detr: 4.54
+  Batch 210  loss_detr: 1.35
+  Batch 240  loss_detr: 7.59
+  Batch 270  loss_detr: 3.58
+  Batch 300  loss_detr: 4.26
+  Batch 330  loss_detr: 7.50
+  Batch 360  loss_detr: 2.93
+  Batch 390  loss_detr: 4.96
+  Batch 420  loss_detr: 6.67
+  Batch 450  loss_detr: 6.67
+  Car 3D AP (R40, E/M/H)  33.9151 / 25.3138 / 22.8440
+  Car BEV AP (R40, E/M/H) 44.3062 / 32.8803 / 29.1509
+
+Epoch 210/250
+  Batch 000  loss_detr: 8.10
+  Batch 030  loss_detr: 6.19
+  Batch 060  loss_detr: 5.96
+  Batch 090  loss_detr: 10.84
+  Batch 120  loss_detr: 8.88
+  Batch 150  loss_detr: 5.29
+  Batch 180  loss_detr: 2.74
+  Batch 210  loss_detr: 2.99
+  Batch 240  loss_detr: 6.29
+  Batch 270  loss_detr: 4.39
+  Batch 300  loss_detr: 3.95
+  Batch 330  loss_detr: 4.28
+  Batch 360  loss_detr: 9.61
+  Batch 390  loss_detr: 4.13
+  Batch 420  loss_detr: 5.68
+  Batch 450  loss_detr: 8.02
+  Car 3D AP (R40, E/M/H)  32.9744 / 24.6491 / 22.3098
+  Car BEV AP (R40, E/M/H) 42.6269 / 32.3828 / 28.7381
+
+Epoch 211/250
+  Batch 000  loss_detr: 7.98
+  Batch 030  loss_detr: 5.67
+  Batch 060  loss_detr: 3.47
+  Batch 090  loss_detr: 3.55
+  Batch 120  loss_detr: 3.51
+  Batch 150  loss_detr: 5.14
+  Batch 180  loss_detr: 8.30
+  Batch 210  loss_detr: 8.54
+  Batch 240  loss_detr: 6.44
+  Batch 270  loss_detr: 2.66
+  Batch 300  loss_detr: 4.10
+  Batch 330  loss_detr: 9.42
+  Batch 360  loss_detr: 7.91
+  Batch 390  loss_detr: 6.39
+  Batch 420  loss_detr: 1.15
+  Batch 450  loss_detr: 7.03
+  Car 3D AP (R40, E/M/H)  33.5677 / 24.9185 / 22.6273
+  Car BEV AP (R40, E/M/H) 42.4678 / 32.3699 / 28.7499
+
+Epoch 212/250
+  Batch 000  loss_detr: 9.35
+  Batch 030  loss_detr: 5.84
+  Batch 060  loss_detr: 6.36
+  Batch 090  loss_detr: 6.78
+  Batch 120  loss_detr: 5.23
+  Batch 150  loss_detr: 7.01
+  Batch 180  loss_detr: 4.76
+  Batch 210  loss_detr: 4.01
+  Batch 240  loss_detr: 1.11
+  Batch 270  loss_detr: 7.65
+  Batch 300  loss_detr: 3.82
+  Batch 330  loss_detr: 10.12
+  Batch 360  loss_detr: 6.03
+  Batch 390  loss_detr: 6.95
+  Batch 420  loss_detr: 8.10
+  Batch 450  loss_detr: 7.65
+  Car 3D AP (R40, E/M/H)  33.4150 / 24.9124 / 22.5532
+  Car BEV AP (R40, E/M/H) 42.7616 / 32.4708 / 28.8717
+
+Epoch 213/250
+  Batch 000  loss_detr: 10.14
+  Batch 030  loss_detr: 9.91
+  Batch 060  loss_detr: 3.05
+  Batch 090  loss_detr: 9.00
+  Batch 120  loss_detr: 14.67
+  Batch 150  loss_detr: 9.18
+  Batch 180  loss_detr: 8.22
+  Batch 210  loss_detr: 7.74
+  Batch 240  loss_detr: 7.32
+  Batch 270  loss_detr: 6.98
+  Batch 300  loss_detr: 3.40
+  Batch 330  loss_detr: 4.74
+  Batch 360  loss_detr: 7.78
+  Batch 390  loss_detr: 5.07
+  Batch 420  loss_detr: 5.08
+  Batch 450  loss_detr: 3.95
+  Car 3D AP (R40, E/M/H)  33.4357 / 24.8100 / 22.4683
+  Car BEV AP (R40, E/M/H) 43.7195 / 32.4200 / 28.7557
+
+Epoch 214/250
+  Batch 000  loss_detr: 6.92
+  Batch 030  loss_detr: 5.92
+  Batch 060  loss_detr: 4.80
+  Batch 090  loss_detr: 3.49
+  Batch 120  loss_detr: 7.40
+  Batch 150  loss_detr: 3.71
+  Batch 180  loss_detr: 9.48
+  Batch 210  loss_detr: 10.75
+  Batch 240  loss_detr: 4.68
+  Batch 270  loss_detr: 4.80
+  Batch 300  loss_detr: 4.78
+  Batch 330  loss_detr: 3.52
+  Batch 360  loss_detr: 4.91
+  Batch 390  loss_detr: 9.37
+  Batch 420  loss_detr: 5.33
+  Batch 450  loss_detr: 8.65
+  Car 3D AP (R40, E/M/H)  32.9786 / 24.7776 / 22.5292
+  Car BEV AP (R40, E/M/H) 42.4075 / 32.2312 / 28.6144
+
+Epoch 215/250
+  Batch 000  loss_detr: 9.97
+  Batch 030  loss_detr: 10.04
+  Batch 060  loss_detr: 11.00
+  Batch 090  loss_detr: 9.45
+  Batch 120  loss_detr: 3.89
+  Batch 150  loss_detr: 8.02
+  Batch 180  loss_detr: 1.54
+  Batch 210  loss_detr: 8.14
+  Batch 240  loss_detr: 9.84
+  Batch 270  loss_detr: 4.58
+  Batch 300  loss_detr: 2.84
+  Batch 330  loss_detr: 5.26
+  Batch 360  loss_detr: 3.90
+  Batch 390  loss_detr: 7.77
+  Batch 420  loss_detr: 7.37
+  Batch 450  loss_detr: 5.11
+  Car 3D AP (R40, E/M/H)  33.2737 / 24.9460 / 22.6788
+  Car BEV AP (R40, E/M/H) 43.8983 / 32.5765 / 28.9097
+
+Epoch 216/250
+  Batch 000  loss_detr: 6.28
+  Batch 030  loss_detr: 6.06
+  Batch 060  loss_detr: 9.01
+  Batch 090  loss_detr: 6.68
+  Batch 120  loss_detr: 5.05
+  Batch 150  loss_detr: 5.50
+  Batch 180  loss_detr: 9.75
+  Batch 210  loss_detr: 10.16
+  Batch 240  loss_detr: 10.40
+  Batch 270  loss_detr: 4.09
+  Batch 300  loss_detr: 4.15
+  Batch 330  loss_detr: 1.88
+  Batch 360  loss_detr: 8.28
+  Batch 390  loss_detr: 6.89
+  Batch 420  loss_detr: 3.22
+  Batch 450  loss_detr: 3.97
+  Car 3D AP (R40, E/M/H)  33.5537 / 25.0744 / 22.7995
+  Car BEV AP (R40, E/M/H) 43.6126 / 32.6023 / 28.9703
+
+Epoch 217/250
+  Batch 000  loss_detr: 9.30
+  Batch 030  loss_detr: 3.67
+  Batch 060  loss_detr: 5.45
+  Batch 090  loss_detr: 4.74
+  Batch 120  loss_detr: 3.83
+  Batch 150  loss_detr: 2.53
+  Batch 180  loss_detr: 8.66
+  Batch 210  loss_detr: 8.94
+  Batch 240  loss_detr: 5.83
+  Batch 270  loss_detr: 5.06
+  Batch 300  loss_detr: 7.94
+  Batch 330  loss_detr: 8.57
+  Batch 360  loss_detr: 10.06
+  Batch 390  loss_detr: 5.57
+  Batch 420  loss_detr: 2.57
+  Batch 450  loss_detr: 6.81
+  Car 3D AP (R40, E/M/H)  33.1059 / 24.6874 / 22.2817
+  Car BEV AP (R40, E/M/H) 42.7090 / 32.2942 / 28.6633
+
+Epoch 218/250
+  Batch 000  loss_detr: 8.65
+  Batch 030  loss_detr: 5.80
+  Batch 060  loss_detr: 11.21
+  Batch 090  loss_detr: 6.10
+  Batch 120  loss_detr: 6.44
+  Batch 150  loss_detr: 5.03
+  Batch 180  loss_detr: 8.26
+  Batch 210  loss_detr: 6.97
+  Batch 240  loss_detr: 7.98
+  Batch 270  loss_detr: 7.75
+  Batch 300  loss_detr: 8.65
+  Batch 330  loss_detr: 9.86
+  Batch 360  loss_detr: 4.61
+  Batch 390  loss_detr: 6.90
+  Batch 420  loss_detr: 5.68
+  Batch 450  loss_detr: 3.36
+  Car 3D AP (R40, E/M/H)  33.2267 / 24.7649 / 22.4972
+  Car BEV AP (R40, E/M/H) 42.4617 / 32.4162 / 28.8409
+
+Epoch 219/250
+  Batch 000  loss_detr: 5.66
+  Batch 030  loss_detr: 5.54
+  Batch 060  loss_detr: 6.85
+  Batch 090  loss_detr: 7.31
+  Batch 120  loss_detr: 3.14
+  Batch 150  loss_detr: 9.74
+  Batch 180  loss_detr: 6.59
+  Batch 210  loss_detr: 5.08
+  Batch 240  loss_detr: 8.02
+  Batch 270  loss_detr: 6.57
+  Batch 300  loss_detr: 7.85
+  Batch 330  loss_detr: 7.04
+  Batch 360  loss_detr: 6.47
+  Batch 390  loss_detr: 4.64
+  Batch 420  loss_detr: 5.60
+  Batch 450  loss_detr: 0.46
+  Car 3D AP (R40, E/M/H)  33.5914 / 25.0607 / 22.7720
+  Car BEV AP (R40, E/M/H) 43.9776 / 32.7556 / 29.1258
+
+Epoch 220/250
+  Batch 000  loss_detr: 8.95
+  Batch 030  loss_detr: 8.45
+  Batch 060  loss_detr: 3.18
+  Batch 090  loss_detr: 5.96
+  Batch 120  loss_detr: 9.05
+  Batch 150  loss_detr: 10.16
+  Batch 180  loss_detr: 7.58
+  Batch 210  loss_detr: 8.70
+  Batch 240  loss_detr: 5.39
+  Batch 270  loss_detr: 1.20
+  Batch 300  loss_detr: 4.52
+  Batch 330  loss_detr: 5.60
+  Batch 360  loss_detr: 5.61
+  Batch 390  loss_detr: 4.56
+  Batch 420  loss_detr: 10.67
+  Batch 450  loss_detr: 9.29
+  Car 3D AP (R40, E/M/H)  33.8928 / 25.0464 / 22.6686
+  Car BEV AP (R40, E/M/H) 44.0095 / 32.7218 / 29.0600
+
+Epoch 221/250
+  Batch 000  loss_detr: 6.32
+  Batch 030  loss_detr: 4.90
+  Batch 060  loss_detr: 6.08
+  Batch 090  loss_detr: 5.67
+  Batch 120  loss_detr: 6.17
+  Batch 150  loss_detr: 9.35
+  Batch 180  loss_detr: 3.22
+  Batch 210  loss_detr: 2.77
+  Batch 240  loss_detr: 3.37
+  Batch 270  loss_detr: 7.75
+  Batch 300  loss_detr: 5.81
+  Batch 330  loss_detr: 6.58
+  Batch 360  loss_detr: 7.34
+  Batch 390  loss_detr: 4.93
+  Batch 420  loss_detr: 9.81
+  Batch 450  loss_detr: 10.75
+  Car 3D AP (R40, E/M/H)  33.0449 / 24.9258 / 22.6796
+  Car BEV AP (R40, E/M/H) 44.0043 / 32.7140 / 29.1334
+
+Epoch 222/250
+  Batch 000  loss_detr: 7.03
+  Batch 030  loss_detr: 3.59
+  Batch 060  loss_detr: 9.26
+  Batch 090  loss_detr: 3.81
+  Batch 120  loss_detr: 4.92
+  Batch 150  loss_detr: 8.85
+  Batch 180  loss_detr: 3.78
+  Batch 210  loss_detr: 4.93
+  Batch 240  loss_detr: 11.12
+  Batch 270  loss_detr: 6.81
+  Batch 300  loss_detr: 3.39
+  Batch 330  loss_detr: 6.12
+  Batch 360  loss_detr: 9.66
+  Batch 390  loss_detr: 5.65
+  Batch 420  loss_detr: 6.59
+  Batch 450  loss_detr: 4.14
+  Car 3D AP (R40, E/M/H)  33.1547 / 24.7945 / 22.4447
+  Car BEV AP (R40, E/M/H) 43.6012 / 32.4678 / 28.8569
+
+Epoch 223/250
+  Batch 000  loss_detr: 6.60
+  Batch 030  loss_detr: 8.91
+  Batch 060  loss_detr: 7.44
+  Batch 090  loss_detr: 5.13
+  Batch 120  loss_detr: 3.41
+  Batch 150  loss_detr: 6.06
+  Batch 180  loss_detr: 2.48
+  Batch 210  loss_detr: 5.40
+  Batch 240  loss_detr: 12.06
+  Batch 270  loss_detr: 4.78
+  Batch 300  loss_detr: 6.07
+  Batch 330  loss_detr: 6.73
+  Batch 360  loss_detr: 4.93
+  Batch 390  loss_detr: 8.13
+  Batch 420  loss_detr: 4.82
+  Batch 450  loss_detr: 5.41
+  Car 3D AP (R40, E/M/H)  32.9959 / 24.7296 / 22.4020
+  Car BEV AP (R40, E/M/H) 42.3170 / 32.2318 / 28.7116
+
+Epoch 224/250
+  Batch 000  loss_detr: 6.19
+  Batch 030  loss_detr: 6.92
+  Batch 060  loss_detr: 1.75
+  Batch 090  loss_detr: 2.29
+  Batch 120  loss_detr: 7.81
+  Batch 150  loss_detr: 3.76
+  Batch 180  loss_detr: 5.65
+  Batch 210  loss_detr: 7.98
+  Batch 240  loss_detr: 6.49
+  Batch 270  loss_detr: 5.48
+  Batch 300  loss_detr: 6.04
+  Batch 330  loss_detr: 10.98
+  Batch 360  loss_detr: 7.64
+  Batch 390  loss_detr: 6.41
+  Batch 420  loss_detr: 4.24
+  Batch 450  loss_detr: 8.46
+  Car 3D AP (R40, E/M/H)  33.3767 / 24.8695 / 22.5606
+  Car BEV AP (R40, E/M/H) 43.6724 / 32.6314 / 28.9544
+
+Epoch 225/250
+  Batch 000  loss_detr: 6.43
+  Batch 030  loss_detr: 4.85
+  Batch 060  loss_detr: 5.81
+  Batch 090  loss_detr: 5.45
+  Batch 120  loss_detr: 6.16
+  Batch 150  loss_detr: 8.40
+  Batch 180  loss_detr: 5.80
+  Batch 210  loss_detr: 5.48
+  Batch 240  loss_detr: 8.48
+  Batch 270  loss_detr: 5.50
+  Batch 300  loss_detr: 4.65
+  Batch 330  loss_detr: 8.11
+  Batch 360  loss_detr: 8.92
+  Batch 390  loss_detr: 7.34
+  Batch 420  loss_detr: 6.04
+  Batch 450  loss_detr: 7.11
+  Car 3D AP (R40, E/M/H)  32.9715 / 24.7841 / 22.6431
+  Car BEV AP (R40, E/M/H) 42.3604 / 32.2496 / 28.7858
+
+Epoch 226/250
+  Batch 000  loss_detr: 7.77
+  Batch 030  loss_detr: 8.19
+  Batch 060  loss_detr: 5.14
+  Batch 090  loss_detr: 5.47
+  Batch 120  loss_detr: 7.30
+  Batch 150  loss_detr: 7.09
+  Batch 180  loss_detr: 13.34
+  Batch 210  loss_detr: 9.40
+  Batch 240  loss_detr: 2.27
+  Batch 270  loss_detr: 3.15
+  Batch 300  loss_detr: 8.73
+  Batch 330  loss_detr: 5.74
+  Batch 360  loss_detr: 6.14
+  Batch 390  loss_detr: 4.08
+  Batch 420  loss_detr: 4.69
+  Batch 450  loss_detr: 8.78
+  Car 3D AP (R40, E/M/H)  33.3098 / 24.8161 / 22.5157
+  Car BEV AP (R40, E/M/H) 42.6425 / 32.3483 / 28.8000
+
+Epoch 227/250
+  Batch 000  loss_detr: 5.58
+  Batch 030  loss_detr: 9.98
+  Batch 060  loss_detr: 6.47
+  Batch 090  loss_detr: 5.40
+  Batch 120  loss_detr: 7.76
+  Batch 150  loss_detr: 5.29
+  Batch 180  loss_detr: 5.00
+  Batch 210  loss_detr: 8.53
+  Batch 240  loss_detr: 7.22
+  Batch 270  loss_detr: 6.68
+  Batch 300  loss_detr: 5.84
+  Batch 330  loss_detr: 6.02
+  Batch 360  loss_detr: 5.46
+  Batch 390  loss_detr: 4.77
+  Batch 420  loss_detr: 4.86
+  Batch 450  loss_detr: 5.98
+  Car 3D AP (R40, E/M/H)  32.8624 / 24.7692 / 22.6025
+  Car BEV AP (R40, E/M/H) 42.5506 / 32.3094 / 28.7534
+
+Epoch 228/250
+  Batch 000  loss_detr: 5.86
+  Batch 030  loss_detr: 7.43
+  Batch 060  loss_detr: 7.01
+  Batch 090  loss_detr: 6.15
+  Batch 120  loss_detr: 6.02
+  Batch 150  loss_detr: 10.39
+  Batch 180  loss_detr: 5.80
+  Batch 210  loss_detr: 3.21
+  Batch 240  loss_detr: 9.72
+  Batch 270  loss_detr: 1.27
+  Batch 300  loss_detr: 2.18
+  Batch 330  loss_detr: 5.47
+  Batch 360  loss_detr: 4.18
+  Batch 390  loss_detr: 5.14
+  Batch 420  loss_detr: 8.89
+  Batch 450  loss_detr: 5.88
+  Car 3D AP (R40, E/M/H)  33.4924 / 25.7858 / 22.7343
+  Car BEV AP (R40, E/M/H) 42.7008 / 32.6678 / 28.9097
+
+Epoch 229/250
+  Batch 000  loss_detr: 9.97
+  Batch 030  loss_detr: 5.84
+  Batch 060  loss_detr: 9.06
+  Batch 090  loss_detr: 4.71
+  Batch 120  loss_detr: 3.06
+  Batch 150  loss_detr: 4.03
+  Batch 180  loss_detr: 4.42
+  Batch 210  loss_detr: 10.37
+  Batch 240  loss_detr: 4.81
+  Batch 270  loss_detr: 2.21
+  Batch 300  loss_detr: 5.61
+  Batch 330  loss_detr: 6.90
+  Batch 360  loss_detr: 11.36
+  Batch 390  loss_detr: 5.42
+  Batch 420  loss_detr: 6.09
+  Batch 450  loss_detr: 3.57
+  Car 3D AP (R40, E/M/H)  33.2871 / 25.7466 / 22.7109
+  Car BEV AP (R40, E/M/H) 44.0395 / 32.8784 / 29.0971
+
+Epoch 230/250
+  Batch 000  loss_detr: 7.90
+  Batch 030  loss_detr: 6.25
+  Batch 060  loss_detr: 6.61
+  Batch 090  loss_detr: 10.42
+  Batch 120  loss_detr: 4.56
+  Batch 150  loss_detr: 2.33
+  Batch 180  loss_detr: 6.98
+  Batch 210  loss_detr: 4.91
+  Batch 240  loss_detr: 6.61
+  Batch 270  loss_detr: 5.61
+  Batch 300  loss_detr: 1.94
+  Batch 330  loss_detr: 7.48
+  Batch 360  loss_detr: 5.85
+  Batch 390  loss_detr: 5.50
+  Batch 420  loss_detr: 5.32
+  Batch 450  loss_detr: 8.38
+  Car 3D AP (R40, E/M/H)  31.4104 / 24.4819 / 22.2542
+  Car BEV AP (R40, E/M/H) 42.1526 / 32.1866 / 28.6764
+
+Epoch 231/250
+  Batch 000  loss_detr: 7.66
+  Batch 030  loss_detr: 7.27
+  Batch 060  loss_detr: 5.37
+  Batch 090  loss_detr: 6.07
+  Batch 120  loss_detr: 5.41
+  Batch 150  loss_detr: 6.88
+  Batch 180  loss_detr: 4.25
+  Batch 210  loss_detr: 1.93
+  Batch 240  loss_detr: 5.81
+  Batch 270  loss_detr: 3.61
+  Batch 300  loss_detr: 4.87
+  Batch 330  loss_detr: 4.40
+  Batch 360  loss_detr: 6.87
+  Batch 390  loss_detr: 5.74
+  Batch 420  loss_detr: 3.02
+  Batch 450  loss_detr: 11.40
+  Car 3D AP (R40, E/M/H)  33.0777 / 24.7543 / 22.4241
+  Car BEV AP (R40, E/M/H) 43.5849 / 32.5072 / 28.8621
+
+Epoch 232/250
+  Batch 000  loss_detr: 8.64
+  Batch 030  loss_detr: 4.44
+  Batch 060  loss_detr: 7.22
+  Batch 090  loss_detr: 5.49
+  Batch 120  loss_detr: 8.39
+  Batch 150  loss_detr: 7.36
+  Batch 180  loss_detr: 6.53
+  Batch 210  loss_detr: 7.57
+  Batch 240  loss_detr: 1.95
+  Batch 270  loss_detr: 4.06
+  Batch 300  loss_detr: 6.09
+  Batch 330  loss_detr: 10.05
+  Batch 360  loss_detr: 2.85
+  Batch 390  loss_detr: 4.67
+  Batch 420  loss_detr: 4.41
+  Batch 450  loss_detr: 5.38
+  Car 3D AP (R40, E/M/H)  32.8784 / 24.5147 / 22.2552
+  Car BEV AP (R40, E/M/H) 42.2660 / 32.1560 / 28.5673
+
+Epoch 233/250
+  Batch 000  loss_detr: 7.75
+  Batch 030  loss_detr: 9.31
+  Batch 060  loss_detr: 6.99
+  Batch 090  loss_detr: 6.67
+  Batch 120  loss_detr: 9.19
+  Batch 150  loss_detr: 6.96
+  Batch 180  loss_detr: 5.03
+  Batch 210  loss_detr: 2.95
+  Batch 240  loss_detr: 10.52
+  Batch 270  loss_detr: 4.22
+  Batch 300  loss_detr: 7.26
+  Batch 330  loss_detr: 2.07
+  Batch 360  loss_detr: 5.14
+  Batch 390  loss_detr: 8.43
+  Batch 420  loss_detr: 9.74
+  Batch 450  loss_detr: 3.89
+  Car 3D AP (R40, E/M/H)  33.2153 / 24.7489 / 22.4007
+  Car BEV AP (R40, E/M/H) 43.2780 / 32.3925 / 28.7600
+
+Epoch 234/250
+  Batch 000  loss_detr: 6.32
+  Batch 030  loss_detr: 8.84
+  Batch 060  loss_detr: 12.44
+  Batch 090  loss_detr: 4.26
+  Batch 120  loss_detr: 8.90
+  Batch 150  loss_detr: 6.95
+  Batch 180  loss_detr: 8.05
+  Batch 210  loss_detr: 4.10
+  Batch 240  loss_detr: 6.06
+  Batch 270  loss_detr: 2.65
+  Batch 300  loss_detr: 8.25
+  Batch 330  loss_detr: 8.85
+  Batch 360  loss_detr: 3.01
+  Batch 390  loss_detr: 5.11
+  Batch 420  loss_detr: 6.21
+  Batch 450  loss_detr: 9.67
+  Car 3D AP (R40, E/M/H)  33.5713 / 24.8660 / 22.5594
+  Car BEV AP (R40, E/M/H) 44.0169 / 32.5845 / 28.8974
+
+Epoch 235/250
+  Batch 000  loss_detr: 4.99
+  Batch 030  loss_detr: 7.76
+  Batch 060  loss_detr: 6.93
+  Batch 090  loss_detr: 3.06
+  Batch 120  loss_detr: 5.63
+  Batch 150  loss_detr: 5.69
+  Batch 180  loss_detr: 10.97
+  Batch 210  loss_detr: 5.29
+  Batch 240  loss_detr: 6.03
+  Batch 270  loss_detr: 3.38
+  Batch 300  loss_detr: 5.82
+  Batch 330  loss_detr: 4.35
+  Batch 360  loss_detr: 5.58
+  Batch 390  loss_detr: 4.71
+  Batch 420  loss_detr: 8.76
+  Batch 450  loss_detr: 1.75
+  Car 3D AP (R40, E/M/H)  33.0299 / 24.8452 / 22.5277
+  Car BEV AP (R40, E/M/H) 43.4647 / 32.5028 / 28.8706
+
+Epoch 236/250
+  Batch 000  loss_detr: 8.39
+  Batch 030  loss_detr: 5.91
+  Batch 060  loss_detr: 8.26
+  Batch 090  loss_detr: 3.99
+  Batch 120  loss_detr: 4.20
+  Batch 150  loss_detr: 7.78
+  Batch 180  loss_detr: 6.39
+  Batch 210  loss_detr: 6.50
+  Batch 240  loss_detr: 8.25
+  Batch 270  loss_detr: 2.90
+  Batch 300  loss_detr: 2.49
+  Batch 330  loss_detr: 12.15
+  Batch 360  loss_detr: 3.71
+  Batch 390  loss_detr: 4.16
+  Batch 420  loss_detr: 7.34
+  Batch 450  loss_detr: 9.47
+  Car 3D AP (R40, E/M/H)  33.2704 / 24.9591 / 22.7324
+  Car BEV AP (R40, E/M/H) 42.3368 / 32.5165 / 28.9079
+
+Epoch 237/250
+  Batch 000  loss_detr: 6.02
+  Batch 030  loss_detr: 6.94
+  Batch 060  loss_detr: 5.22
+  Batch 090  loss_detr: 3.23
+  Batch 120  loss_detr: 4.44
+  Batch 150  loss_detr: 7.36
+  Batch 180  loss_detr: 6.35
+  Batch 210  loss_detr: 8.95
+  Batch 240  loss_detr: 10.91
+  Batch 270  loss_detr: 2.27
+  Batch 300  loss_detr: 6.56
+  Batch 330  loss_detr: 5.82
+  Batch 360  loss_detr: 4.00
+  Batch 390  loss_detr: 7.16
+  Batch 420  loss_detr: 6.96
+  Batch 450  loss_detr: 5.81
+  Car 3D AP (R40, E/M/H)  33.3819 / 24.9882 / 22.7457
+  Car BEV AP (R40, E/M/H) 42.5787 / 32.5282 / 28.9218
+
+Epoch 238/250
+  Batch 000  loss_detr: 5.96
+  Batch 030  loss_detr: 5.12
+  Batch 060  loss_detr: 6.50
+  Batch 090  loss_detr: 5.72
+  Batch 120  loss_detr: 12.05
+  Batch 150  loss_detr: 9.04
+  Batch 180  loss_detr: 5.44
+  Batch 210  loss_detr: 5.53
+  Batch 240  loss_detr: 9.33
+  Batch 270  loss_detr: 4.62
+  Batch 300  loss_detr: 3.41
+  Batch 330  loss_detr: 7.97
+  Batch 360  loss_detr: 4.85
+  Batch 390  loss_detr: 1.43
+  Batch 420  loss_detr: 8.94
+  Batch 450  loss_detr: 2.70
+  Car 3D AP (R40, E/M/H)  33.1318 / 24.8762 / 22.5760
+  Car BEV AP (R40, E/M/H) 42.4538 / 32.3910 / 28.8471
+
+Epoch 239/250
+  Batch 000  loss_detr: 4.91
+  Batch 030  loss_detr: 10.81
+  Batch 060  loss_detr: 7.50
+  Batch 090  loss_detr: 5.20
+  Batch 120  loss_detr: 6.79
+  Batch 150  loss_detr: 7.73
+  Batch 180  loss_detr: 6.71
+  Batch 210  loss_detr: 1.07
+  Batch 240  loss_detr: 6.31
+  Batch 270  loss_detr: 2.73
+  Batch 300  loss_detr: 4.21
+  Batch 330  loss_detr: 6.67
+  Batch 360  loss_detr: 5.95
+  Batch 390  loss_detr: 4.31
+  Batch 420  loss_detr: 4.38
+  Batch 450  loss_detr: 2.28
+  Car 3D AP (R40, E/M/H)  33.7565 / 25.9416 / 22.9358
+  Car BEV AP (R40, E/M/H) 43.6272 / 32.6660 / 29.0686
+
+Epoch 240/250
+  Batch 000  loss_detr: 5.89
+  Batch 030  loss_detr: 5.72
+  Batch 060  loss_detr: 5.23
+  Batch 090  loss_detr: 4.41
+  Batch 120  loss_detr: 8.58
+  Batch 150  loss_detr: 3.84
+  Batch 180  loss_detr: 6.27
+  Batch 210  loss_detr: 5.17
+  Batch 240  loss_detr: 4.51
+  Batch 270  loss_detr: 5.96
+  Batch 300  loss_detr: 4.69
+  Batch 330  loss_detr: 7.20
+  Batch 360  loss_detr: 4.64
+  Batch 390  loss_detr: 5.51
+  Batch 420  loss_detr: 4.23
+  Batch 450  loss_detr: 6.65
+  Car 3D AP (R40, E/M/H)  32.5275 / 24.3985 / 22.1100
+  Car BEV AP (R40, E/M/H) 43.4094 / 32.4263 / 28.7415
+
+Epoch 241/250
+  Batch 000  loss_detr: 8.01
+  Batch 030  loss_detr: 8.61
+  Batch 060  loss_detr: 4.91
+  Batch 090  loss_detr: 10.14
+  Batch 120  loss_detr: 4.60
+  Batch 150  loss_detr: 5.99
+  Batch 180  loss_detr: 6.62
+  Batch 210  loss_detr: 7.24
+  Batch 240  loss_detr: 6.17
+  Batch 270  loss_detr: 0.84
+  Batch 300  loss_detr: 4.69
+  Batch 330  loss_detr: 3.39
+  Batch 360  loss_detr: 4.15
+  Batch 390  loss_detr: 8.04
+  Batch 420  loss_detr: 7.46
+  Batch 450  loss_detr: 8.21
+  Car 3D AP (R40, E/M/H)  33.1509 / 24.8041 / 22.5567
+  Car BEV AP (R40, E/M/H) 42.5478 / 32.2968 / 28.7314
+
+Epoch 242/250
+  Batch 000  loss_detr: 7.94
+  Batch 030  loss_detr: 6.20
+  Batch 060  loss_detr: 10.22
+  Batch 090  loss_detr: 6.34
+  Batch 120  loss_detr: 3.75
+  Batch 150  loss_detr: 6.21
+  Batch 180  loss_detr: 3.96
+  Batch 210  loss_detr: 6.23
+  Batch 240  loss_detr: 5.83
+  Batch 270  loss_detr: 2.27
+  Batch 300  loss_detr: 6.66
+  Batch 330  loss_detr: 3.76
+  Batch 360  loss_detr: 5.85
+  Batch 390  loss_detr: 9.17
+  Batch 420  loss_detr: 5.78
+  Batch 450  loss_detr: 5.53
+  Car 3D AP (R40, E/M/H)  33.0945 / 24.7990 / 22.6262
+  Car BEV AP (R40, E/M/H) 42.1777 / 32.2140 / 28.6870
+
+Epoch 243/250
+  Batch 000  loss_detr: 6.81
+  Batch 030  loss_detr: 7.48
+  Batch 060  loss_detr: 4.47
+  Batch 090  loss_detr: 7.62
+  Batch 120  loss_detr: 3.46
+  Batch 150  loss_detr: 5.11
+  Batch 180  loss_detr: 4.28
+  Batch 210  loss_detr: 7.83
+  Batch 240  loss_detr: 7.06
+  Batch 270  loss_detr: 8.45
+  Batch 300  loss_detr: 8.96
+  Batch 330  loss_detr: 8.72
+  Batch 360  loss_detr: 5.34
+  Batch 390  loss_detr: 5.23
+  Batch 420  loss_detr: 4.33
+  Batch 450  loss_detr: 4.58
+  Car 3D AP (R40, E/M/H)  33.1043 / 24.8660 / 22.5791
+  Car BEV AP (R40, E/M/H) 42.3690 / 32.2958 / 28.7986
+
+Epoch 244/250
+  Batch 000  loss_detr: 6.40
+  Batch 030  loss_detr: 4.86
+  Batch 060  loss_detr: 8.63
+  Batch 090  loss_detr: 1.35
+  Batch 120  loss_detr: 6.13
+  Batch 150  loss_detr: 3.47
+  Batch 180  loss_detr: 3.98
+  Batch 210  loss_detr: 7.38
+  Batch 240  loss_detr: 12.30
+  Batch 270  loss_detr: 11.59
+  Batch 300  loss_detr: 8.41
+  Batch 330  loss_detr: 3.63
+  Batch 360  loss_detr: 9.32
+  Batch 390  loss_detr: 7.51
+  Batch 420  loss_detr: 4.06
+  Batch 450  loss_detr: 4.16
+  Car 3D AP (R40, E/M/H)  33.0508 / 24.7099 / 22.4440
+  Car BEV AP (R40, E/M/H) 42.4866 / 32.5262 / 28.9055
+
+Epoch 245/250
+  Batch 000  loss_detr: 7.73
+  Batch 030  loss_detr: 6.90
+  Batch 060  loss_detr: 9.17
+  Batch 090  loss_detr: 5.81
+  Batch 120  loss_detr: 5.86
+  Batch 150  loss_detr: 2.20
+  Batch 180  loss_detr: 3.49
+  Batch 210  loss_detr: 6.22
+  Batch 240  loss_detr: 4.51
+  Batch 270  loss_detr: 3.70
+  Batch 300  loss_detr: 5.11
+  Batch 330  loss_detr: 6.90
+  Batch 360  loss_detr: 11.12
+  Batch 390  loss_detr: 5.03
+  Batch 420  loss_detr: 0.71
+  Batch 450  loss_detr: 5.61
+  Car 3D AP (R40, E/M/H)  32.3977 / 24.7483 / 22.6106
+  Car BEV AP (R40, E/M/H) 42.0550 / 32.2359 / 28.7534
+
+Epoch 246/250
+  Batch 000  loss_detr: 8.66
+  Batch 030  loss_detr: 6.98
+  Batch 060  loss_detr: 4.20
+  Batch 090  loss_detr: 8.02
+  Batch 120  loss_detr: 2.75
+  Batch 150  loss_detr: 5.52
+  Batch 180  loss_detr: 10.65
+  Batch 210  loss_detr: 2.13
+  Batch 240  loss_detr: 3.79
+  Batch 270  loss_detr: 5.30
+  Batch 300  loss_detr: 6.81
+  Batch 330  loss_detr: 9.14
+  Batch 360  loss_detr: 0.27
+  Batch 390  loss_detr: 2.96
+  Batch 420  loss_detr: 6.42
+  Batch 450  loss_detr: 7.19
+  Car 3D AP (R40, E/M/H)  32.9701 / 24.6783 / 22.2726
+  Car BEV AP (R40, E/M/H) 42.4172 / 32.2749 / 28.6975
+
+Epoch 247/250
+  Batch 000  loss_detr: 7.58
+  Batch 030  loss_detr: 7.65
+  Batch 060  loss_detr: 7.81
+  Batch 090  loss_detr: 7.21
+  Batch 120  loss_detr: 0.40
+  Batch 150  loss_detr: 2.30
+  Batch 180  loss_detr: 2.06
+  Batch 210  loss_detr: 4.41
+  Batch 240  loss_detr: 9.32
+  Batch 270  loss_detr: 7.50
+  Batch 300  loss_detr: 8.89
+  Batch 330  loss_detr: 2.41
+  Batch 360  loss_detr: 5.25
+  Batch 390  loss_detr: 4.48
+  Batch 420  loss_detr: 2.43
+  Batch 450  loss_detr: 7.03
+  Car 3D AP (R40, E/M/H)  33.4242 / 24.9303 / 22.6954
+  Car BEV AP (R40, E/M/H) 43.4726 / 32.5725 / 28.9723
+
+Epoch 248/250
+  Batch 000  loss_detr: 4.64
+  Batch 030  loss_detr: 12.24
+  Batch 060  loss_detr: 6.30
+  Batch 090  loss_detr: 4.29
+  Batch 120  loss_detr: 9.33
+  Batch 150  loss_detr: 2.26
+  Batch 180  loss_detr: 1.79
+  Batch 210  loss_detr: 7.30
+  Batch 240  loss_detr: 6.73
+  Batch 270  loss_detr: 5.13
+  Batch 300  loss_detr: 2.46
+  Batch 330  loss_detr: 2.24
+  Batch 360  loss_detr: 11.85
+  Batch 390  loss_detr: 6.22
+  Batch 420  loss_detr: 8.94
+  Batch 450  loss_detr: 4.67
+  Car 3D AP (R40, E/M/H)  33.6753 / 25.1096 / 22.7416
+  Car BEV AP (R40, E/M/H) 42.7605 / 32.7063 / 29.0417
+
+Epoch 249/250
+  Batch 000  loss_detr: 10.19
+  Batch 030  loss_detr: 8.01
+  Batch 060  loss_detr: 5.53
+  Batch 090  loss_detr: 4.66
+  Batch 120  loss_detr: 4.80
+  Batch 150  loss_detr: 5.58
+  Batch 180  loss_detr: 8.01
+  Batch 210  loss_detr: 4.37
+  Batch 240  loss_detr: 8.81
+  Batch 270  loss_detr: 4.13
+  Batch 300  loss_detr: 8.31
+  Batch 330  loss_detr: 6.54
+  Batch 360  loss_detr: 3.79
+  Batch 390  loss_detr: 6.25
+  Batch 420  loss_detr: 3.84
+  Batch 450  loss_detr: 3.68
+  Car 3D AP (R40, E/M/H)  33.3380 / 24.9843 / 22.5989
+  Car BEV AP (R40, E/M/H) 42.4386 / 32.5451 / 28.9296
+
+Epoch 250/250
+  Batch 000  loss_detr: 7.61
+  Batch 030  loss_detr: 6.27
+  Batch 060  loss_detr: 2.54
+  Batch 090  loss_detr: 5.96
+  Batch 120  loss_detr: 5.55
+  Batch 150  loss_detr: 6.52
+  Batch 180  loss_detr: 4.40
+  Batch 210  loss_detr: 3.07
+  Batch 240  loss_detr: 5.75
+  Batch 270  loss_detr: 7.92
+  Batch 300  loss_detr: 3.68
+  Batch 330  loss_detr: 7.59
+  Batch 360  loss_detr: 6.35
+  Batch 390  loss_detr: 5.96
+  Batch 420  loss_detr: 5.37
+  Batch 450  loss_detr: 9.96
+  Car 3D AP (R40, E/M/H)  33.0688 / 24.8343 / 22.5780
+  Car BEV AP (R40, E/M/H) 43.6846 / 32.7360 / 29.0851

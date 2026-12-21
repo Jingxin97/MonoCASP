@@ -14,8 +14,7 @@ and **27.07% BEV AP** at Moderate difficulty.
 
 - [Abstract](#abstract)
 - [Release status](#release-status)
-- [KITTI test results](#kitti-test-results)
-- [Training logs](#training-logs)
+- [KITTI results](#kitti-results)
 - [Acknowledgements](#acknowledgements)
 
 ## Abstract
@@ -41,35 +40,28 @@ in deployed parameters.
 - [ ] KITTI source code
 - [ ] KITTI checkpoints
 
-## KITTI test results
+## KITTI results
 
-The KITTI evaluation server scored the Car model trained on the TrainVal split.
-The detector uses a single RGB image and camera calibration, with a frozen
-DINOv3-pretrained ConvNeXt-Small backbone. Scores are percentages under the
-KITTI R40 protocol. The Car IoU threshold is 0.70.
+AP values are percentages under KITTI R40 at IoU 0.70.
+Scores are ordered by Easy / Moderate / Hard.
 
-| Metric | Easy | Moderate | Hard |
-| --- | ---: | ---: | ---: |
-| 3D AP | 30.57 | **21.65** | 18.79 |
-| BEV AP | 37.65 | **27.07** | 23.88 |
-| 2D AP | 94.49 | 91.59 | 81.73 |
-| AOS | 94.39 | 91.12 | 81.15 |
+### KITTI Val Set
 
-[Detailed results and curves on KITTI](https://cvlibs.net/datasets/kitti/eval_object_detail.php?result=3e91eb8f2c633706aa8f3bb1a662a3a660e97f85) · [Results CSV](results/kitti_car_test.csv)
+| Setting | 3D AP (E/M/H) | BEV AP (E/M/H) | Training log |
+| --- | ---: | ---: | --- |
+| MonoCASP (Car) | 35.08 / 26.72 / 23.12 | 45.23 / 33.32 / 29.35 | [Log](assets/training/monocasp_kitti_val.log) |
 
-## Training logs
+The Val table reports the deployed model trained on the KITTI Train split.
+The log includes per-epoch validation scores with spatial memory enabled for
+checkpoint selection.
 
-| Run | KITTI training split | Training loss | Validation AP |
-| --- | --- | --- | --- |
-| MonoCASP | Train | [CSV](assets/training/kitti_val_loss.csv) | [CSV](assets/training/kitti_val_selection.csv) |
-| Same-backbone MonoDGP control | Train | — | [CSV](assets/training/kitti_val_baseline.csv) |
-| Base detector used to initialize validation experiments | Train | [CSV](assets/training/kitti_val_init_loss.csv) | [CSV](assets/training/kitti_val_init.csv) |
-| MonoCASP for the test submission | TrainVal | [CSV](assets/training/kitti_test_loss.csv) | — |
-| Base detector used to initialize the test model | TrainVal | [CSV](assets/training/kitti_test_init_loss.csv) | — |
+### KITTI Test Leaderboard
 
-Loss was recorded every 30 batches. The MonoCASP validation AP log records
-checkpoint selection with spatial memory enabled. The test row above reports
-the deployed model with spatial memory and residual probing removed.
+| Setting | 3D AP (E/M/H) | BEV AP (E/M/H) | KITTI Leaderboard | Training log |
+| --- | ---: | ---: | --- | --- |
+| MonoCASP (Car) | 30.57 / 21.65 / 18.79 | 37.65 / 27.07 / 23.88 | [Link](https://cvlibs.net/datasets/kitti/eval_object_detail.php?result=3e91eb8f2c633706aa8f3bb1a662a3a660e97f85) | [Log](assets/training/monocasp_kitti_test.log) |
+
+The official test submission uses the deployed model trained on KITTI TrainVal.
 
 ## Acknowledgements
 
