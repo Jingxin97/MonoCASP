@@ -63,6 +63,14 @@ checkpoint selection.
 
 The official test submission uses the deployed model trained on KITTI TrainVal.
 
+#### Official KITTI screenshots
+
+![KITTI 3D object detection leaderboard with the MonoCASP row highlighted](assets/kitti/kitti-test-leaderboard.png)
+
+![Official KITTI Car test scores for 2D detection, orientation, 3D detection, and BEV](assets/kitti/kitti-test-details.png)
+
+![KITTI Car test curves for 2D detection, orientation, 3D detection, and BEV](assets/kitti/kitti-test-curves.png)
+
 ## Acknowledgements
 
 MonoCASP extends [MonoDGP](https://github.com/PuFanqi23/MonoDGP), uses pretrained [DINOv3](https://github.com/facebookresearch/dinov3) weights, and acknowledges the open-source contributions of [MonoCoP](https://github.com/alanzhangcs/MonoCoP), [DEVIANT](https://github.com/abhi1kumar/DEVIANT), [MonoDETR](https://github.com/ZrrSkywalker/MonoDETR), [DETR](https://github.com/facebookresearch/detr), and [Deformable DETR](https://github.com/fundamentalvision/Deformable-DETR). We thank the authors for making their work publicly available.
