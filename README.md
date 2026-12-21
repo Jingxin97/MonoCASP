@@ -47,9 +47,9 @@ Scores are ordered by Easy / Moderate / Hard.
 
 ### KITTI Val Set
 
-| Setting | 3D AP (E/M/H) | BEV AP (E/M/H) | Training log |
-| --- | ---: | ---: | --- |
-| MonoCASP (Car) | 35.08 / 26.72 / 23.12 | 45.23 / 33.32 / 29.35 | [Log](assets/training/monocasp_kitti_val.log) |
+| Setting | 3D AP (E/M/H) | BEV AP (E/M/H) | Checkpoint | Training log |
+| --- | ---: | ---: | --- | --- |
+| MonoCASP (Car) | 35.08 / 26.72 / 23.12 | 45.23 / 33.32 / 29.35 | — | [Log](assets/training/monocasp_kitti_val.log) |
 
 The Val table reports the deployed model trained on the KITTI Train split.
 The log includes per-epoch validation scores with spatial memory enabled for
@@ -57,9 +57,9 @@ checkpoint selection.
 
 ### KITTI Test Leaderboard
 
-| Setting | 3D AP (E/M/H) | BEV AP (E/M/H) | KITTI Leaderboard | Training log |
+| Setting | 3D AP (E/M/H) | BEV AP (E/M/H) | KITTI Leaderboard | Checkpoint |
 | --- | ---: | ---: | --- | --- |
-| MonoCASP (Car) | 30.57 / 21.65 / 18.79 | 37.65 / 27.07 / 23.88 | [Link](https://cvlibs.net/datasets/kitti/eval_object_detail.php?result=3e91eb8f2c633706aa8f3bb1a662a3a660e97f85) | [Log](assets/training/monocasp_kitti_test.log) |
+| MonoCASP (Car) | 30.57 / 21.65 / 18.79 | 37.65 / 27.07 / 23.88 | [Link](https://www.cvlibs.net/datasets/kitti/eval_object.php?obj_benchmark=3d) | — |
 
 The official test submission uses the deployed model trained on KITTI TrainVal.
 
