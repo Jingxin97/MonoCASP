@@ -65,8 +65,8 @@ Both rows report Car AP for MonoCASP models trained on KITTI TrainVal.
 
 | Setting | Car 3D AP (E/M/H) | Car BEV AP (E/M/H) | KITTI Leaderboard | Checkpoint |
 | :---: | ---: | ---: | :---: | :---: |
-| KITTI (Car/Ped/Cyc) | 29.86 / 20.11 / 18.00 | 38.64 / 26.74 / 23.53 | — | — |
 | KITTI (Car) | 30.57 / 21.65 / 18.79 | 37.65 / 27.07 / 23.88 | [Link](https://www.cvlibs.net/datasets/kitti/eval_object.php?obj_benchmark=3d) | — |
+| KITTI (Car/Ped/Cyc) | 29.86 / 20.11 / 18.00 | 38.64 / 26.74 / 23.53 | — | — |
 
 ### KITTI (Car)
 
